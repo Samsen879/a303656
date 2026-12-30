@@ -1,4 +1,4 @@
-// Here: bash code/radialsieve.sh 1 (also 2 and 3). See RADIAL.md.
+// Here: bash code/radialsieve.sh 1 (indices 1 through 7). See RADIAL.md.
 #include <algorithm>
 #include <array>
 #include <ctime>
@@ -89,7 +89,7 @@ struct Block{
 int main(int argc,char**argv){
     check(argc==3);
     int s=stoi(argv[1]),small=stoi(argv[2]);
-    check(1<=s&&s<=3&&(small==0||small==1));
+    check(1<=s&&s<=7&&(small==0||small==1));
     int Q=small?137:30000000,u=small?3:20,L=small?9:40;
     array<int,4> cuts=small?array<int,4>{13,17,23,31}:array<int,4>{2500,50000,1300000,7000000};
     array<int,4> lost{13,11,7,5};
@@ -98,8 +98,11 @@ int main(int argc,char**argv){
     Block a(R,L*u);
     for(int x=0;x<R;x++){
         bool z=x%3==0,w=x%5==1||x%5==3;
-        bool active=s==1?w:s==2?z:(w!=z);
-        a.t[x]=(gcd(2*x+1,R)==1&&active?unit:0);
+        int k=s%4;
+        bool active=k==1?w:k==2?z:k==3?(w!=z):false;
+        constexpr U halfUpper=(unit*2501+4999)/5000;
+        U price=active?unit:(s>3?halfUpper:0);
+        a.t[x]=(gcd(2*x+1,R)==1?price:0);
     }
     array<D,countD> sum{};vector<bool> comp(Q+1);
     int stage=0,count=0,used=0;U ops=0;

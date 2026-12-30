@@ -1,8 +1,8 @@
 #!/bin/bash
-# Here: bash code/radialsieve.sh 1 (also 2 and 3).
+# Here: bash code/radialsieve.sh 1 (indices 1 through 7).
 set -euo pipefail
 s=$1
-case "$s" in 1|2|3) ;; *) exit 2;; esac
+case "$s" in 1|2|3|4|5|6|7) ;; *) exit 2;; esac
 ulimit -v 850000
 mkdir -p .work
 export TMPDIR="$PWD/.work"
