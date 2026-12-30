@@ -1,0 +1,17 @@
+direct: relative savings .45 log H, 1.75 log H - 2.81, .99 log p; 5 cutoffs PASS
+mother: nonempty groups 100 max ceiling x1e6 at 40h (820556, 219) (596986, 212)
+sieve: identical parameter sets, gain rows per mode 2240
+sieve: main tests 1134 r<=1/8 ceilings x1e6 988001 1156541 1154659 large-r endpoints 1161149 1145718
+high powers: alternative integral ceiling x1e6 12348648
+Schur: pairs 10691 minimum u 66 bins 256 reserved gap/R floor x1e12 19888670 sample large/short 6 6933
+base 00 plans 2 old slack x1e18 197302 linear ex OLD up x1e18 44178452690851485 R weighted sq up x1e18 78741086565179
+base 01 plans 2 old slack x1e18 301721 linear ex OLD up x1e18 29830537405303407 R weighted sq up x1e18 83392853539446
+base 10 plans 2 old slack x1e18 773357 linear ex OLD up x1e18 41692176905295063 R weighted sq up x1e18 77714178586103
+base 11 plans 2 old slack x1e18 433574 linear ex OLD up x1e18 37175678505894893 R weighted sq up x1e18 77885995247248
+full | cash ceiling x1e18 | norm ceiling x1e18 | grid x1e12 | strict slack floor x1e18
+00 44218646761201485 42053017773951214 113728335464 847302
+01 29870731475653407 42386347875394872 127742920648 951721
+10 41732370975645063 56656351794931581 101611277229 423357
+11 37215872576244893 53616017184671533 109168110239 83574
+common sufficient grid x1e12 101611277229
+PASS
