@@ -92,13 +92,31 @@ int main(int argc,char**argv){
     build();
     int a=stoi(argv[1]),b=stoi(argv[2]),c=stoi(argv[3]),d=stoi(argv[4]);
     must(a%2==0&&b%2==0&&a>=4&&c>W);
-    Search S(a,b,c,d);
+    must(c<d&&d<=1000001);
+    auto first=lower_bound(primes,primes+npr,c);
+    auto last=lower_bound(first,primes+npr,d);
+    int count=int(last-first);
+    must(count>0&&count<=(c>=500001?512:64));
 #ifdef GRANT_SIEVE
     wheel.prepare(a,b);
 #endif
     Scan run;
-    S.run(run);
-    cout<<"grant "<<a<<' '<<b<<' '<<c<<' '<<d<<' '<<W<<' '<<S.nq<<'\n';
+    // The rejection mask has 64 bits. Aggregation over at most eight
+    // consecutive packets happens BEFORE rounding the output mantissas.
+    Packet S;
+    for(int off=0;off<count;off+=64) {
+        int q0=off==0 ? c : int(first[off]);
+        int q1=off+64<count ? int(first[off+64]) : d;
+        Search part(a,b,q0,q1);
+        must(part.nq==min(64,count-off));
+        part.run(run);
+        auto sum=[](U& n,U v){n+=v;must(n>=v);};
+        sum(S.nY,part.nY);sum(S.trials,part.trials);
+        sum(S.screened,part.screened);sum(S.fermat,part.fermat);
+        sum(S.cert,part.cert);sum(S.omitted,part.omitted);sum(S.atq,part.atq);
+        S.xs+=part.xs; // checksum in Z/(2^64)
+    }
+    cout<<"grant "<<a<<' '<<b<<' '<<c<<' '<<d<<' '<<W<<' '<<count<<'\n';
     S.stats();
     U cnt=0,kept=0,hits=0;T total=0;
     for(int i=a/2;i<b/2;i++){
@@ -106,7 +124,7 @@ int main(int argc,char**argv){
         cout<<(2*i)<<' '<<z.cnt<<' '<<z.kept<<' '<<z.hits<<' ';
         for(T v:z.value) {
             auto y=(v/den)>>20;
-            code(y);total+=y;
+            code(y);total+=y;must(total>=y);
         }
         cout<<'\n';
     }
