@@ -39,3 +39,7 @@ python3 -I -B -S code/indexholder.py | cmp - code/receipts/indexholder.txt
 ~~~sh
 python3 -I -B -S code/triangle47.py | cmp - code/receipts/triangle47.txt
 ~~~
+
+## 5. 主账结论
+
+[SCALEDCHAIN (3670)–(3681)](SCALEDCHAIN.md) 以 $\theta=.99$ 给 (3507) 左边的新额度 $.101182810893$。只还原一次项和高端 R 的一端。原始 (3507)、(3610) 和 (3632) 的额度不由本修补推出。所有以旧额度为起点的变体都须先重算其依赖，不能自动移植旧右端。新的充分条件仍然未证。
