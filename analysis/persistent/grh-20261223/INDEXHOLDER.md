@@ -25,7 +25,7 @@ $$
      \left(\frac{\mathcal B(\lceil(1-v)j\rceil)}{v}\right)^{1/3}.\quad}   \tag{3621}
 $$
 
-**证明。** 对奇数 $a\le H$，有 $a\varphi(a)\le X^{.4}\le\sqrt X/(60L)$，后式在 $j=256$ 已成立，$X^{.1}/L$ 在此后递增。若 $A=a$，有一轴指标被 $a$ 整除。用 [LOGSPLIT (1145)](LOGSPLIT.md) 对两族 $(a,a,1),(a,1,a)$ 的 Dedekind zeta 的 GRH，两个轴序都计入，$J(a)=a/\varphi(a)$，得
+**证明。** 对奇数 $a\le H$，有 $a\varphi(a)\le X^{.4}\le\sqrt X/(120L)$，后式在 $j=256$ 已成立，$X^{.1}/L$ 在此后递增。若 $A=a$，有一轴指标被 $a$ 整除。用 [LOGSPLIT (1145c)](LOGSPLIT.md) 对两族 $(a,a,1),(a,1,a)$ 的 Dedekind zeta 的 GRH，两个轴序都计入，$J(a)=a/\varphi(a)$，得
 $$
  \sum_{p:A\le H}\frac{A^{3/2}}M
  \le\frac{4\cdot.3691}{L}\sum_{a\le H,\ a\ {\rm odd}}\frac{J(a)}{\sqrt a}

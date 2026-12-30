@@ -2,7 +2,7 @@
 
 ## 1. 一句话结论
 
-**C 档。** 在 P212 的 GRH 下，原 schedule C 的 (12) 已归约为下文 (3507) 一条只看素数和两个真阶的不等式，仍缺有限桥段和远处大指标的联合上界，尚未得到 $\mathrm{GRH}\Rightarrow(N)$。
+**勘误复核中。** 旧 C 档 (3507) 的直接推导暂撤回，按 [CORRECTION](CORRECTION.md) 修正两个端点的系数，尚未得到 $\mathrm{GRH}\Rightarrow(N)$。
 
 ## 2. GRH 假设原文
 

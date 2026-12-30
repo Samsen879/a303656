@@ -25,13 +25,19 @@ def bounds():
     assert (x+1)/r<c
     assert (1+z)/D<h
     assert 4*(x-1)*(1-y)/(D*r)<c/l
-    B=c/F('3.14')*(4+loghi(h/(81*l)))
-    assert B<F('2.221') and B*t<F('3.141')
+    # Convert each endpoint in (1148) to the Poisson kernel (1147).
+    r=F(9,4)
+    left=9*l/(r*l)
+    right=(9*h/r**2)/(h/r)
+    assert left==right==4
+    assert F(2,1)*9*l/(2*r*l)==left and F(2,1)*(9*h/r**2)/(2*h/r)==right
+    B=c/F('3.14')*(left+right+loghi(h/(81*l)))
+    assert B<F('4.402') and B*t<F('6.225')
     M=(2*a-1)*(1-1/a)/(2*D)
     N=loghi(2*a)/2
     assert M<F('.506') and N<F('.35056')
-    assert F('.506')+F('3.141')/120+F(1,2**21)<F('.5322')
-    assert (F('.35056')+F('2.221')/120+F(1,2**21))*(1+F(1,2**20-1))<F('.3691')
+    assert F('.506')+F('6.225')/240+F(1,2**21)<F('.5322')
+    assert (F('.35056')+F('4.402')/240+F(1,2**21))*(1+F(1,2**20-1))<F('.3691')
     print('directed 1e-10',*[ceil(v*10**10) for v in (M,N,B*t,B)])
 def grid():
     # Extra floating smoke test only. All constants in the proof use bounds() above.
@@ -58,10 +64,10 @@ def direct():
                 labs+=len(pos)
                 s=F(7,10)*int(2*X).bit_length()
                 R=root(X)[0]*loglo(64*d)
-                assert len(pos)*s<=F(1,2*d)+F('.506')*X/d+F('3.141')*R
+                assert len(pos)*s<=F(1,2*d)+F('.506')*X/d+F('6.225')*R
                 # Round each summand to avoid a product of all prime denominators.
                 t=sum((10**15+p-1)//p for p in pos)
-                assert F(t,10**15)*X*s<=F(1,2*d)+F('.35056')*X/d+F('2.221')*R
+                assert F(t,10**15)*X*s<=F(1,2*d)+F('.35056')*X/d+F('4.402')*R
                 count+=1
     print('real inert with multiplicity',labs,'window tests',count,'PASS')
 if __name__=='__main__':bounds();grid();direct()

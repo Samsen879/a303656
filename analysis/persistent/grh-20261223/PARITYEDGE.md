@@ -1,5 +1,7 @@
 # 只给可解的零目标计分裂素数
 
+**更正。** 本文 (1219c) 用全质量。原 (1219) 仅作缩放后的表格界，常数与适用范围见 [CORRECTION](CORRECTION.md)。
+
 ## 1. 符号与主项（P-GRH-03、34 续 · CONDITIONAL）
 
 > 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。
@@ -14,12 +16,12 @@ $$
 $$
  \boxed{\begin{split}
  \sum_{p\in\mathcal P_b}\log p
- &\le\frac1{4d}+\frac{.506X}{2d}+3.141\sqrt X\log(64dc\sqrt{20}),\\
+ &\le\frac1{4d}+\frac{.506X}{2d}+6.225\sqrt X\log(64dc\sqrt{20}),\\
  \sum_{p\in\mathcal P_b}\frac{X\log p}{p}
- &\le\frac1{4d}+\frac{.35056X}{2d}+2.221\sqrt X\log(64dc\sqrt{20}).
- \end{split}}                                                          \tag{1219}
+ &\le\frac1{4d}+\frac{.35056X}{2d}+4.402\sqrt X\log(64dc\sqrt{20}).
+ \end{split}}                                                          \tag{1219c}
 $$
-这里只对 $\mathbb Q(\zeta_{[60,m]},9^{1/u},25^{1/v})$ 的 Dedekind zeta 直接用 GRH。**$3\mid m$ 时保留原 (1144)**，只对 $(m,u,v)$ 两族用 GRH。特别 $b=3$ 在这个范围根本不能从符号再省一半。
+这里只对 $\mathbb Q(\zeta_{[60,m]},9^{1/u},25^{1/v})$ 的 Dedekind zeta 直接用 GRH。**$3\mid m$ 时用 (1144c)**，只对 $(m,u,v)$ 两族用 GRH。特别 $b=3$ 在这个范围根本不能从符号再省一半。
 
 ## 2. 中间域的零点从何而来
 
@@ -56,7 +58,7 @@ $$
 $$
 (5) 的非负性仍然成立。事实上任一素理想在二次扩张中至多有分裂、惰性、分歧三种，按该处 $J/\mathfrak pJ$ 的维数证明，次数和为 2，三种 Euler 系数差均非负，不要求 2 一定分歧。每个 $p\in\mathcal P_b$ 完全分裂于 $K$，且 $-b$ 为模 $p$ 的非零平方，因 $p\nmid 30m$，故也完全分裂于 $F$，然后在 $F_1$ 惰性。其差贡献恰为 $\log p$。
 
-对 $F,F_1$ 重用 (6)–(8) 和 (1146)–(1149)。两域全虚，主项和 $J$ 用 $d'$，(8) 中的 $\log(2dc)$ 改为 $\log(2dc\sqrt{20})$，极点项用 $d'$。§2.2 已给重数包含与临界线性质，故得 (1219)。
+对 $F,F_1$ 重用 (6)–(8) 和 (1146)–(1149)。两域全虚，主项和 $J$ 用 $d'$，(8) 中的 $\log(2dc)$ 改为 $\log(2dc\sqrt{20})$，极点项用 $d'$。§2.2 已给重数包含与临界线性质，故得 (1219c)。以下引用 (1219) 的原表统一服从 [CORRECTION](CORRECTION.md)，即只在缩放后的素数质量上使用。
 
 再用 [EDGEWEIGHT §§1–4](EDGEWEIGHT.md) 的记号，现只计 $\mathcal P_b$ 内的惰性标签，符号条件始终不变；以下字母 $b$ 重新表示 (1208) 的格端点。对 $3\nmid C,\ a\le2^u$ 有
 $$
