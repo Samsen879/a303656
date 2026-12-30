@@ -1824,3 +1824,18 @@ sha256sum -c code/receipts/worklarge.sha256
 - 06:55　(2574) 扣除到第 21 片。1990241381 颗逐一访问，0 颗留在原价，第 4608 块合并 Gax≤183904993374371·10^-18，前缀四列 ≤.002434281574037。最大墙钟 360.627 秒、峰值 6016 KiB。qjoin 两种核对和 grantcheck 均通过。
 
 - 06:57　核对签名片数 13、14 配到第 21 片，重选 114 份计划并以独立有理程序核两类余量。第 4608 块 m=1 的最紧列分别可用 .092997251590、.093056266793。只在相应较长前缀使用，不能转到 (2998)。
+
+- 06:57–06:59　可用空间降至 470 MiB。检查本次早期生成的 .work/full4.bin，前两块 p0、p1 包含所需两轴指标及完整序。重核三文件 SHA-256，从两块独立流式还原两次，一次 cmp 全部 1514405056 字节，另一次 SHA-256 与旧收据相同，见 code/receipts/unpack4.txt。经 sandbox 自动审批通过，清理本次生成的单份未压缩副本 .work/full4.bin。以下命令可在旧前缀重放或旧的 worklarge.sha256 快照整表核验前恢复，需额外空间 1514405056 字节。旧快照仍包含该条目；不用整表时可直接比较流式 SHA，不需要落盘。
+
+~~~sh
+set -euo pipefail
+export TMPDIR="$PWD/.work"
+g++ -std=c++17 -Wall -Wextra -O3 code/unpack4.cpp -o .work/unpack4
+grep -E '  [.]work/p[01][.]pack$' code/receipts/worklarge.sha256 | sha256sum -c -
+.work/unpack4 2>.work/unpack4-a.log | sha256sum >.work/unpack4-sum.txt
+cat .work/unpack4-a.log .work/unpack4-sum.txt | cmp - code/receipts/unpack4.txt
+# 需要恢复 4·10^9 旧流时
+if ! test -e .work/full4.bin; then .work/unpack4 >.work/full4.bin; fi
+grep '  [.]work/full4[.]bin$' code/receipts/worklarge.sha256 | sha256sum -c -
+.work/unpack4 | cmp - .work/full4.bin
+~~~
