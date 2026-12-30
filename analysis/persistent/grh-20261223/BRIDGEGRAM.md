@@ -174,3 +174,113 @@ $$
 ~~~sh
 python3 -I -B -S code/bridgegram.py | cmp - code/receipts/bridgegram.txt
 ~~~
+
+## 6. 哪些分表可以一起用（P-GRH-47、98 续，PROVED）
+
+本节只用 (4405) 的约束，故可检验有限算术量 $\mathbf B_c$ 本身。按真 $q$ 分组，记 $G_0(S)$ 为两端都在 $S$ 内的原价。对任意可行点，$\widehat B$ 是 $B$ 把同一颗的两格相加后得到的半正定矩阵。对支撑在 $S$ 的非负数列 $z$ 写
+$$
+    \|z\|_{\widehat B}^2=\sum_{p,p'}\widehat B_{pp'} z_p z_{p'}
+                  \le\sum_{p,p'}K_{pp'}z_p z_{p'} .                   \tag{4415}
+$$
+左边的根号满足三角不等式。右边的逐项不等式只用于非负向量。真 $q$ 不同在左边也正交。记 $G_{31}=G_0(q\le31)$，$G_L=G_0(37\le q\le241)$。
+
+### 6.1 先按真 top 用完整子段
+
+* 对 $37\le q\le241$，用 [LOWDIRECT (3881)、(3894)](LOWDIRECT.md) 的 $\mathcal D$，取
+$$
+ P_L=\min\{G_L,(.030279871447+\mathcal D)^2\}.
+$$
+这两个数都上界本组的 $\|\mathbf1\|_{\widehat B}^2$，第二个甚至直接上界 $G_L$。其中每个 $d$ 只扣半份 $F_d$，另一半已用于压低已付数。
+* 把 $241<q<2^{24}$ 分为若干不重叠且有上界的完整子段 $S$。取 [BRIDGESIFT (3973)–(3974)](BRIDGESIFT.md) 的 $A,\rho,G_*$ 和 $\mathcal A(S)\le b_S$。可取该文 §6 的 28 段。置
+$$
+ \begin{split}
+ P_S&=\min\left\{G_0(S),\ b_S+\sum_{p,p':\ q_p=q_{p'}\in S}
+       [K_{pp'}-A_{pp'}]_+,\ (\sqrt{b_S}+\sqrt{G_*(S)})^2\right\},\\
+ P&= P_L+\sum_S P_S+ G_0(q\ge2^{24}).
+ \end{split}                                                        \tag{4416}
+$$
+前两项上界 $G_0(S)$。第三项用 (4415) 分 $\rho,1-\rho$，分别由 (3974) 的逐项比较给两平方界。只给 $\widehat B$ 取三角，不能推出 $G_0(S)$ 本身满足第三项。由真 top 正交，$P$ 上界 $q>31$ 的平方和。
+* 对 $q\le31$，在 (4407) 的 $\widehat b$ 上先整颗付 [Q31RANGE (4110)、(4120)](Q31RANGE.md) 并集，用 $a_L=.000001017270502340$。在其余同组标签上取 $N_D=\sum_{p:D_p=D}\Gamma_p$。选任意非负 $h_D$，$\mathcal B(h)$ 见 (4117)，对 $N_D>0$ 的真阶令 $\tau_p=\min(1,h_D/N_D)$。置
+$$
+   M_{31}=5\sum_D \frac{I(D)}D[N_D-h_D]_+,\qquad
+   V_{31}=\sum_{q_p=q_{p'}\le31}(1-\tau_p)(1-\tau_{p'})K_{pp'} .        \tag{4417}
+$$
+此处两端都在删掉上述并集的同组余表。由 (4407)，$\tau$ 份至多 $\mathcal B(h)$，余份至多 $M_{31}$。也可对余份与全体 $q>31$ 一起用 (4407) 的第一式及 (4415)。
+
+由此同时有
+$$
+ \boxed{\mathbf B_c\le\min\left\{
+ \sqrt{G_{31}+P},\
+     a_L+\mathcal B(h)+\min\{M_{31}+\sqrt P,\sqrt{V_{31}+P}\}
+                                 \right\}.}                         \tag{4418}
+$$
+例如 $h=H_{5,63}$，则 $a_L+\mathcal B(h)\le.000095757180879718$。无须预设其余素数也满足 $C\Gamma_p\le M^{1/5}$。本式的优点是说明还有哪些真价需要支付。单看 (3972) 的上界已大于 (4400) 的最小 $a_c^2$，所以这里没有合出所需总上界。
+
+### 6.2 不同分组重叠时的一次抵扣
+
+可把 (4410) 与不同的平方表合用。设有非负数 $v_{\alpha p}$，行号分成不交的组 $g$，每组给出
+$$
+       x_\alpha=\sum_p v_{\alpha p},\qquad
+                       \sum_{\alpha\in g}x_\alpha^2\le b_g .         \tag{4419}
+$$
+行只须留非零的有限个。**同一素数可以出现在多组中**。任取对称实矩阵 $W$ 和非负数 $\lambda_g$，只要求
+$$
+               \operatorname{diag}(\lambda_{g(\alpha)})-W\succeq0 .
+                                                                    \tag{4420}
+$$
+一个初等的充分条件是给出 $z_\alpha>0$ 满足
+$$
+     W_{\alpha\alpha}+
+          \sum_{\beta\ne\alpha}|W_{\alpha\beta}|z_\beta/z_\alpha
+                                  \le\lambda_{g(\alpha)} .
+$$
+逐对用 $2|s_\alpha s_\beta|\le s_\alpha^2z_\beta/z_\alpha+s_\beta^2z_\alpha/z_\beta$ 即得。更一般也可只要求 (4420) 的差矩阵在非负向量上非负。对任意有序项表 $T_{ij}=T_{ji}$ 写
+$$
+       A_{pp'}=\sum_{\alpha,\beta}v_{\alpha p}W_{\alpha\beta}v_{\beta p'}.
+$$
+则对任意单格系数 $l_i$ 都有
+$$
+ \boxed{\begin{aligned}
+  \mathrm{Cut}\Big(\sum_i l_i\pi_i+\sum_{ij}T_{ij}\pi_{ij}\Big)
+       \ \le\ \sum_g\lambda_g b_g+
+   \mathrm{Cut}\Big(\sum_i l_i\pi_i+
+                         \sum_{ij}[T_{ij}-A_{pp'}]_+\pi_{ij}\Big).
+ \end{aligned}}                                                     \tag{4421}
+$$
+证明只需观察每个有序素数对的概率和为 1，故对**同一张表**有
+$\sum_{ij} A_{pp'}\pi_{ij}=x^{\mathsf T} W x\le\sum_g\lambda_g b_g$。$W$ 取非负矩阵时，$A$ 也非负，无需保留任何 $T=0$ 的位置。允许负系数时，包括异轮在内的所有位置都要参加，或者先要求这些 $A$ 非负。若有多个 $W$ 分开使用，允许把它们的抵扣先相加再取正部，须同时付各自的 $\lambda_g b_g$。相同 $b_g$ 不能无代价重复使用。
+
+可在 (4409) 取 $T_{ij}=[1+H_{ij}]_+U_{ij}$，也可在 (4410) 取
+$$
+ l_i=5[1-z_i+u_i/10]_+L_i,\quad
+ T_{ij}=\tfrac12[Z_{ij}-(u_i+u_j)/2]_+U_{ij}.
+$$
+在后一情形要另付 $t/2$。抵扣再算割，不直接对未必半正定的核作相减。若正部中费用仍未知，保留其逐项余表即可。这也允许以一条带真 $q$ 的表和另一条带 $P^+(M)$ 的表同时支持同一颗。
+
+**三种可复用的行。** 每个表都以当前余表的任意子集为输入，故也可以先付 (4123) 及 (4417) 的额度，再对未付比例用 (4421)。使用比例 $0\le y_p\le1$ 时在 (4409) 的证明里把 $1$ 换成 $y_py_{p'}$，内积的 Cauchy 用 (4407) 里逐颗复制的 $y$。
+
+* 在小 top，给任意 $\rho_p\in[0,1]$，取 $v_{(q,d),p}=\mathbf1_{q=q_p,d\mid r_p}\sqrt{\kappa_q j(d)}\,\rho_p\Gamma_p I(r_p)/D_p$。这里 $j(d)=\sum_{e\mid d}\mu(e)d/(eI(d/e))$。若已知每个 $D$ 的 $\sum_{p:D_p=D}\rho_p\Gamma_p\le h_D$，则可直接用
+$$
+     b_g=\sum_{q\le31}\kappa_q\sum_d j(d)
+             \left(\sum_{D:\ P^+(D)=q,\ d\mid r}
+                           I(r)h_D/D\right)^2 .                     \tag{4422}
+$$
+  $D$ 限 (4117)。内层按 $D$ 定义 $r=D/q^{v_q(D)}$，$d$ 奇。这里的平方额度与该份额的一次额度是两个选项。取 $\rho_p=\tau_p$ 时也可在 (4418) 把 $a_L+\mathcal B(h)$ 中第二项改为与 $\sqrt{b_g}$ 的较小者。
+* 在 $37\le q\le241$ 用同形的 $v$，在 (3860) 的 $\mathcal L_q$ 取 $\rho_p=1$，其余取 (3880) 的 $\rho_p^\sharp$。可用 $b_g=.000915824368320$。确实由 LOWDIRECT §§8.2、9，约数列在 $\mathcal U_q$ 至多 $b_d-F_d$，合并低表后由 (3891)–(3892) 的 $\alpha=1$ 列可得。此用法不另扣 $F_d$。
+* 在 [BRIDGESIFT (3970)](BRIDGESIFT.md) 取行 $(q,d)$，其值为 $\mathbf1_{p\in\mathcal P_q,d\mid v_p}\sqrt{j(d)}\,y_p$，此处 $v_p,y_p$ 是 (3970) 的去顶幂数和权。相应 $b_g$ 可取 (3972) 的整个上界或原文 §6 各子段上界。此时 (4420) 取 $W=I$、$\lambda_g=1$，便回到 (3973) 的 $A$。这里 $\sqrt{j(d)}$ 只是表示已知非负常数的写法，最后的不等式若用有理上整，需对负项向相反方向处理。
+
+在前两种情形，（4419）确为这些份额的平方上界所需的表。把 $K$ 的两个 $Z$ 中较小的折扣改成 1，由 $I([r,r'])=I(r)I(r')/I((r,r'))$ 得
+$$
+  \rho_p\rho_{p'}K_{pp'}\le
+   \frac{\kappa_q\Gamma_p\Gamma_{p'}I(r_p)I(r_{p'})\rho_p\rho_{p'}}
+        {D_p D_{p'}}J((r_p,r_{p'}))=\sum_\alpha v_{\alpha p}v_{\alpha p'}
+$$
+（同轮时）。在 (4422) 展开并按 $D$ 合并即得第一种的预算。
+
+### 6.3 复核（P-GRH-84 续，FINITE COMPUTATION）
+
+[gramjoin.py](code/gramjoin.py) 读取 (4123)、(4117)、(3892) 和 (3972) 的原收据，以分数重核 (4418) 示例和三个分段。28 个小段各自上整的和为 $82863251275032705\cdot10^{-18}$，比 (3972) 的大段合计多 13 格。对两个支撑互斥的单位行、每项 $T=2$ 的两颗例子，原价 8。$W=4I$ 时付 8 还剩 4，$W$ 各项均取 2 时同付 8 且无余项，因 $4I-W\succeq0$。再在 4 颗、5 个相交支撑的 48 个例子中逐一穷举割核对 (4421) 和去正部的精确平移，其中 24 个含负的 $A$ 项。本例不是全桥段的节约量。
+
+~~~sh
+python3 -I -B -S code/gramjoin.py | cmp - code/receipts/gramjoin.txt
+~~~
