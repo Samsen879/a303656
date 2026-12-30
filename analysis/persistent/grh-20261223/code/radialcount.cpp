@@ -1,7 +1,12 @@
 // Here: bash code/radialcount.sh 2, also 1 and 3.
 #define SIFT_LIBRARY
 #include "pairedsift.cpp"
+#ifdef EXPANDED_FILTER
+#include "radialfilter.hpp"
+constexpr int cap=16;
+#else
 constexpr int cap=11;
+#endif
 using Trip=array<Col,3>;
 struct Marked{
     int N,R;
@@ -19,10 +24,16 @@ struct Marked{
         for(int j=min(last,cap);j>=0;j--){
             t.W=w[j];
             t.masses(p,b);
+#ifndef EXPANDED_FILTER
             if(j==cap){w[j]=t.W;continue;}
+#endif
             for(size_t a=0;a<t.W.size();a++){
                 U x=t.W[a];check(x>=w[j][a]);
                 U y=x-w[j][a];
+#ifdef EXPANDED_FILTER
+                if(extra_prime(p,R))y=upw(B(y)*(p-1)*(p-1),(p-2)*(p-2));
+                if(j==cap){w[j][a]=add(w[j][a],y);continue;}
+#endif
                 w[j][a]=add(w[j][a],up(y,p+1));
                 w[j+1][a]=add(w[j+1][a],y-y/(p+1));
             }
@@ -104,7 +115,11 @@ struct Marked{
     }
 };
 int main(int argc,char **argv){
+#ifdef EXPANDED_FILTER
+    check(argc==4);
+#else
     check(argc==3);
+#endif
     int c=stoi(argv[1]),test=stoi(argv[2]);
     check(c>=1&&c<=3&&(test==0||test==1));
     int R=test?105:15015,u=test?4:8,P=test?137:251;
@@ -114,6 +129,9 @@ int main(int argc,char **argv){
     for(int p=3;p<=P;p+=2)if(!comp[p]){
         if(p<=P/p)for(int f=p*p;f<=P;f+=2*p)comp[f]=true;
         acc.small(t,p,last++);
+#ifdef EXPANDED_FILTER
+        if(p==(test?23:97))filter_short(t,argv[3]);
+#endif
         if(last%10==0)cerr<<"p "<<p<<" CPU "<<double(clock())/CLOCKS_PER_SEC<<endl;
     }
     int r,b,k;Z z;check(bool(cin>>r>>b>>k>>z)&&r==P&&b==u&&k>0&&z==S);
@@ -129,7 +147,12 @@ int main(int argc,char **argv){
         acc.big(t,idx[g],ranges);
         cerr<<"gcd "<<g<<" CPU "<<double(clock())/CLOCKS_PER_SEC<<endl;
     }
-    cout<<"count,"<<R<<','<<P<<','<<u<<','<<c<<','<<S<<','<<cap<<endl;
+#ifdef EXPANDED_FILTER
+    cout<<"filtered,";
+#else
+    cout<<"count,";
+#endif
+    cout<<R<<','<<P<<','<<u<<','<<c<<','<<S<<','<<cap<<endl;
     for(int r=0;r<=cap;r++){
         cout<<r;for(auto& x:acc.fee[r])cout<<','<<x;
         cout<<'\n';
