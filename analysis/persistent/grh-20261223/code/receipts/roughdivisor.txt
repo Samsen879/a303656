@@ -1,0 +1,18 @@
+kernel upper x1e9 7328444745 1576451825
+k cells bound x1e9 1 16 693147197
+k cells bound x1e9 2 216 876553882
+k cells bound x1e9 3 510 180033397
+repeated cases x1e30 1 total x1e9 1749734475 charge x1e9 2924186250
+gain x1e12 843455 thresholds 101281863641 101270331841
+log2 j, b, pi, ceiling loss 12 10 73/1080 1632
+log2 j, b, pi, ceiling loss 13 11 37/660 1792
+log2 j, b, pi, ceiling loss 14 12 25/528 1950
+log2 j, b, pi, ceiling loss 16 14 11/312 2260
+log2 j, b, pi, ceiling loss 20 18 371/18360 2985
+log2 j, b, pi, ceiling loss 32 30 407/52200 4805
+log2 j, b, pi, ceiling loss 64 62 221/113460 9614
+log2 j, b, pi, ceiling loss 128 126 349/661500 18471
+log2 j, b, pi, ceiling loss 256 254 1655/10796016 34267
+log2 j, b, pi, ceiling loss 1024 1022 1501/93911580 106123
+inert, eligible, below, above, proper, repeated above 39321 107 82 25 10 5
+PASS
