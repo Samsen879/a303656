@@ -848,3 +848,16 @@ for i in 2 3 4; do
   cmp ".work/$f" "code/receipts/$f"
 done
 ~~~
+
+### 4.13 至 $3\cdot2^{42}$ 的计数与前两片（P-GRH-84 续，FINITE COMPUTATION）
+
+从第 5632 块起 §4.4 的 32 批新增 18223185987 颗，五片保留 6720528 颗，压缩流共 20760483 字节。第 5–34 片按 [SPACING §3](SPACING.md) 合计，两上界差的下界为 $17724105158028$ 个 $10^{-18}$。至第 6144 块，共 $226129417022$ 颗，逐段计数和 PI4 一致。第 0、1 片在整个前缀计 97991 颗，新增 1885 颗，有 18518485 次约数访问和 2597767239 个有序项。墙钟 20.7702 秒，CPU 6.15229 秒，峰值 993084 KiB。
+
+~~~sh
+set -euo pipefail
+python3 -I -B -S code/front.py count 6144 | cmp - code/receipts/count_6144.txt
+python3 -I -B -S code/spacing.py 5632 6144 5 | cmp - code/receipts/spacing5632_6144_5.txt
+bash code/fused.sh 6144 0 2
+python3 -I -B -S code/front.py fused .work/fused0_6144_0_2.csv
+cmp .work/fused0_6144_0_2.csv code/receipts/tiny0_6144_0_2.csv
+~~~
