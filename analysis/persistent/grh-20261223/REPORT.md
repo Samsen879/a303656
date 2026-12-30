@@ -86,6 +86,8 @@ $$
 
 [SOFTMOMENT (2755)–(2756)](SOFTMOMENT.md) 还能在 $v=1$ 的版本对所有 $d\mid C$ 同时扣除 $L_j(d)+U_j^+(d)$，逐颗取正部，右端仍为 $.101285807258$。这是因为固定 $d$ 后 $D\mid M/d$ 且 $M/d$ 互异。例如 $j\ge2^{23}$ 且 $C$ 有一个落在 $[X^{1/6-.01},X^{1/6+.02}]$ 内的约数时，即使 $C>X^{1/4}$，也可扣到 $X^{.292295003}$。
 
+[ALLINDICES (2765)–(2766)](ALLINDICES.md) 进一步使用两个指标的所有约数对，其最小公倍数不超过 $\sqrt X$。新增总费用至多 $5/(4096\cdot255)$。在 $j\ge4096$、$P^+([A,B])\le X^{.02}$ 时，非零型有正费还须 $9.261P^2>MX^{.521737251}$。这两种条件仍缺完整的尾界。
+
 ### 3.2 可以独立代替 (2664) 的其他输入
 
 还有一个按列逐颗分配的条件 [CONE (2660)](CONE.md)。对每个 $c$，先固定 [MIXPLAN §3](MIXPLAN.md) 的一整行。之后对每张有限的真阶表和每套允许类型，按 (2657)–(2659) 可把每颗拆为三份，分别用相同 top 的二阶矩、单颗的均值与二阶折扣、相同 $D$ 的总额度，使剩余费用至多本列的 $b'_{mc}$。远段允许类型必须按 (2532)–(2533) 精确筛选。可用 (2543a) 逐精度消掉对数指数项。**同一行须适用于所有表。** (2660) 仍未证。
@@ -207,6 +209,7 @@ python3 -I -B -S code/rigidity.py | cmp - "$r/rigidity.txt"
 python3 -I -B -S code/envelope.py | cmp - "$r/envelope.txt"
 python3 -I -B -S code/checkenvelope.py | cmp - "$r/checkenvelope.txt"
 python3 -I -B -S code/softmoment.py | cmp - "$r/softmoment.txt"
+python3 -I -B -S code/allindices.py | cmp - "$r/allindices.txt"
 ~~~
 
 上游完整生成命令分别见 [GRH §5.1、§12](GRH.md)、[FOLD](FOLD.md)、[FRONT §6.12](FRONT.md)、[PAIDMIX §§6–7](PAIDMIX.md)、[TOPCUT §4](TOPCUT.md)、[MIXPLAN §4](MIXPLAN.md)。使用 Python 3 标准库、C++17，部分程序需 OpenMP 或 GMP。大文件只保留生成说明和 SHA-256，见 [LOG](LOG.md) 和 [收据目录](code/receipts/)。
