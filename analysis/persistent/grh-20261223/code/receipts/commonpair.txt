@@ -6,3 +6,9 @@ Schur group-type tests 7046 projection cells 32133 cells with multiple primes 52
 (3951) lower x1e7 [2469797, 2487864, 2494523, 2497399, 2498734, 2499376, 2499690, 2499845, 2499923, 2499961, 2499980]
 (3952) lower log2 margins x1000 [54982, 38966, 201210]
 true (j,C) groups 54 truncations 378 (3949) hits 6093 integer tail checks 24
+(3956) residual exponent upper x1e6 [31, 16, 8, 4]
+(3956) toy shapes [('middle', 34445), ('one', 5801), ('square', 90), ('two', 619)] (3958) toy choices [(1, 19826), (2, 2155), (3, 2449)]
+angular constants (3961)-(3969) OK; optional W coefficient log2 -580 window cost coefficient log2 -97
+(3962) toy subsets 68 retained 171201
+(3965) subgroup sieve tests 45
+(3964) groups 20 atoms 4612 true smooth projections 19794 direct line counts 15850

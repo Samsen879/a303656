@@ -2,8 +2,8 @@
 from collections import Counter, defaultdict
 from fractions import Fraction as F
 from functools import lru_cache
-from itertools import product
-from math import factorial, gcd, lcm, prod
+from itertools import combinations, product
+from math import comb, factorial, gcd, lcm, prod
 from pathlib import Path
 import sys
 
@@ -430,6 +430,203 @@ def extra_coupon(points):
           "(3949) hits",usable,"integer tail checks",trials)
 
 
+def divisor_constants():
+    eta=F(85+3*8192,2**8192)
+    phi=F(".694")/(F(".69")*8191-F("1.40")*13-6)
+    assert F(".694")/(F(".69")*8191-F(".70")*13-1)<F(".0002")
+    assert F(".2699")+eta < F(".27")*(1-phi)
+    assert 2*(F(".5")-F("1.5")*F(".27")) > F(".27")/2
+    assert F("1.5")*(F(".5")-F(".27"))>F(".2699")
+    c=F(".2539")
+    beta=(c+eta)/(1-phi)
+    assert 31*c/32+beta<F(".5")
+    assert beta-c<F(".000032")<F(".21")/32
+    row_bounds=[]
+    for a,cap in ((13,31),(14,16),(15,8),(16,4)):
+        l=2**a
+        phi0=F(".694")/(F(".69")*(l-1)-F("1.40")*a-6)
+        eta0=F(85+3*l,2**l)
+        c=F(".250000001")
+        beta=(c+eta0)/(1-phi0)
+        assert max(c+beta-F(".5"),beta-c)<F(cap,10**6)
+        assert beta/2<F(".126")
+        row_bounds.append(cap)
+    assert -F(".000032")<F(".5")-2*c-(F(".5")-c)*phi-F(85+5*8192,2**8192)
+    assert F(".7498")+c-1+F(".000032")*3 < -F(".0001")
+    assert (F("2.1")**3*2)<32
+    assert 180<2**8
+    assert F(".0002")+F(".2699")+F(".135")-F(".5")< -F(".09")
+    assert F(".095")*6>F(".5")
+    assert F(".005")*8191>40 and 2**40>8192*8
+    assert F(".10")*8191>31 and F(1,2**31)<F(1,10**9)
+    assert F(".72")*8191>30 and 5*F(".0001")<F(".21")/32
+    assert 64*80 < 2**13
+    assert F(".694")-1+F(".28")-1+F(".005")==-F("1.021")
+    assert F(".694")-1-F(".72")==-F("1.026")
+    assert 640*(2**11+6)+160*(256+1)<2**23
+    assert F(".021")*8191 > 130+23+1+8 and F(4)/F(".021")<256
+    print("(3956) residual exponent upper x1e6",row_bounds)
+
+
+def divisor_shapes():
+    shapes=Counter()
+    types=Counter()
+    for C in range(3,2**14,2):
+        ps=sorted((s for s,e in factors(C) for _ in range(e)),reverse=True)
+        ell=ps[0]
+        ds=divisors(C)
+        # c=m/100 and beta=b/100 are toy parameters for (3955)-(3956).
+        for m,b in ((23,24),(24,25),(24,27),(25,26),(26,27)):
+            lo,hi=C**b,C**(50-b)
+            if any(t*t>=lo and t<=hi for t in (d**m for d in ds)):
+                shapes["middle"]+=1
+                continue
+            assert m+b>50
+            if ell**m>hi:
+                assert (C//ell)**m<C**(m+b-50)
+                shapes["one"]+=1
+            else:
+                s=ps[1]
+                assert s**(2*m)>C**(100-3*b)
+                a=C//(ell*s)
+                assert (a*ell)**(2*m)<lo
+                assert (a*ell)**m<s**m*C**(b-m)
+                shapes["two" if ell!=s else "square"]+=1
+        for V,T in ((1,2),(2,4),(3,5)):
+            if C<(V*T)**2:
+                continue
+            if ell**2>=C:
+                types[1]+=1
+                continue
+            n=C//ell
+            if (ell*V*T)**2>C and (ps[1]*V*T)**2>=C:
+                s=ps[1]
+                assert C<n**2<=C*(V*T)**2 and 1<n//s<=(V*T)**2
+                assert ps[-1]<=(V*T)**2
+                types[3]+=1
+                continue
+            d=1
+            for s in ps:
+                d*=s
+                if d*d>=C*V**2:
+                    break
+            assert d*d>=C*V**2 and d*T<=C and C%d==0
+            types[2]+=1
+    assert all(shapes[k] for k in ("one","two","middle","square"))
+    assert all(types[k] for k in (1,2,3))
+    print("(3956) toy shapes",sorted(shapes.items()),
+          "(3958) toy choices",sorted(types.items()))
+
+
+def angular_constants():
+    assert F(".88")/8==F(".11")
+    assert 1-F(".11")/F(".112")==F(1,56)>F(1,64)
+    assert 8*F(8,7)**7>20
+    for z,L,logbound in ((2,14,25),(4,4096,29)):
+        assert F(z**8,20*L)<1
+        assert F(512*z**7)/(1-F(z**8,20*L))**2 < 2**logbound
+    assert F(".126")*3+F(".112")==F(".49")
+    assert F(".0045")*8191>36
+    assert F(".003")*2**36>20510*8192+32
+    assert F(".0045")*F(".69")*8191>1
+    assert 3**3>2**4
+    assert F("2.02")*6>F("5.95")+F("8.75")*F(".701")
+    assert F("1.42")**2>2 and F("2.42")*(F("2.02")*(3+F(4,27))+F(".70")/27)<16
+    assert 3/(2*F(".69"))<F("2.2")
+    assert F(".126")*3+2*F(".004")+F(".112")+F(2,2**36)+F(".0002")<F(".5")
+    assert F("14")*F(".0045")+F(".0045")==F(".0675")
+    assert (122-25-6-1)*F(".69")>61
+    assert F(".0675")+F(".90")==F(".9675")
+    assert 2**20*8192 < 2**(8191*9//10)
+    assert F(40,3)*640*4 < 2**16
+    assert F(".0325")*8191>138+7+110 and 4/F(".0325")<128
+    assert F(".69")*8191>2**12
+    assert 23+13 < F(".0045")*8191
+    assert 580+17*13 < F(".10")*8191
+    assert F(".10")*F(".69")*8191>17
+    assert F(".003")*2**23>20510+32
+    assert F(".498")+F(2,2**35)+F(".0002")<F(".5")
+    assert F(".250000001")-F(".001")>F(".249999999")-F(".001")>F(".24")
+    assert 138+23*15-580==-97 and F(".69")**2*8190>2**11
+    assert 97+11>100+1
+    assert sum(F(1,2**k) for k in (64,64,75,63,70,100)) < F(1,2**60)
+    print("angular constants (3961)-(3969) OK; optional W coefficient log2",-580,
+          "window cost coefficient log2",-97)
+
+
+def subset_test():
+    ps=[s for s in range(3,200,2) if factors(s)==((s,1),)]
+    tested=kept=0
+    for h in range(34):
+        for shape in (0,1):
+            bs=ps[:h]
+            m=prod(s**(1+(i%5 if shape else 0)) for i,s in enumerate(bs))
+            k=h//8
+            count=sum(prod(c)**55<=m**7 for c in combinations(bs,k))
+            assert count*56>=comb(h,k) and comb(h,k)*(h+1)>=20**k
+            assert 2**h<=2**25*count*14**k and 4**h<=2**29*count*4096**k
+            kept+=count
+            tested+=1
+    print("(3962) toy subsets",tested,"retained",kept)
+
+
+def subgroup_sieve():
+    tested=0
+    for uw in (1,3,5,9,15,25,63,105,3*5*7*11):
+        for y in (3,7,11,15,29):
+            ds=[i for i in range(1,y+1,2) if mu(i)]
+            def g(i):
+                return F(1,i)*J0(uw*i)/J0(uw)
+            b={d:prod((g(s)/(1-g(s)) for s,_ in factors(d)),start=F(1)) for d in ds}
+            G=sum(b.values())
+            assert G>=sum(F(1,j) for j in range(1,y+1,2))
+            lam={d:sum(mu(v//d)*mu(v)*b[v] for v in ds if v%d==0)/(G*g(d)) for d in ds}
+            assert lam[1]==1 and max(map(abs,lam.values()))<=1
+            assert sum(lam[i]*lam[j]*g(lcm(i,j)) for i in ds for j in ds)==1/G
+            tested+=1
+    print("(3965) subgroup sieve tests",tested)
+
+
+def projection_test(points):
+    groups=atoms=0
+    for T in (1,3,5,7,9,11,15,21,25,27):
+        for E in (T,3*T):
+            vec=[(i,j) for i in range(E) for j in range(E) if (i*T)%E==(j*T)%E==0]
+            mass=excess=0
+            for x in range(T):
+                for z in range(T):
+                    count=sum((u*x+v*z)%E==0 for u,v in vec)
+                    assert count==T*gcd(T,x,z)
+                    wt=1
+                    for s,b in factors(T):
+                        m=s**b
+                        index=(x%m)*m+z%m
+                        wt*=2 if index<m*m//2 else int(index==m*m//2)
+                    mass+=wt
+                    excess+=wt*gcd(T,x,z)
+                    atoms+=1
+            assert mass==T**2
+            assert F(excess,mass)<=prod(1+F(2,s) for s,_ in factors(T))
+            groups+=1
+    true_tests=lines=0
+    for t in points:
+        for u in divisors(t.C):
+            m=(t.p-1)//(2*u)
+            for y in (3,7,29):
+                E=prod(s**b for s,b in factors(m) if s<=y)
+                T=prod(s**b for s,b in factors(t.D) if s<=y)
+                assert E//gcd(E,t.C//u)==T and gcd(m//E,t.D)==t.D//T
+                assert all(s>y for s,_ in factors(m//E))
+                true_tests+=1
+                if T<=21:
+                    a=Counter(pow(9,(m//E)*i,t.p) for i in range(T))
+                    b=Counter(pow(25,(m//E)*i,t.p) for i in range(T))
+                    assert sum(v*b[k] for k,v in a.items())==T
+                    lines+=1
+    print("(3964) groups",groups,"atoms",atoms,"true smooth projections",true_tests,
+          "direct line counts",lines)
+
+
 if __name__=="__main__":
     constants()
     sieve()
@@ -438,3 +635,9 @@ if __name__=="__main__":
     toy_schur(points)
     extra_constants()
     extra_coupon(points)
+    divisor_constants()
+    divisor_shapes()
+    angular_constants()
+    subset_test()
+    subgroup_sieve()
+    projection_test(points)
