@@ -38,7 +38,7 @@ assert all(x[0] < y[0] for x,y in zip(bands,bands[1:]))
 print('z', *[v for j,v in bands])
 current=doc
 assert doc.count("$$")%2==0
-for stem in ("CORRECTION","TRIANGLE47","SCALEDCHAIN","INDEXHOLDER","DESCENDCOST","COMMONHEIGHT","BRIDGETOP"):
+for stem in ("CORRECTION","TRIANGLE47","SCALEDCHAIN","INDEXHOLDER","DESCENDCOST","COMMONHEIGHT","BRIDGETOP","FULLMASS","TRIANGLE88","WORDPAIRS"):
     checkdoc=Path(stem+".md").read_text()
     assert assumption in checkdoc.splitlines() and checkdoc.count("$$")%2==0
 # The historical numbers are arithmetic inputs for the revised calculation.
@@ -159,4 +159,22 @@ assert "(3690)" in Path('COMMONHEIGHT.md').read_text()
 assert "另设 REPORT §§3.1.1–3.1.3" in current
 print('after cuts',cutlim,'slack floor x1e18',int(10**18*(min(slacks)-cutcost)))
 print('corrected',lim,'slack x1e18',int(10**18*min(slacks)))
+full=fields("code/receipts/fullmass.txt")
+assert full[-1]==["PASS"] and full[-2][0:4]==["common","sufficient","grid","x1e12"]
+fulllim, = re.findall(r'\\le (\.\d+) \.\\quad\}\s*\\tag\{3900\}', current)
+new=F(fulllim)
+assert F(lim)<new==F('.101611277229')==F(int(full[-2][-1]),10**12)
+assert r"\le"+fulllim+"$" in current
+ss=[]
+for i,(c,cash,norm,limit,margin) in enumerate(full[-6:-2]):
+    assert c==format(i,'02b')
+    value,gap=read_row(current,c+' full')
+    assert F(value)==F(int(limit),10**12) and int(gap)==int(margin)
+    # Also check the value using the two rounded ceilings, separately.
+    ss.append(F(1,5)-new-F(int(cash)+int(norm),10**18))
+    assert ss[-1]>=F(int(gap)-2,10**18)+F(value)-new
+assert min(ss)==ss[2]>=F(423356,10**18)>cutcost
+assert F(int(full[-3][-1]),10**18)<cutcost<ss[3]
+assert F('.010589738948466307')>new*new
+print('full',fulllim,'rounded slack net floor x1e18',int(10**18*(min(ss)-cutcost)))
 print('PASS')

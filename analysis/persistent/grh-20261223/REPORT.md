@@ -2,7 +2,7 @@
 
 ## 1. 一句话结论
 
-**C 档。** 在 P212 的 GRH 下，原 schedule C 的 (12) 已归约为 (3750)，仍缺有限桥段与远端真阶的联合上界，尚未证明 GRH 单独推出 (N)。
+**C 档。** 在 P212 的 GRH 下，原 schedule C 的 (12) 已归约为 (3900)，仍缺有限桥段与远端真阶的联合上界，尚未证明 GRH 单独推出 (N)。
 
 ## 2. GRH 假设原文
 
@@ -16,7 +16,7 @@
 
 ### 3.1 CONDITIONAL（P-GRH-100 续）
 
-在 $\mathrm{GRH}_{9,25}$ 下，**另假设 §3.1.3 的 (3750)**，则 [D-CRIT §10 (12)](../../wave4/rounds/R01/S1-A-D-CRIT/report.md) 在原 schedule C 和同一个新旧全体历史下，对每个有限面板的新集给出严格小于 $1/25$ 的平方费用上界。因而得到 **(N)**。即对每个 $c=(c_1,c_2)\in\{0,1\}^2$、每个有限互异惰性素数集 $P$（$p>3,\ p\equiv3\bmod4$）和所有一次选定的 $z_p\in\mathbb F_p$，有
+在 $\mathrm{GRH}_{9,25}$ 下，**另假设 §3.1.3 的 (3900)**，则 [D-CRIT §10 (12)](../../wave4/rounds/R01/S1-A-D-CRIT/report.md) 在原 schedule C 和同一个新旧全体历史下，对每个有限面板的新集给出严格小于 $1/25$ 的平方费用上界。因而得到 **(N)**。即对每个 $c=(c_1,c_2)\in\{0,1\}^2$、每个有限互异惰性素数集 $P$（$p>3,\ p\equiv3\bmod4$）和所有一次选定的 $z_p\in\mathbb F_p$，有
 $$
  \exists(a,b)\in\mathbb Z^2\quad\forall p\in P,\qquad
        3^{c_1}9^a+5^{c_2}25^b\ne z_p\pmod p .
@@ -111,14 +111,21 @@ $$
       \le .101182810893 .\quad}                                       \tag{3750}
 $$
 
-**UNRESOLVED。** (3682) 蕴涵 (3750)，只需验证后者。例如将指数函数在 $\sigma=1/2$ 处取值，$a=1,2,4,16$ 时，[COMMONHEIGHT (3749)](COMMONHEIGHT.md) 给出的充分删除指数依次为 $3/8,3/8,5/16,17/64$。此行仅说明指数随比值的变化。真素数须代回实际 $\sigma=\ln(q^a)/\ln D$，因为精确的 $1/2$ 会与 $q^a\Vert D$ 冲突。须同时有 $b\ge256$ 且
+保留 (3750) 作缩放版的比较。用同一左边和新的全质量证明，**实际只须下式**。
+$$
+ \boxed{\quad \mathbf S_{\rm GRH}^{\rm full}\colon\quad
+  \sqrt{G_0}+5\sum_{p>2^{256}}\frac{K}{M}
+        [\max(F_0,F_1)-L_j(C)]_+
+      \le .101611277229 .\quad}                                       \tag{3900}
+$$
+**UNRESOLVED。** (3682) 蕴涵 (3750)，(3750) 蕴涵 (3900)。例如将指数函数在 $\sigma=1/2$ 处取值，$a=1,2,4,16$ 时，[COMMONHEIGHT (3749)](COMMONHEIGHT.md) 给出的充分删除指数依次为 $3/8,3/8,5/16,17/64$。此行仅说明指数随比值的变化。真素数须代回实际 $\sigma=\ln(q^a)/\ln D$，因为精确的 $1/2$ 会与 $q^a\Vert D$ 冲突。须同时有 $b\ge256$ 且
 $\ln p\ge 2^{65}a^2(b+2)^6 I(r)\sqrt{\tau(r)}D^{\gamma_+}$，$\tau$ 计正因子。对于 $D$ 与 $X^{3/4}$ 同量级时的典型参数，这一删除条件很弱。
 
 ### 3.2 修正前后的区别
 
 (3682) 沿用原 (3507) 的**左边**。勘误后 (3507)、(3610)、(3632) 的历史右端都不能直接用。[CORRECTION](CORRECTION.md) 列明旧证漏掉的系数及受影响的调用。[ARCHIVE3507 §§3–4](ARCHIVE3507.md) 保留原编号、备选变体和旧表，供重放和查证依赖。此前各文指向本报告的历史预算及旧版 §3.2 均按该存档查找。
 
-[THINREAD (3557)–(3566)](THINREAD.md) 和 [REALBLOCK (3581)–(3599)](REALBLOCK.md) 的反演、二次型只涉及算术左边。使用它们时须将比较数同步改为 (3682)，这两种改写都没有给出所需上界。反演仅取第二族中对应的 $(m_i,t,t)$ 或 $(M,t,t)$ 的 Dedekind zeta 零点，$m_i,t$ 按各文定义。
+[THINREAD (3557)–(3566)](THINREAD.md) 和 [REALBLOCK (3581)–(3599)](REALBLOCK.md) 的反演、二次型只涉及算术左边。使用它们时须将比较数对原左端同步改为 [FULLMASS (3801)](FULLMASS.md) 的 $.101611277229$，这两种改写都没有给出所需上界。反演仅取第二族中对应的 $(m_i,t,t)$ 或 $(M,t,t)$ 的 Dedekind zeta 零点，$m_i,t$ 按各文定义。
 
 ### 3.3 一条与 T 等价的独立检验
 
@@ -130,7 +137,7 @@ $\ln p\ge 2^{65}a^2(b+2)^6 I(r)\sqrt{\tau(r)}D^{\gamma_+}$，$\tau$ 计正因子
 
 ## 4. 证明
 
-### 4.1 由 (3750) 到原 (12) 与 (N)
+### 4.1 由 (3900) 到原 (12) 与 (N)
 
 **原历史。** 取任意有限面板，令 $O$ 是 $p\le10^7$ 部分，$V$ 是其余部分。按素数递增同时揭示两轴完整 prime-primary 坐标，$\ell$ 轮到期的是 $q=\ell$ 的标签。用 D-CRIT §§2–4 的扭曲测度 $P_{<\ell}$，令 $\alpha_{V,\ell}$ 为固定较低位后新坏并集在该轮的比例。把每轮视为一个实函数空间，内积和范数取
 $$
@@ -148,7 +155,7 @@ $$
              \frac{59X}{100d}+\frac{32}5\sqrt X\log(4dc_*)\right\}.
 $$
 
-**修正后的分裂界。** 只在求和时把一份素数计数测度乘 $\theta=.99$。对上面的两族 $(m,u,v)$，由 [TRIANGLE47 (3641)](TRIANGLE47.md)
+**先证较强输入 (3750) 所需的分裂界。** 只在求和时把一份素数计数测度乘 $\theta=.99$。对上面的两族 $(m,u,v)$，由 [TRIANGLE47 (3641)](TRIANGLE47.md)
 $$
  \begin{split}
   \sum_p\log p&\le\frac1{2d}+.51108 X/d+
@@ -191,6 +198,41 @@ $$
 $$
 与首次越线矛盾。这里 $2^{-42}+2^{-46}<242\cdot10^{-15}$，而四列按共同最小值计算的严格余量均大于 $650\cdot10^{-15}$。结论 $\|\alpha_V\|^2<1/25$ 适用于每个有限面板。
 
+**按实际支撑收回的质量。** [RADICALDISC (3780)–(3781)](RADICALDISC.md) 给 $\operatorname{rd}(K(i))\le2\mathcal D$，其中 $K=\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$，
+$$
+ \mathcal D=c_*\prod_{\ell^t\Vert m}\ell^{t+(2U_\ell-1)/(\ell-1)},\qquad
+ U_\ell=\begin{cases}
+ 2-\ell^{-a}-\ell^{-b},&\ell=3,5,\\
+ 1-\ell^{-\max(a,b)},&\ell\ge7,
+ \end{cases}\qquad a=v_\ell u,\quad b=v_\ell v.
+$$
+乘积只取素数。这一步在相邻的纯根式域间用全虚域的函数方程，不加 GRH。对 (1565) 需要添加二次根且非空的列取 $\chi=\sqrt{20},d'=2d$，其余非空列取 $\chi=1,d'=d$。仿照上述同一份容斥，自动列对两族 $(m,u,v)$，添加根的列对第一族 $([60,m],u,v)$ 按 (1220) 用 GRH。由 [TRIANGLE88 (3792)](TRIANGLE88.md)，在 $p>5$ 的所用列上
+$$
+ \sum_p X\ln p/p \le (1/2+.350512 X)/d'
+                          + 2.4652\sqrt X\ln(15\chi\mathcal D).
+$$
+另有 $\sum_p\ln p$ 的系数 $.505913,2.4652\sqrt2$。在 47 等分权里也能把对数中的 $dc_*$ 换成 $\mathcal D$，添根时仍乘 $\chi$。以下三项论证使它们适用于整张表。
+
+* [FULLMASS §§2–3](FULLMASS.md) 逐项处理单轴、双轴和较大 $C$，中段则对带内全部共同指标按 $1/(C\varphi(C))$ 加权，分 $3\mid C$ 与否。在未缩短的带上，分裂误差的加权比小于 $.89$，因为分子为 $\sum C$，分母为 $2^{3h}\sum1/(C\varphi(C))$，$h$ 为带的上端。缩短的末段用 (3805) 逐项估。实际历史先按同样的权合计再平方，(3816) 保留交叉项。
+* [同文 §4](FULLMASS.md) 对两套各 2240 个子带替换格直接支付 (1563)–(1564)。每次按 $R=2^{z-U}$ 的值在 $1/8$ 处分段，所有容斥项共用一个平滑权。这里 $z$ 是约数长度。高幂按 (3827)–(3829) 付到原分母，再用子带上整。
+* [同文 §5](FULLMASS.md) 保持整数 Schur 搭档求和。另一端的短约数 $w$ 若含 3 或不超过截点的 $.89$ 倍，可保留至少 $.0011$ 的比例。过长的 $w$ 用 $3w$ 对应的剩余正项支付。连 $q$ 求和时在同一格 $k$ 内使用 $(w,k)\mapsto(3w,k)$ 的单射，每个目标只用一次。由此 (3839) 仍可用 $.008146564760$。
+
+于是 (3840) 一次价 $D_c^{\rm full}$ 已包含 $.000003191568350+.000037002502$，原平方价 $Q_c$ 按全质量使用。[全质量证书](code/receipts/fullmass.txt) 得
+
+|parity|$b_c^{\rm full}$|$10^{18}(.2-D_c^{\rm full}-\sqrt{Q_c}-b_c^{\rm full})$ 下界|
+|---|---:|---:|
+|00 full|.113728335464|847302|
+|01 full|.127742920648|951721|
+|10 full|.101611277229|423357|
+|11 full|.109168110239|83574|
+
+这时先前两项扣除的内积证明不变。11 列自己的严格差不足 $242000\cdot10^{-18}$，使用共同值时该列还余 $.109168110239-.101611277229$。四列按**同一最小值**的严格差都至少为 $423357\cdot10^{-18}$。因此 (3900) 给
+$$
+ \langle F,\alpha\rangle\le
+ D_c^{\rm full}+\sqrt{Q_c}+.101611277229+2^{-42}+2^{-46}<1/5 .
+$$
+这也与首次越线矛盾。
+
 D-CRIT §9.9 给旧部分 $B_O\le.626804<.64$，该界用 (4) 对全体低位历史有效。由 (12) 的两次 Cauchy 得总费用 $<(.8+.2)^2=1$。D-CRIT (3) 给出同一避点，证得 (N)。
 
 ### 4.2 后续蕴涵的精确范围
@@ -223,17 +265,20 @@ r=code/receipts
 python3 -I -B -S code/statement.py | cmp - "$r/statement.txt"
 python3 -I -B -S code/logsplit.py | cmp - "$r/logsplit.txt"
 python3 -I -B -S code/triangle47.py | cmp - "$r/triangle47.txt"
+python3 -I -B -S code/radicaldisc.py | cmp - "$r/radicaldisc.txt"
+python3 -I -B -S code/triangle88.py | cmp - "$r/triangle88.txt"
 python3 -I -B -S code/indexholder.py | cmp - "$r/indexholder.txt"
 python3 -I -B -S code/descendcheck.py | cmp - "$r/descendcheck.txt"
 python3 -I -B -S code/descendcost.py | cmp - "$r/descendcost.txt"
 python3 -I -B -S code/mixplancheck.py 16 cut "$r/mixplan16_cut.txt" | cmp - "$r/mixcheck16_cut.txt"
 python3 -I -B -S code/scaledchain.py | cmp - "$r/scaledchain.txt"
+python3 -I -B -S code/fullmass.py | cmp - "$r/fullmass.txt"
 python3 -I -B -S code/packetwidth.py | cmp - "$r/packetwidth.txt"
 python3 -I -B -S code/bridgetop.py | cmp - "$r/bridgetop.txt"
 python3 -I -B -S code/commonheight.py | cmp - "$r/commonheight.txt"
 ~~~
 
-[TRIANGLE47 §2.1](TRIANGLE47.md) 核对 32,770 个有理圆周点，并用导数界覆盖中间所有角度。程序把梯形两主项和两个零点系数乘 $10^9$ 上整为 511079185、353947497、3172082002、2243000000。用旧分裂表时还要乘 $.99$。[DESCENDCOST §6](DESCENDCOST.md) 对 24,000 个缩尺分类例和 278,771 个实际有序搭档核验，其中 201,704 个跨窗。768 个窗的第二类共用 484 段递减权。上述有限检查均不验证零点假设。
+[TRIANGLE47 §2.1](TRIANGLE47.md) 核对 32,770 个有理圆周点，并用导数界覆盖中间所有角度。程序把梯形两主项和两个零点系数乘 $10^9$ 上整为 511079185、353947497、3172082002、2243000000。(3750) 用分裂表时乘 $.99$。(3900) 另核 88 等分的 65538 个有理圆周点、29 万余组局部判别式参数及 (3838) 的 256 个格。[DESCENDCOST §6](DESCENDCOST.md) 对 24,000 个缩尺分类例和 278,771 个实际有序搭档核验，其中 201,704 个跨窗。768 个窗的第二类共用 484 段递减权。上述有限检查均不验证零点假设。
 
 上游完整生成命令分别见 [GRH §5.1、§12](GRH.md)、[FOLD](FOLD.md)、[FRONT §6.20](FRONT.md)、[PAIDMIX §§6–7](PAIDMIX.md)、[TOPCUT §4](TOPCUT.md)、[MIXPLAN §4](MIXPLAN.md)。使用 Python 3 标准库、C++17，部分程序需 OpenMP 或 GMP。大文件只保留生成说明和 SHA-256，见 [LOG](LOG.md) 和 [收据目录](code/receipts/)。
 
@@ -245,24 +290,24 @@ python3 -I -B -S code/commonheight.py | cmp - "$r/commonheight.txt"
 
 1. **从几乎所有素数的大阶跳到加权尾。** [GRH §4](GRH.md) 按 P207 (F9) 的全范围、第一族 $(n,n,1),(n,1,n)$ 的奇模数 GRH，说明 P196 平滑面板上的必要条件已满足。但是即使数量少，共同阶和相同低位方向会在平方中成对累积。P212 从窗号 $2^{10017}$ 开始的长轴界也不控制全部交叉。
 
-2. **逐域的绝对误差不足以控制同一批真阶。** 对共同指标 $C$，(3641) 的域次数为 $C^2\varphi(C)$。当 $C\asymp X^{1/4}$，即使先不计 $I(r)$，用 $\ln p\ge\ln X$ 将误差换回人数后，逐个 $C$ 的误差界仍有 $\sqrt X$ 量级。再乘每颗的 $C/M$ 并对这一带的奇数 $C$ 相加，每窗的误差上界已不能趋零。更换一个固定常数不能改变幂次。[JOINTTRACE (2229)–(2231)](JOINTTRACE.md) 与 [THREECHAIN (3064)–(3071)](THREECHAIN.md) 讨论了放松到形式阶表后丢失的真底数约束。这些表不来自同一对整数 3 和 5。不能把这种估计的局限表述为 GRH 与 (3682) 的逻辑独立性。
+2. **逐域的绝对误差不足以控制同一批真阶。** 对共同指标 $C$，(3641) 的域次数为 $C^2\varphi(C)$。当 $C\asymp X^{1/4}$，即使先不计 $I(r)$，用 $\ln p\ge\ln X$ 将误差换回人数后，逐个 $C$ 的误差界仍有 $\sqrt X$ 量级。再乘每颗的 $C/M$ 并对这一带的奇数 $C$ 相加，每窗的误差上界已不能趋零。更换一个固定常数不能改变幂次。[JOINTTRACE (2229)–(2231)](JOINTTRACE.md) 与 [THREECHAIN (3064)–(3071)](THREECHAIN.md) 讨论了放松到形式阶表后丢失的真底数约束。这些表不来自同一对整数 3 和 5。[WORDPAIRS §6](WORDPAIRS.md) 进一步从真 $C=1$ 的位置改局部幂次，令共同指标成为 $X^{1/4}$ 附近的素数。两轴仍超过 $p^{.749}$，一个 top 窗内 (3900) 的远段逐颗和却可超过 $(\ln X)^{10}$，同时满足该文逐表示规定的两处 Frobenius 字误差。此处用第一族 $(b,1,1)$ 及两族 $(m,1,1),(m,s,s),(t,t,t),(t,t,1),(t,1,t)$，支撑按 §6。该表不保证来自固定整数底数。不能把这种估计的局限表述为 GRH 与 (3900) 的逻辑独立性。
 
 [PAIRRAY (2837)–(2844)](PAIRRAY.md) 给出能排除该文所用形式表的必要条件。每处给一组整系数同余，两处合用一个平方长度界。对 $a=3,5$，在 $m=\ell^e,\ \ell\ne a$ 上若满足 (2842) 和有限支撑检验，则这一轴的分裂位必须还原。这里额外只用两族 $(m,1,1)$ 和第一族中该轴为 $\ell$、另一轴为 1 的域。两窗中所需的辅助素数小于 $X_i^{.891}$。[RAMIFIEDPAIR (2876)–(2880)](RAMIFIEDPAIR.md) 还补足 $\ell=a$，保留同样形式的三域假设。用另一底数的同一 Jacobi 和，在模 $a^{k+1}$ 时才保证看全模 $a^k$ 的条件。此条件有效区分了真表，尚不能把真值的聚集程度估到 (2809) 所需的范围。
 
 3. **有限筛和外推。** 即便将前缀再翻一倍也不能直接枚举至 $2^{256}$，远段大共同指标的无穷和更无法这样核实。现有估计不足以报告 B 档，也没有 D 档所需的超支证据。
 
-4. **只保留历史总能量。** 在 [PAIRFLOW (3404)](PAIRFLOW.md) 的扩大表中，即使只计有限桥段、顶的一次幂，保留五颗素数的筛、凸截断，且把能量限到 .04，[PAIRCAP (3420)](PAIRCAP.md) 给出的可行动作仍使平方奖励至少 .010589738948466307，已超过 (3682) 的整笔平方余量。两份独立整数下和单独过线。这否定的是此扩大表作为唯一上界的用法，不对真素数给出下界。
+4. **只保留历史总能量。** 在 [PAIRFLOW (3404)](PAIRFLOW.md) 的扩大表中，即使只计有限桥段、顶的一次幂，保留五颗素数的筛、凸截断，且把能量限到 .04，[PAIRCAP (3420)](PAIRCAP.md) 给出的可行动作仍使平方奖励至少 .010589738948466307，已超过 (3900) 的整笔平方余量。两份独立整数下和单独过线。这否定的是此扩大表作为唯一上界的用法，不对真素数给出下界。
 
    [FIRSTSIEVE (3486)–(3491)](FIRSTSIEVE.md) 换成逐个保留首次筛掉位置的同余条件，补款只需在共同约数上记录至多两个素数。只对 (3185) 的 10 列活跃零型、每颗 $1/C$ 权，$97<q<2^{24}$，粗格平方上界从 .167091 降至 .127469。[RESCURVE (3496)](RESCURVE.md) 另用共同约数的条件质量，在同一格降到 .121485。把原方法的长度步长缩小为三分之一可降至 .115652，合并两种条件分带后为 .111807。仍不足以支付该部分。这里的上界和上述扩大表的下界针对不同的筛与不同的核，不能相减。
 
-**本分支勘误。** 原 LOGSPLIT (1149) 两端各少了因子 2，旧误差常数及依赖它们的未缩放数值归约已撤回。[CORRECTION](CORRECTION.md) 与 [TRIANGLE47](TRIANGLE47.md) 分开给出修正后的直接界和新用的 $.99$ 测度证明。旧表只能按 §4.1 的方式重用。
+**本分支勘误。** 原 LOGSPLIT (1149) 两端各少了因子 2，旧误差常数及依赖它们的未缩放数值归约已撤回。[CORRECTION](CORRECTION.md) 与 [TRIANGLE47](TRIANGLE47.md) 分开给出修正后的直接界和新用的 $.99$ 测度证明。指定 16 片方案的全质量新证明另见 [FULLMASS](FULLMASS.md)。不能据此推广到任意模数和计划。
 
 **复核中修正的本分支问题。** [TWOANCHORS (1480)](TWOANCHORS.md) 的辅助参数改为 $\lceil V_0^{9950}\rceil$。[USEFIELDS](USEFIELDS.md) 补齐此前摘录遗漏的继承用域。[DUALORDER (2543a)](DUALORDER.md) 对含对数指数的阶额度给出单边逼近。[ORDERGRID §5](ORDERGRID.md) 的抽样方差改用整数消去，381888 个系数与高精度实现复查。早期核验脚本重名已恢复原文件并分名重放，见 LOG。[PAIRFLOW §3](PAIRFLOW.md) 多素数组成功总数为 $k$ 时子对数的上界已从单素数的 $(k+1)^2$ 修正成 $4^k$，旧试值废弃，重新计算。以上均未更改冻结结果。
 
 ## 7. 人工最该先查的三处
 
-1. [TRIANGLE47 §§2–4](TRIANGLE47.md) 的原点公式 (3646) 与 (1567) 容斥，尤其核对符号列、中心零点和全部坏素数幂。
-2. [SCALEDCHAIN §§2–4](SCALEDCHAIN.md) 的重加，尤其是有减项的条带、R 只缩放一端、242 格支撑和 (3679)。
+1. [RADICALDISC §§3–5](RADICALDISC.md) 的 zeta 恒等式和局部基，以及 [TRIANGLE88 §§2–3](TRIANGLE88.md) 的原点公式、符号列与中心零点。
+2. [FULLMASS §§3–6](FULLMASS.md) 的跨指标平方、共用核的容斥、高幂积分和高 top 的 Euler 余量，特别是 (3816)、(3829)、(3838)。
 3. [DESCENDCOST §§3–4](DESCENDCOST.md) 的约数分类与 [INDEXHOLDER §3](INDEXHOLDER.md) 跨窗行和，以及未扩充 (2511) 时的非零目标边界。
 
 ## 8. 唯一最好的下一步
@@ -272,17 +317,17 @@ python3 -I -B -S code/commonheight.py | cmp - "$r/commonheight.txt"
 === RESULT CARD ===
 Claim ID: P-GRH-100
 Lane / sub-task / target: A / 原 (12) 的同历史归约 / N-COND
-Headline (one sentence): 在指定 GRH 下，(3750) 的真阶不等式足以推出原 (12) 和 (N)。
+Headline (one sentence): 在指定 GRH 下，(3900) 的真阶不等式足以推出原 (12) 和 (N)。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
 Exact statement(s): 在下列两条假设下，原 schedule C 每个有限面板在全体新旧先前目标共同决定的历史上，新坏并集的平方费严格小于 1/25。故 (N) 及 LP，再加 REPORT §4.2 的 A2 和 V 有 density(E)=0。
-Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 另设 REPORT §§3.1.1–3.1.3 的真素数与真阶满足 $\sqrt{G_0}+5\sum_{p>2^{256}}(K/M)[\max(F_0,F_1)-L_j(C)]_+\le.101182810893$，平方价两端都限于桥段余表，无穷和取非负有限部分和上确界。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、9.9、10，P208、(U1)、(N1)、(U12)、(L5) 与 P-NTAIL-360。P-GRH-03、13、25、30、32、43、47、55、65、81、85、89、91–98、109、126、127，具体依赖按 CORRECTION、TRIANGLE47、SCALEDCHAIN 与 USEFIELDS。P1、A2、V 的引用限 REPORT §4.2 所列项目输入。旧卡及旧条件见 1ef0a7fcf 与 ARCHIVE3507，旧条件统一服从 CORRECTION。
-Proof location (section numbers of this report): REPORT §§3–4，TRIANGLE47 §§2–4，INDEXHOLDER §§1–3，DESCENDCOST §§2–4，SCALEDCHAIN §§2–5，BRIDGETOP §§1–5.3，PACKETWIDTH §§1–4，COMMONHEIGHT §§1–6。
-Most fragile step: (3646) 的极点与零点归一化，整份容斥共用同一权，(3677) 高端 R 仅缩放一次，(3680) 中不再重复使用旧的固定付款。
-Numerical checks done (what, code location, result): code/triangle47.py 的 32770 个有理圆周点及全区间插值，code/descendcost.py 的 768 个整窗，code/descendcheck.py 的 24000 个约数例和 278771 个有序搭档，code/scaledchain.py 的 20 个有理严格比较均通过。θ=.99 时限制列为 10，门槛 .101182810893，扣除前严格差大于 650·10^-15，(3750) 另用不到 242·10^-15，见 packetwidth.py、bridgetop.py、commonheight.py。code/statement.py 另核假设、阈值、表格与卡片一致。
-What this does NOT show: 尚未证明 GRH 单独推出 (3750)、T 或 (N)。形式反例只排除所列估计的充分性，不能推出真 GRH 的逻辑不蕴涵。
-Inputs still missing for the target: (3750) 的桥段有序对与远段净价的联合上界。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 另设 REPORT §§3.1.1–3.1.3 的真素数与真阶满足 $\sqrt{G_0}+5\sum_{p>2^{256}}(K/M)[\max(F_0,F_1)-L_j(C)]_+\le.101611277229$，平方价两端都限于桥段余表，无穷和取非负有限部分和上确界。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、9.9、10，P208、(U1)、(N1)、(U12)、(L5) 与 P-NTAIL-360。P-GRH-03、13、25、30、32、43、47、55、65、81、85、89、91–98、103、109、126、127，具体依赖按 CORRECTION、TRIANGLE47、SCALEDCHAIN、RADICALDISC、TRIANGLE88、FULLMASS 与 USEFIELDS。P1、A2、V 的引用限 REPORT §4.2 所列项目输入。旧卡及旧条件见 1ef0a7fcf 与 ARCHIVE3507，旧条件统一服从 CORRECTION。
+Proof location (section numbers of this report): REPORT §§3–4，TRIANGLE47 §§2–4，INDEXHOLDER §§1–3，DESCENDCOST §§2–4，SCALEDCHAIN §§2–5，BRIDGETOP §§1–5.3，PACKETWIDTH §§1–4，COMMONHEIGHT §§1–6，RADICALDISC §§2–6，TRIANGLE88 §§2–3，FULLMASS §§2–6。
+Most fragile step: (3788) 的望远镜相消与 (3789) 的局部基，(3816) 的跨共同指标平方，(3820) 的容斥共同平滑，(3838) 使用 Euler 和的余量时不得重复。
+Numerical checks done (what, code location, result): code/triangle47.py 的 32770 个有理圆周点及全区间插值，code/descendcost.py 的 768 个整窗，code/descendcheck.py 的 24000 个约数例和 278771 个有序搭档，code/scaledchain.py 的 20 个有理严格比较均通过。code/triangle88.py 的 65538 点证书及 fullmass.py 的两套各 2240 格、四列全质量比较通过。限制列 10，在 .101611277229 处严格差至少 423357·10^-18，(3900) 另用不到 242000·10^-18，见 packetwidth.py、bridgetop.py、commonheight.py。code/statement.py 另核假设、阈值、表格与卡片一致。
+What this does NOT show: 尚未证明 GRH 单独推出 (3900)、T 或 (N)。形式反例只排除所列估计的充分性，不能推出真 GRH 的逻辑不蕴涵。
+Inputs still missing for the target: (3900) 的桥段有序对与远段净价的联合上界。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 用真底数与共同阶约束控制同一 q,r 上的多颗聚集，按 q 的幂次和真实低位分别核付。
 === END CARD ===
