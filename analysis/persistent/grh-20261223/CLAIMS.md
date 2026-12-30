@@ -158,12 +158,12 @@ Lane / sub-task / target: A / 大 top 的跨窗 Schur 估计 / N-COND
 Headline (one sentence): 在真实素数上消去一个对数，得到适用于全部窗合并的逐颗并集二阶费用上界。
 Claim type: PROVED
 Polarity: POSITIVE (toward (N))
-Exact statement(s): PRICE (42)–(48)，Y≥e^24，任一 M≥Y 的有限惰性素数子面板，第一矩和二阶矩按各自价格在同一标签处分配，κ 保持原值。整组只付第一矩亦可。ROWENERGY (859)–(866) 可按共同阶截顶；(G2) 保留至多 d 个坐标的边际，未计部分可用 2^(-d-1) 倍行和控制。
+Exact statement(s): PRICE (42)–(48)，Y≥e^24，任一 M≥Y 的有限惰性素数子面板，第一矩和二阶矩按各自价格在同一标签处分配，κ 保持原值。整组只付第一矩亦可。ROWENERGY (859)–(866) 可按共同阶截顶；(G2) 保留至多 d 个坐标的边际，未计部分可用 2^(-d-1) 倍行和控制。 SHARPROW (3600) 将 (44) 的 6 降为至多 1.223。$L_a\ge176$ 时 (3601) 用 .972764，$Y\ge e^{176}$ 时 (42)、(47)–(48) 同位的 25/4 可换成 .973。
 Hypotheses / conditions (verbatim): 真实底数 9 和 25，原递增 schedule C，统一 parity、各素数的 targets 固定。同一历史允许面板其它素数任意。无 GRH 输入。ROWENERGY 的并集取 D>300001；(862) 按 §1.2 取下限；(865) 对任一有限支撑实列，d≥0 为整数。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P20、P135、P209、P218，R01 §4。
-Proof location (section numbers of this report): PRICE.md §§1.1–1.5；ROWENERGY.md §§1–2。后者用基线 P33、71 及 P-GRH-33、42、65。
-Most fragile step: 条件配对转 Haar 后才使用独立性，(45) 中 n 下端的点质量和 (47) 中 J(d) 消去。
-Numerical checks done (what, code location, result): code/price.py 的 55798 个筛命中、10000 个系数、14828 个大 M 行、37634 个投影及 36900 个分配比较通过。gaptest.py 以 37752 个上尾比较、6783 个有序项、26100 个差价比较自检。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P20、P135、P209、P218，R01 §4。 (3600)–(3602) 沿用 PRICE §1.1 和基线 P135 (A11) 的平方权，无外部有效估计。
+Proof location (section numbers of this report): PRICE.md §§1.1–1.5；ROWENERGY.md §§1–2。后者用基线 P33、71 及 P-GRH-33、42、65。 SHARPROW §§1–6。
+Most fragile step: 条件配对转 Haar 后才使用独立性，(45) 中 n 下端的点质量和 (47) 中 J(d) 消去。 (3606) 的单调性用于原 K，(3607) 精确留下小约数；筛支撑外的小素数还须付费。
+Numerical checks done (what, code location, result): code/price.py 的 55798 个筛命中、10000 个系数、14828 个大 M 行、37634 个投影及 36900 个分配比较通过。gaptest.py 以 37752 个上尾比较、6783 个有序项、26100 个差价比较自检。 code/sharprow.py 与 sharprowaudit.py 核全体 8193 行筛参数和 8064 格积分，另查 4250 个卷积和 323000 组计数。
 What this does NOT show: 不证明所有素数相加会收敛，不允许把各个 Z_i 替换进 T。
 Inputs still missing for the target: 对保留标签总量的原生算术控制。
 Suggested target status: PARTIAL
