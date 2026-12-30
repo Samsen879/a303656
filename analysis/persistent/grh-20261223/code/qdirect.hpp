@@ -62,7 +62,7 @@ static I primes[10000];
 static int npr;
 static void build(){
     npr=0;
-    for(I i=3;i<=60000;i+=2){
+    for(I i=3;i<=70001;i+=2){
         bool ok=true;
         for(int j=0;j<npr&&primes[j]*primes[j]<=i;++j)
             if(i%primes[j]==0){ok=false;break;}
@@ -84,7 +84,7 @@ struct Search:Packet {
     U inv[nfilter];
     Search(int start,int stop,I first,I last):A(U(start)<<30),B(U(stop)<<30),
             qlo(first),qhi(last){
-        must(start>=1&&start<stop&&stop<=8192&&first>=251&&first<last&&last<=60000);
+        must(start>=1&&start<stop&&stop<=8192&&first>=251&&first<last&&last<=70001);
         qq=lower_bound(primes,primes+npr,qlo);
         nq=lower_bound(qq,primes+npr,qhi)-qq;
         must(0<nq&&nq<=64);

@@ -49,8 +49,7 @@ def combine(N,s,v,logs,cols):
         for u in g:u[:14]=[0]*14
     return [[x//scale for x in r]for r in raw]
 
-def pilot():
-    s='4_16_3001_3012.txt'
+def pilot(s='4_16_3001_3012.txt'):
     g=Path('.work/qgrant_'+s)
     m=Path('.work/qmask_'+s)
     b=Path('.work/qbench_'+s)
