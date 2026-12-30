@@ -19,6 +19,10 @@ struct Pack{
     vector<int> primes;
     vector<V> W,T;
     vector<Fee> fee;
+#ifdef FIRST_SPLIT
+    array<Fee,12> charges{};
+    int band(int i) const {return !i?0:(i>=N?11:1+(i-1)/(4*u));}
+#endif
     Pack(int r,int b,int c,int first,int last,int j,int p):R(r),N(b*j),u(b),P(p),r0(first),t0(last),K(1),t(r,p,b,c,true){
         check(15<=R&&15015%R==0&&R%15==0&&j>=8&&j<=40&&b<=16&&r0>=t0&&r0<=P&&P<=4000&&r0<=97);
         primes.push_back(1);
@@ -77,14 +81,27 @@ struct Pack{
             int a=x==K?0:at(x,y);
             check(W[a].size()==T[x].size()&&T[x].size()==T[y].size());
             B z=0;
+#ifdef FIRST_SPLIT
+            B zz[12]{};
+#endif
             for(int i=0;i<=N;i++){
+#ifdef FIRST_SPLIT
+                B save=z;
+#endif
                 auto L=t.at(T[x],max(0,N-b-i)),M=t.at(T[y],max(0,N-b-i));
                 for(int h=0;h<R;h++){
                     int j=t.next[h];
                     U v=fit((B(L[j])*M[j]+unit-1)>>44);
                     check(!__builtin_add_overflow(z,B(v)*W[a][i*R+h],&z));
                 }
+#ifdef FIRST_SPLIT
+                if(x!=K)zz[band(i)]+=z-save;
+#endif
             }
+#ifdef FIRST_SPLIT
+            if(x!=K)for(int m=0;m<=11;m++)
+                charges[m][1+(p>997)]+=(1+(x!=y))*ceilz(wide(zz[m])*S,Z(p)*p*unit*unit);
+#endif
             Z cost=ceilz(wide(z)*S,Z(p)*p*unit*unit);
             fee[index][1+(p>997)]+=cost;
             if(N<=48)cout<<"direct,"<<p<<','<<x<<','<<y<<','<<cost<<'\n';
@@ -133,6 +150,9 @@ struct Pack{
             auto acc=[&](int x,int y,int index){
                 auto& z=w[x==K?0:at(x,y)];
                 Z total=0;
+#ifdef FIRST_SPLIT
+                array<Z,12> zz{};
+#endif
                 for(int i=0;i<=N;i++){
                     int k=max(0,N-b-i);
                     Z t=z[0][i]*v[x][0][k]*v[y][0][k],r;
@@ -140,7 +160,14 @@ struct Pack{
                         r=z[j][i]*v[x][j][k]*v[y][j][k];if(t>r)t=r;
                     }
                     total+=t;
+#ifdef FIRST_SPLIT
+                    if(x!=K)zz[band(i)]+=t;
+#endif
                 }
+#ifdef FIRST_SPLIT
+                if(x!=K)for(int m=0;m<=11;m++)
+                    charges[m][h.g]+=(1+(x!=y))*ceilz(zz[m]*h.w,Z(1)<<450);
+#endif
                 fee[index][h.g]+=ceilz(total*h.w,Z(1)<<450);
             };
             for(int y=0;y<K;y++)for(int x=0;x<=y;x++)acc(x,y,price(x,y));
@@ -158,6 +185,13 @@ struct Pack{
             big(groups[g],ranges);
             cerr<<"class "<<g<<" cpu "<<double(clock())/CLOCKS_PER_SEC<<endl;
         }
+#ifdef FIRST_SPLIT
+        for(int m=0;m<=11;m++){
+            cout<<"split,"<<m;
+            for(const auto& z:charges[m])cout<<','<<z;
+            cout<<'\n';
+        }
+#endif
         for(int y=0;y<=K;y++)for(int x=y==K?K:0;x<=y;x++){
             cout<<"price,"<<(x==K?-1:primes[x])<<','<<(y==K?-1:primes[y]);
             for(const auto& a:fee[x==K?int(fee.size()-1):price(x,y)])cout<<','<<a;
