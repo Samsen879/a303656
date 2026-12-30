@@ -57,6 +57,14 @@ def read_folds():
         assert [x for x,a,b in rows]==[n<<31 for n in range(4608,6145,128)]
         assert all(v[1]<w[1] and v[2]<w[2] for v,w in zip(rows,rows[1:]))
         d.update((x,b) for x,a,b in rows)
+    last=dest.with_name('last44.csv')
+    if last.is_file():
+        r=last.read_text().splitlines()
+        assert r[0]==beyond.read_text().splitlines()[-1]
+        rows=[tuple(map(int,line.split(','))) for line in r]
+        assert [x for x,a,b in rows]==[n<<31 for n in range(6144,8193,128)]
+        assert all(v[1]<w[1] and v[2]<w[2] for v,w in zip(rows,rows[1:]))
+        d.update((x,b) for x,a,b in rows)
     return d
 if __name__=='__main__':
     if sys.argv[1]=='read':

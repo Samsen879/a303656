@@ -913,3 +913,27 @@ for i in 2 3 4; do
   cmp ".work/$f" "code/receipts/$f"
 done
 ~~~
+
+### 4.15 至 $13\cdot2^{40}$ 的计数与前两片（P-GRH-84 续，FINITE COMPUTATION）
+
+从第 6144 块起 §4.4 的 32 批新增 18172954677 颗，五片保留 6453558 颗，压缩流共 20012727 字节。第 5–34 片按 [SPACING §3](SPACING.md) 合计，两上界差的下界为 $15794354962587$ 个 $10^{-18}$。第 0、1 片在整个前缀计 99795 颗，新增 1804 颗，有 19073807 次约数访问和 2698087897 个有序项。墙钟 13.9396 秒，CPU 3.92109 秒，峰值 1061676 KiB。
+
+同一 PI4 计数递推按 128 块的步长复算 6144 到 8192 的两个模 4 类别，首行与 count44.csv 两列相同。以 $x=N\cdot2^{31}$ 表示右端，$(10^7,x]$ 中惰性素数的计数如下。新表用时 560.838 墙钟秒，CPU 221 秒内。第 6144、6272、6400、6528、6656 块处与已经汇总的真实阶标签数相等。以后的独立端点仅作人数目标。
+
+|$N$|6144|6656|7168|7680|8192|
+|---|---:|---:|---:|---:|---:|
+|颗数|226129417022|244302371699|262429186023|280513355183|298557946511|
+
+~~~sh
+set -euo pipefail
+mkdir -p .work
+bash code/last44.sh
+cmp .work/last44.csv code/receipts/last44.csv
+for n in 6144 6656; do
+  python3 -I -B -S code/front.py count "$n" | cmp - "code/receipts/count_$n.txt"
+done
+python3 -I -B -S code/spacing.py 6144 6656 5 | cmp - code/receipts/spacing6144_6656_5.txt
+bash code/fused.sh 6656 0 2
+python3 -I -B -S code/front.py fused .work/fused0_6656_0_2.csv
+cmp .work/fused0_6656_0_2.csv code/receipts/tiny0_6656_0_2.csv
+~~~
