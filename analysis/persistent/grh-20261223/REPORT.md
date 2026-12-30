@@ -210,6 +210,9 @@ python3 -I -B -S code/envelope.py | cmp - "$r/envelope.txt"
 python3 -I -B -S code/checkenvelope.py | cmp - "$r/checkenvelope.txt"
 python3 -I -B -S code/softmoment.py | cmp - "$r/softmoment.txt"
 python3 -I -B -S code/allindices.py | cmp - "$r/allindices.txt"
+python3 -I -B -S code/atomround.py | cmp - "$r/atomround.txt"
+python3 -I -B -S code/bandmass.py | cmp - "$r/bandmass.txt"
+python3 -I -B -S code/thinband.py | cmp - "$r/thinband.txt"
 ~~~
 
 上游完整生成命令分别见 [GRH §5.1、§12](GRH.md)、[FOLD](FOLD.md)、[FRONT §6.12](FRONT.md)、[PAIDMIX §§6–7](PAIDMIX.md)、[TOPCUT §4](TOPCUT.md)、[MIXPLAN §4](MIXPLAN.md)。使用 Python 3 标准库、C++17，部分程序需 OpenMP 或 GMP。大文件只保留生成说明和 SHA-256，见 [LOG](LOG.md) 和 [收据目录](code/receipts/)。
@@ -218,7 +221,8 @@ python3 -I -B -S code/allindices.py | cmp - "$r/allindices.txt"
 
 1. **从几乎所有素数的大阶跳到加权尾。** [GRH §4](GRH.md) 按 P207 (F9) 的全范围、第一族 $(n,n,1),(n,1,n)$ 的奇模数 GRH，说明 P196 平滑面板上的必要条件已满足。但是即使数量少，共同阶和相同低位方向会在平方中成对累积。P212 从窗号 $2^{10017}$ 开始的长轴界也不控制全部交叉。
 2. **逐域、逐表示的分裂误差。** [JOINTTRACE (2229)–(2231)](JOINTTRACE.md) 在其 §1、§§3、5–6 所列真域 GRH 下构造两窗局部替换。改变后双阶仍大于 $p^{.554}$，每个模数、每个有限维复表示的归一化迹，在每颗可任取幂次 $t\ge1$ 并除以 $t$ 后，绝对改变量的逐窗和小于 $X^{.4995}$。但 parity 10 全零目标在改表上就能使真实并集超支。[CONE (2665)](CONE.md) 进一步允许用分配后真实 Gram 矩阵和全部 (1996) 额度，仍失败。故这些迹误差区间和局部计算不能单独补上缺口。**没有证明真正的 GRH 在逻辑上不蕴涵 (2664)**。替换表不来自同一对整数 $3,5$。更精确地，[RIGIDITY (2730)–(2732)](RIGIDITY.md) 只用发生改变的一轴、一个奇素数幂 $t$ 的第一族 $(t,t,1)$ 或 $(t,1,t)$。若保留次数和判别式，要求对称非负整数零点重数和 (2729) 的全部支撑，则改一位迫使无穷多段上双向各有显式常数乘 $\sqrt X/\sqrt{\log X}$ 颗改变。因此无法用 (2231) 规模的远端修补来满足完整公式。这个强唯一性界仍缺一张能独立估价的比较表。
-3. **有限筛和外推。** 即便将前缀再翻一倍也不能直接枚举至 $2^{256}$，远段大共同指标的无穷和更无法这样核实。现有估计不足以报告 B 档，也没有 D 档所需的超支证据。
+3. **能直接读到改动位置的有限支撑。** [THINBAND (2783)–(2785)](THINBAND.md) 保留上面的同历史超支，且每个实际涉及的域可检验到 $\log(4X_i)$，特别包含 $n=\ell$ 的两个单根域。真实材料按该文 §1 用第一族规范模数、奇根分母和 (2229) 的域清单。允许在两块有限区间增加局部修正，每块总数 $<X_i^{.559}$，对每个固定根分母保留圆分模数之间的重数包含。为不同受影响的根分母没有强加共同点列。有限支撑使用的点列不属于有限改动的 Euler 乘积，故没有给出真 GRH 或真底数的反例。
+4. **有限筛和外推。** 即便将前缀再翻一倍也不能直接枚举至 $2^{256}$，远段大共同指标的无穷和更无法这样核实。现有估计不足以报告 B 档，也没有 D 档所需的超支证据。
 
 **复核中修正的本分支问题。** [TWOANCHORS (1480)](TWOANCHORS.md) 的辅助参数改为 $\lceil V_0^{9950}\rceil$。[USEFIELDS](USEFIELDS.md) 补齐此前摘录遗漏的继承用域。[DUALORDER (2543a)](DUALORDER.md) 对含对数指数的阶额度给出单边逼近。[ORDERGRID §5](ORDERGRID.md) 的抽样方差改用整数消去，381888 个系数与高精度实现复查。早期核验脚本重名已恢复原文件并分名重放，见 LOG。以上均未更改冻结结果。
 
