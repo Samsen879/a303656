@@ -1,0 +1,18 @@
+constants and budget (5139),(5154), section 8 OK
+true labels 316 p<2^15 D<=2000
+(5104)-(5107) true positions {'axis_only': 3635, 'equal': 3383, 'lifted': 41, 'nonunit': 4644, 'pairs': 16598, 'unequal': 1869, 'zero': 2124}
+joint integral tests including (2877) m 3 {'trials': 135, 'joint': 8}
+joint integral tests including (2877) m 5 {'trials': 225, 'joint': 10}
+joint integral tests including (2877) m 9 {'trials': 405, 'joint': 7}
+(5111) grid points 17551 (5112) conditional Haar means 807 local factors 420
+(5109),(5122)-(5126),(5132) selected true panels {'compatible': 951, 'conflict': 146, 'focal': 731, 'multiple': 253, 'prime_panels': 82, 'prime_power_panels': 7, 'proper_match': 24, 'states': 684241, 'suffix': 3156}
+(4858) low unit 2 top separating vector (489, -874) same row distinct top 2
+(5141),(5144),(5155) true projections {'classes': 819, 'directions': 4198, 'mixed_D': 27, 'mixed_a': 12, 'nonprimitive': 885}
+projection threshold 1/4 deleted 295 remaining 21 top sums 67
+projection threshold 1/2 deleted 255 remaining 61 top sums 169
+projection threshold 1 deleted 169 remaining 147 top sums 335
+projection threshold 2 deleted 32 remaining 284 top sums 580
+projection threshold 4 deleted 0 remaining 316 top sums 611
+(5158) true positions (7794019, 16147591, 14742799, 97453687) top slopes (87, 113, 93, 160) order tests 584
+(5168) rough orders 4537 proper terms 26390 u>=2 14284 prime columns 15240
+PASS
