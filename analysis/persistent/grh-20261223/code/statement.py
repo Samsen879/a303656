@@ -156,7 +156,7 @@ first_cut=brows[brows.index(next(r for r in brows if r[:2]==['s','peak_b']))+1]
 assert first_cut[:3]==['0','180','174'] and F(first_cut[-1])<F('.947168')
 assert "tag{3690}" in Path('PACKETWIDTH.md').read_text()
 assert "(3690)" in Path('COMMONHEIGHT.md').read_text()
-assert "另设 REPORT §§3.1.1–3.1.3" in current
+assert "另设 REPORT §§3.1.1–3.1.4" in current
 print('after cuts',cutlim,'slack floor x1e18',int(10**18*(min(slacks)-cutcost)))
 print('corrected',lim,'slack x1e18',int(10**18*min(slacks)))
 full=fields("code/receipts/fullmass.txt")
@@ -195,7 +195,7 @@ for stem in ('COMMONPRIME','FARPARITY','CARDINALLIFT','TILTED'):
     assert assumption in subdoc.splitlines() and subdoc.count("$$")%2==0
 assert r'\tag{4400}' in current and r'\tag{4405}' in Path('BRIDGEGRAM.md').read_text()
 card=current.split('=== RESULT CARD ===')[-1]
-assert r'\max_{c\in\{00,01,10,11\}}(\mathbf B_c+\mathcal R_c)/a_c\le1' in card
+assert r'\max_{c\in\{00,01,10,11\}}\frac{\mathbf B_c+\mathcal R_c}{a_c}\le1' in current
 v=fields('code/receipts/farparity.txt')
 assert v[2]==['initial','x1e12','369632127','additional','175','free','698'] and v[-1]==['PASS']
 assert 369633000-int(v[2][2])-int(v[2][4])==int(v[2][6])
@@ -210,6 +210,27 @@ for c,cash,norm,limit,margin in full[-6:-2]:
     vals.append(str(int(a*10**12)))
     sl.append(F(1,5)-a-F(int(cash)+int(norm),10**18)+F(698,10**12)-total)
     assert sl[-1]>F(841570,10**18)
-assert '、'.join(vals) in card and min(map(int,vals))>new*10**12
+assert min(map(int,vals))>new*10**12
 print('parities x1e12',*vals,'rounded slack floor x1e18',*(int(s*10**18) for s in sl))
+for name in ('SHAREDCUT','SHAREDNORM','COMMONLINE','COMMONFIX','COMMONRECT'):
+    txt=Path(name+'.md').read_text()
+    assert assumption in txt.splitlines() and txt.count("$$")%2==0
+assert r'\tag{5600}' in current and r'\tag{5657}' in Path('SHAREDCUT.md').read_text()
+assert r'\max_{c\in\{00,01,10,11\}}\sup_{J\ge257}\min_{\mathcal D\in\mathscr D_{c,J}}\mathbf K_{c,J}(\mathcal D)/d_c\le1' in card
+norms=fields('code/receipts/sharednorm.txt')
+dc=[]
+for c,cash,norm,limit,margin in full[-6:-2]:
+    d,alone,paired=read_row(current,c+' joint')
+    assert int(d)==2*10**17-int(cash)+697*10**6
+    check,=[r for r in norms if r[:2]==['test',c]]
+    assert check[2:4]==[d,alone] and check[-1]=='535' and int(alone)>int(limit)+697
+    jr,=[r for r in norms if r[:3]==['joint',c,'nonzero']]
+    assert jr[-4:-2]==['room',paired]
+    dc.append(d)
+assert '、'.join(dc) in card
+supp=fields('code/receipts/sharedcut.txt')
+assert supp[-1]==['PASS'] and supp[0][-1]=='758414'
+allow=F(1,10**12)-total
+assert int(10**18*allow)==758414 and allow>F(758414,10**18)
+print('joint x1e18',*dc,'strict slack floor x1e18',int(10**18*allow))
 print('PASS')

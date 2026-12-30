@@ -90,7 +90,7 @@ $D<2^{40},\ D/\max(h,g)\le\sqrt{k}$，故 (173) 二分时 $s\le16\sqrt k\le2^{24
 
 ### 4.1 抽查与重放
 
-完整输入取自 [FRONT §4](FRONT.md) 的两份相同抽取之一，$10^7<p\le2^{41},\ q\le31$，共 64785 颗的惰性、最大素因子和两轴阶在该处均按 fibrekit 复算过。先按 FRONT 从 0 至 1023 块生成 .work/selplus_1024_3_13.rows.csv，SHA-256 必为 db1c52ec22bbe1ad146af1bf43cec75a72767ff8a9ffa4634a36650b9530fbd5。在本目录用
+完整输入取自 [FRONT §4](FRONT.md) 的两份相同抽取之一，$10^7<p\le2^{41},\ q\le31$，共 64785 颗的惰性、最大素因子和两轴阶在该处均按 fibrekit 复算过。先按 FRONT 从 0 至 1023 块生成 .work/selplus_1024_3_13.rows.csv，SHA-256 必为 db1c52ec22bbe1ad146af1bf43cec75a72767ff8a9ffa4634a36650b9530fbd5。同一份 2469311 字节的 [标签表](code/receipts/toptilt.rows.csv) 已随本篇保存，和 3–13、17–31 两份完整抽取逐字节一致。常规重放直接读此表，样本核验在 .work 内新编译。复查上游时先按 FRONT 生成两份再用 cmp 比较。在本目录用
 
 ~~~sh
 export TMPDIR="$PWD/.work"

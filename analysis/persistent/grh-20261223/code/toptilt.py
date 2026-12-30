@@ -7,12 +7,12 @@ from hashlib import sha256
 from itertools import product
 from math import ceil, gcd, isqrt, lcm
 from pathlib import Path
-import subprocess, sys
+import os, subprocess, sys, tempfile
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 import selector as sc
 from selector import S,N,R
 
-SOURCE=Path('.work/selplus_1024_3_13.rows.csv')
+SOURCE=R/'toptilt.rows.csv'
 FILES=('3_19','23_29','31_31')
 
 def rows():
@@ -151,8 +151,13 @@ def sample(groups):
         for p,h,g in batch:assert (q,h,g)==sc.params(p)[1:4]
         table[q]=v
     data=''.join(','.join(map(str,sc.params(p)[:4]))+'\n' for v in table.values() for p in v)
-    out=subprocess.run(['.work/toptilt_3_19','3','31','detail'],text=True,input=data,
-                       capture_output=True,check=True)
+    Path('.work').mkdir(exist_ok=True)
+    with tempfile.TemporaryDirectory(dir='.work') as folder:
+        exe=Path(folder)/'toptilt'
+        subprocess.run(['g++','-O3','-std=c++17','-Wall','-Wextra','code/toptilt.cpp','-o',exe],
+                       check=True,env=dict(os.environ,TMPDIR=str(Path(folder).resolve())))
+        out=subprocess.run([exe,'3','31','detail'],text=True,input=data,
+                           capture_output=True,check=True)
     seen=set()
     ne=0
     for r in csv.reader(out.stdout.splitlines()):

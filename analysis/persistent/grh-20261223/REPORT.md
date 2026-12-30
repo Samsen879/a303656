@@ -2,7 +2,7 @@
 
 ## 1. 一句话结论
 
-**C 档。** 在 P212 的 GRH 下，原 schedule C 的 (12) 已归约为 (4400)，仍缺有限桥段与远端真阶的联合上界，尚未证明 GRH 单独推出 (N)。
+**C 档。** 在 P212 的 GRH 下，原 schedule C 的 (12) 已归约为 (5600)，仍缺对所有截点的跨轮联合上界，尚未证明 GRH 单独推出 (N)。
 
 ## 2. GRH 假设原文
 
@@ -16,7 +16,7 @@
 
 ### 3.1 CONDITIONAL（P-GRH-100 续）
 
-在 $\mathrm{GRH}_{9,25}$ 下，**另假设 §3.1.3 的 (4400)**，则 [D-CRIT §10 (12)](../../wave4/rounds/R01/S1-A-D-CRIT/report.md) 在原 schedule C 和同一个新旧全体历史下，对每个有限面板的新集给出严格小于 $1/25$ 的平方费用上界。因而得到 **(N)**。即对每个 $c=(c_1,c_2)\in\{0,1\}^2$、每个有限互异惰性素数集 $P$（$p>3,\ p\equiv3\bmod4$）和所有一次选定的 $z_p\in\mathbb F_p$，有
+在 $\mathrm{GRH}_{9,25}$ 下，**另假设 §3.1.4 的 (5600)**，则 [D-CRIT §10 (12)](../../wave4/rounds/R01/S1-A-D-CRIT/report.md) 在原 schedule C 和同一个新旧全体历史下，对每个有限面板的新集给出严格小于 $1/25$ 的平方费用上界。因而得到 **(N)**。即对每个 $c=(c_1,c_2)\in\{0,1\}^2$、每个有限互异惰性素数集 $P$（$p>3,\ p\equiv3\bmod4$）和所有一次选定的 $z_p\in\mathbb F_p$，有
 $$
  \exists(a,b)\in\mathbb Z^2\quad\forall p\in P,\qquad
        3^{c_1}9^a+5^{c_2}25^b\ne z_p\pmod p .
@@ -81,7 +81,7 @@ $$
 
 **UNRESOLVED。** 因 $L_j(C)/M\le\mathbf1_{C^6>X}/D$，括号每一项都非负。扣项总和由 [SCALEDCHAIN (3679)](SCALEDCHAIN.md) 上界为 $.000037002502/.99$。例如 $j=512,1024,65536$ 的 $\beta(j)$ 依次为 $.183,.202,.2341$。这里没有假设素数上的两阶独立，也未限制共同指标的大小。
 
-### 3.1.3 主定理实际还需的一条不等式
+### 3.1.3 分别估计桥段与远段的充分条件
 
 进一步扣去两批已经能控制的费用。以下将 (3682) 的两个非负部分分别减小。定义中只用真素数与阶，没有待选的目标、面板或测度。
 
@@ -142,7 +142,7 @@ $$
 $$
 **UNRESOLVED。** 逐项 $F_i^\#\le F_i$ 且 $J_p\ge0$，故 (3900) 蕴涵 (4100)。例如在 $\mathcal I$ 中，$j\ge2^{64},2^{8192},2^{65536}$ 时，分别对 $C\le X^{.2469797},X^{.2499845},X^{.2499980}$ 有 $J_p\ge C$。若 $9.261 k^2\le D$ 或 $\max(h,g)=D$，这足以整颗删除，不限 top。再如令 $V=\ln X$，在 (3910) 的 $j\ge2^{8192},\ q^a\ge X^{.25}/V^{.10},\ \Omega(r)\le\ln V$ 下，$C$ 为素数且 $X^{.21}\le C\le X^{.25}V^{.01}$ 时，$F_0^\#=0$，若 $\Gamma_p=1$，则 $F_1^\#=0$。这里 $\Omega$ 计重数。
 
-**按 parity 的最终输入。** 仍取同一个 $E_0$ 和 $\mathcal A=\mathcal B\setminus E_0$。在 $\mathcal A$ 用 [BRIDGEGRAM (4401)–(4405)](BRIDGEGRAM.md) 的有理系数矩阵上界 $\mathbf B_c=\mathbf B_c(\mathcal A)$。每颗素数有零、非零两格，未知数是非负有界的单格量和对称矩阵。对每颗取两格边缘和每对取相容的二元边缘，矩阵连同单位检验一起半正定。$\mathbf B_c$ 定义为 (4405) 的**最大值**。其对偶 (4410) 给可单独检查的上界，整数化后每个线性目标由 (4414) 核验。
+**按 parity 的输入。** 仍取同一个 $E_0$ 和 $\mathcal A=\mathcal B\setminus E_0$。在 $\mathcal A$ 用 [BRIDGEGRAM (4401)–(4405)](BRIDGEGRAM.md) 的有理系数矩阵上界 $\mathbf B_c=\mathbf B_c(\mathcal A)$。每颗素数有零、非零两格，未知数是非负有界的单格量和对称矩阵。对每颗取两格边缘和每对取相容的二元边缘，矩阵连同单位检验一起半正定。$\mathbf B_c$ 定义为 (4405) 的**最大值**。其对偶 (4410) 给可单独检查的上界，整数化后每个线性目标由 (4414) 核验。
 
 在远段保留上面所有符号，取 $V=\ln X,\ H=\ln V,\ Q=q^a$，再按以下约定。
 
@@ -168,7 +168,7 @@ $$
 |10 final|.101611277926|
 |11 final|.109168110936|
 
-单一待证命题是
+若两段分开付，一个充分条件是
 $$
  \boxed{\qquad
     \mathbf S_{\rm GRH}^{\rm par}\colon\qquad
@@ -176,6 +176,34 @@ $$
  \qquad}                                                            \tag{4400}
 $$
 **UNRESOLVED。** (4100) 蕴涵 (4400)，因 (4408) 给 $\mathbf B_c\le\sqrt{G_0}$，每颗的远端净价只减不增，且 $\min a_c>.101611277229$。式中没有待选面板或目标。00 列不收任何远段零目标。其余列例如在 $j\ge2^{8192}$，若 $X^{.21}\le C\le X^{1/4+2^{-580}/H^{17}}$，$C$ 合数且 $P^-(C)>C^{1/32}$，(3960) 保证零型已付清。非零型若 $k\le X^{.3749}$ 也已付清。在 $X^{.21}\le\ell,\ \ell\mid C,\ C\le X^{1/4}V^{.01}$（$\ell$ 素）、$\omega(r)\le H$、$Q\ge X^{1/4}/V^{.128}$ 时，(4501) 也去掉零型，允许 $C=\ell$。$\omega$ 不计重数。
+
+### 3.1.4 同时限制三段的单一命题
+
+固定 $J\ge257$ 的整数截点和 $c$。用 [SHAREDCUT (5640)–(5656)](SHAREDCUT.md) 的以下算术表。
+
+* 列出 $10^7<p\le2^J$ 的全部惰性素数，分前缀 $\mathcal P$、桥段余表 $\mathcal A$、已可付的 $E_0$ 和远段 $\mathcal T_J$。每颗列零和非零两格。在 $\mathcal T_J$ 将 (4400) 的 $R_{p,c}$ 中的最大值改为只取一格，得到 (5641) 的 $R_i$。$\mathscr D_{c,J}$ 为 SHAREDCUT §2 的全部允许删格集，含空集。删格只将该格的 $R_i$ 置零。
+* 用 [SHAREDNORM §§1–4](SHAREDNORM.md) 的两型边缘、逐轮 Gram 矩与 535 行已付平方上界，按 (5643) 的先后指派。$b_i$ 是第 $i$ 格与单位检验的内积变量。要求 (5644) 的每轮等式。按 (5646) 在每个素数幂上只列共同赋值和原始方向，加入 (5647)–(5653) 的相容矩约束。有限优化中没有给定的面板或目标值，也没有未知的解析常数。
+* 对 $\mathcal D\in\mathscr D_{c,J}$，在远段取 $0\le s_i\le\min\{b_i,\pi_i R_i(\mathcal D)\}$，$\pi_i$ 为该型的边缘。取 (5656) 的最大值 $\mathbf K_{c,J}(\mathcal D)$，即前缀与 $\mathcal A$ 的全部 $b_i$、其它已付平方类在各支撑的 $z_{da}$ 和远端各 $s_i$ 的总和上界。越线轮在可能的各个 top 中取最大。空可行集取值 0。
+
+下表 $d_c$ 为 (5629) 的精确量。第二列之后两项向下取整，分别用于 (5658) 的独立上界和 (5660) 的 nonzero 权，两种途径均可单独使用。
+
+|$c$|$10^{18}d_c$|$10^{12}(d_c-\sqrt{Q'_c})$ 下界|$10^{12}$ 乘 (5660) 的上限|
+|---|---:|---:|---:|
+|00 joint|155781353935798515|113738772555|34141233798|
+|01 joint|170129269221346593|127752158375|39082543792|
+|10 joint|158267629721354937|101616680416|16525858103|
+|11 joint|162784128120755107|109173895598|24773022259|
+
+**唯一待证的附加假设**为
+$$
+  \boxed{\qquad
+   \mathbf S_{\rm GRH}^{\rm joint}\colon\quad
+    \max_{c\in\{00,01,10,11\}}\sup_{J\ge257}
+       \min_{\mathcal D\in\mathscr D_{c,J}}
+       \mathbf K_{c,J}(\mathcal D)/d_c\le1 .
+  \qquad}                                                           \tag{5600}
+$$
+**UNRESOLVED。** 由 (5658) 和上表，(4400) 蕴涵 (5600)。也可直接证明 (5660)，例如 10 列只需将 [SHAREDNORM §6](SHAREDNORM.md) 所列已付份额以外的桥段内积和截过价的远端合计压到 $.016525858103$。这两种充分条件也都没有证出。
 
 ### 3.2 修正前后的区别
 
@@ -310,6 +338,20 @@ $$
 
 D-CRIT §9.9 给旧部分 $B_O\le.626804<.64$，该界用 (4) 对全体低位历史有效。由 (12) 的两次 Cauchy 得总费用 $<(.8+.2)^2=1$。D-CRIT (3) 给出同一避点，证得 (N)。
 
+### 4.1.1 由 (5600) 到同一个 (12)
+
+仍反设首次越线。在 $2^J$ 足以包含整份有限面板时，用 [SHAREDCUT §3](SHAREDCUT.md) 的矩。每个坏点先分给 (5643) 中第一个命中的格。所有比例同乘 $\lambda=1/(5\|\alpha\|)$。格已列齐，所以分配之和逐轮等于 $F/5$，在每个更早层的平方合计不超过 $\lambda^2$（范数按 (5601)）。同一份真实历史给 (5646) 的各个方向轨道分配质量。因为更新恰从坏点移走 $\min(\alpha_{\rm all},\delta_q(1-\alpha_{\rm all})/(1-\delta_q))$，有 (5651) 的两个总变差限制。一个轨道若已被零格命中，更新密度又至多为 $\min(1,\kappa_q\alpha_{\rm all})$，给 (5652)、(5653)。旧集使用 D-CRIT §9.9 四列上界。
+
+已付平方项用 (5616)。P 的前两片由 [TOPTILT (5400)–(5405)](TOPTILT.md) 的十个真实 $q\le31$ 取代，一律保留每一轮的总上界。非零目标的矩形二阶计数中，$1/4$ 只用在 $p=p'$ 且 $h=g$，其余取 $1/2$。其余各行仍为同一全质量的 16 片计划。远段每一实际格先比较 $b_i$ 和 $R_i(\mathcal D)$。前者更小时整颗用 $s_i=b_i$，否则按 §4.1 和 SHAREDCUT §2 付到净价 $s_i=R_i(\mathcal D)$。舍掉的是已指派的部分，原有目标、历史和整组上界不变。这里新增调用只有第一族 $(\ell,\ell,\ell)$ 的 (4505)，以及两族 $(Qd,u,u),u\mid d,\ d\mid r$ 的 (4524)。按 (5642) 原 $2^{-60}$ 仍够。
+
+故 [同篇 (5657)](SHAREDCUT.md) 对所有允许的 $\mathcal D$ 成立。取最小者并用 (5600)、(5629)，得
+$$
+  \frac15\le D_c^{\rm full}-698\cdot10^{-12}
+                 +d_c+2^{-42}+2^{-46}+2^{-60}
+             <\frac15-758414\cdot10^{-18}.
+$$
+矛盾。于是同一个 $B_V<1/25$，与 §4.1 末段一样得到 (12) 及 (N)。
+
 ### 4.2 后续蕴涵的精确范围
 
 采用 Wave 3 b8c83cdd85da440eb3ee5064b83f94a16f4ab3fa 的 [W 模型](../../wave3/W/A303656-Wave3.tex)。在 $\widehat{\mathbb Z}$ 上取独立 Haar 变量 $\alpha,\beta,U_0,V_0$，令 $T_b(\gamma)$ 在 $p\ne b$ 的 $p^k$ 坐标为 $b^{\gamma\bmod\operatorname{ord}_{p^k} b}$，在 $b$ 坐标为 0。令 $\rho$ 为 $T_3(\alpha)+T_5(\beta)+U_0^2+V_0^2$ 的分布，$f_m(a)=\pi m\rho(a+m\widehat{\mathbb Z}),\ f_\infty=\pi\,d\rho/dH$，$H$ 为 Haar 概率。所有素数共用这两个指数。
@@ -332,12 +374,16 @@ D-CRIT §9.9 给旧部分 $B_O\le.626804<.64$，该界用 (4) 对全体低位历
 
 [GRH §13](GRH.md) 在同一组 1.8576 亿次抽取上换成 [ORDERGRID (2651)](ORDERGRID.md)，$Y=2^{41}$ 最贵的 10 列只用两阶时范数约 $.02913$，加上不超过 4096 的局部方向约 $.00813$。抽样对 (1609) 减 (1875) 的对角差估计偏低，已知低段真差超过全截断样本估值的 5.64 倍。**这只是差额的反例**，不能从它推出整体价格或方向价格的误差倍数。
 
-以下核验从仓库根运行，不重建数百亿颗的前缀。
+[TOPTILT §4](TOPTILT.md) 在前缀真实 $q\le31$ 的三批中重算 64785 颗及 542342839 个无序异对。10 类合账时单独余量由 $.101611277926$ 提高到 $.101616680416$。再合并三组桥段已付份额，nonzero 权的同支撑估计比先开根再相加节约至少 $.013801393599831183$，见 [SHAREDNORM (5623)–(5631)](SHAREDNORM.md)。[SHAREDCUT §5](SHAREDCUT.md) 在 96 个缩小面板直接枚举 5303001 个当前点，核对 55741 条跨轮更新和 139038 次零型投影。小表测试只验证局部约束。
+
+以下核验从仓库根运行，不重建数百亿颗的前缀。TOPTILT 的 64785 行输入已随附，样本用 g++ 重新编译。
 
 ~~~sh
 set -euo pipefail
 python3 -I -B analysis/wave4/tools/test_fibrekit.py
 cd analysis/persistent/grh-20261223
+mkdir -p .work
+export TMPDIR="$PWD/.work"
 r=code/receipts
 python3 -I -B -S code/statement.py | cmp - "$r/statement.txt"
 python3 -I -B -S code/logsplit.py | cmp - "$r/logsplit.txt"
@@ -365,6 +411,13 @@ python3 -I -B -S code/gramrows.py | cmp - "$r/gramrows.txt"
 python3 -I -B -S code/tilted.py | cmp - "$r/tilted.txt"
 python3 -I -B -S code/cardinallift.py | cmp - "$r/cardinallift.txt"
 python3 -I -B -S code/halfstrip.py | cmp - "$r/halfstrip.txt"
+python3 -I -B -S code/commonline.py | cmp - "$r/commonline.txt"
+python3 -I -B -S code/commonfix.py | cmp - "$r/commonfix.txt"
+python3 -I -B -S code/commonrect.py | cmp - "$r/commonrect.txt"
+python3 -I -B -S code/toptilt.py | cmp - "$r/toptilt.txt"
+python3 -I -B -S code/sharedzero.py | cmp - "$r/sharedzero.txt"
+python3 -I -B -S code/sharednorm.py | cmp - "$r/sharednorm.txt"
+python3 -I -B -S code/sharedcut.py | cmp - "$r/sharedcut.txt"
 ~~~
 
 [TRIANGLE47 §2.1](TRIANGLE47.md) 核对 32,770 个有理圆周点，并用导数界覆盖中间所有角度。程序把梯形两主项和两个零点系数乘 $10^9$ 上整为 511079185、353947497、3172082002、2243000000。(3750) 用分裂表时乘 $.99$。(3900) 另核 88 等分的 65538 个有理圆周点、29 万余组局部判别式参数及 (3838) 的 256 个格。[DESCENDCOST §6](DESCENDCOST.md) 对 24,000 个缩尺分类例和 278,771 个实际有序搭档核验，其中 201,704 个跨窗。768 个窗的第二类共用 484 段递减权。(4100) 的附加比较见 [COMMONPAIR §§7–8](COMMONPAIR.md)，含 12,784 组有序对、7,046 个分组平方核验和 378 组截断检验。(4400) 的四列代入两项账目各自的向上取整值，净差乘 $10^{18}$ 后向下取整为 $1605715,1710135,1181770,841988$。[BRIDGEGRAM §5](BRIDGEGRAM.md) 的 216 颗样本、[COMMONPRIME §9](COMMONPRIME.md) 的 973 个有序对和 [FARPARITY §3](FARPARITY.md) 的 320 个全周期例只核相应步骤。上述有限检查均不验证零点假设。
@@ -397,6 +450,8 @@ python3 -I -B -S code/halfstrip.py | cmp - "$r/halfstrip.txt"
 
    [SIFTEXT (4200)–(4235)](SIFTEXT.md) 另给三个扩大的算术表。即使只用其中指定的非对角、中心化或凸截断费用，三个下界各自超过 $.01039$。这些表未强制 BRIDGEGRAM 的整体半正定性和真素性。无法由此证明 (4400) 或 T 为假。
 
+5. **分开付款与跨轮概率。** (5658) 可以只用 (4400)，但此时没有利用 (5651) 的同一低位分布，也不能按 (5656) 用实际内积截断。上述形式障碍未要求 (5647)–(5653)。GRH 给出的逐域分裂估计没有对每个真实方向轨道提供可直接代入 (5659) 的统一重数界。现在缺的就是 (5600) 这种合计界，不能由形式表的例子推断真 GRH 逻辑上不蕴涵它。
+
 **本分支勘误。** 原 LOGSPLIT (1149) 两端各少了因子 2，旧误差常数及依赖它们的未缩放数值归约已撤回。[CORRECTION](CORRECTION.md) 与 [TRIANGLE47](TRIANGLE47.md) 分开给出修正后的直接界和新用的 $.99$ 测度证明。指定 16 片方案的全质量新证明另见 [FULLMASS](FULLMASS.md)。不能据此推广到任意模数和计划。
 
 **复核中修正的本分支问题。** [TWOANCHORS (1480)](TWOANCHORS.md) 的辅助参数改为 $\lceil V_0^{9950}\rceil$。[USEFIELDS](USEFIELDS.md) 补齐此前摘录遗漏的继承用域。[DUALORDER (2543a)](DUALORDER.md) 对含对数指数的阶额度给出单边逼近。[ORDERGRID §5](ORDERGRID.md) 的抽样方差改用整数消去，381888 个系数与高精度实现复查。早期核验脚本重名已恢复原文件并分名重放，见 LOG。[PAIRFLOW §3](PAIRFLOW.md) 多素数组成功总数为 $k$ 时子对数的上界已从单素数的 $(k+1)^2$ 修正成 $4^k$，旧试值废弃，重新计算。以上均未更改冻结结果。
@@ -405,26 +460,26 @@ python3 -I -B -S code/halfstrip.py | cmp - "$r/halfstrip.txt"
 
 1. [RADICALDISC §§3–5](RADICALDISC.md) 的 zeta 恒等式和局部基，以及 [TRIANGLE88 §§2–3](TRIANGLE88.md) 的原点公式、符号列与中心零点。
 2. [FULLMASS §§3–6](FULLMASS.md) 的跨指标平方、共用核的容斥、高幂积分和高 top 的 Euler 余量，特别是 (3816)、(3829)、(3838)。
-3. [DESCENDCOST §§3–4](DESCENDCOST.md) 的约数分类与 [INDEXHOLDER §3](INDEXHOLDER.md) 跨窗行和，以及未扩充 (2511) 时的非零目标边界。
+3. [SHAREDCUT §§3–4](SHAREDCUT.md) 的更新、整格取小、同一见证指派，及 [SHAREDNORM §4](SHAREDNORM.md) 对实际支撑的分配。
 
 ## 8. 唯一最好的下一步
 
-用 (2842) 的**固定整数底数**两处约束，估计 (2873) 中同一 $q,r$ 上 $D=q^a r$ 的真重数，按 $q^{1-a}$ 加权。先检验多颗素数同时满足时能否控制超出 (2868) 的次数。单域绝对误差的常数改进不能排除 (2665)。
+先攻 10 列的 (5659)。按真实 $q,r$ 和低位方向汇总 (5654) 的 $V_{T,d}$，将跨素数共用的低位偏差按 (5651) 只付一次，检验合计能否落入 (5660)。
 
 === RESULT CARD ===
 Claim ID: P-GRH-100
 Lane / sub-task / target: A / 原 (12) 的同历史归约 / N-COND
-Headline (one sentence): 在指定 GRH 下，(4400) 的分 parity 算术不等式足以推出原 (12) 和 (N)。
+Headline (one sentence): 在指定 GRH 下，(5600) 的跨轮算术不等式足以推出原 (12) 和 (N)。
 Claim type: CONDITIONAL
 Polarity: POSITIVE (toward (N))
 Exact statement(s): 在下列两条假设下，原 schedule C 每个有限面板在全体新旧先前目标共同决定的历史上，新坏并集的平方费严格小于 1/25。故 (N) 及 LP，再加 REPORT §4.2 的 A2 和 V 有 density(E)=0。
-Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 另设 REPORT §§3.1.1–3.1.3 的真素数与真阶满足 $\max_{c\in\{00,01,10,11\}}(\mathbf B_c+\mathcal R_c)/a_c\le1$，其中 $\mathbf B_c$ 由 BRIDGEGRAM (4405) 给出，$\mathcal R_c$ 是 (4400) 前定义的非负无穷和，$10^{12}a_c$ 按上述顺序为 113728336161、127742921345、101611277926、109168110936。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、9.9、10，P208、(U1)、(N1)、(U12)、(L5) 与 P-NTAIL-360。P-GRH-03、13、25、30、32、43、47、55、65、81、85、89、91–98、103、109、126、127，具体依赖按 CORRECTION、TRIANGLE47、SCALEDCHAIN、RADICALDISC、TRIANGLE88、FULLMASS、COMMONPAIR、COMMONPRIME、FARPARITY、BRIDGEGRAM 与 USEFIELDS。P1、A2、V 的引用限 REPORT §4.2 所列项目输入。旧卡及旧条件见 1ef0a7fcf 与 ARCHIVE3507，旧条件统一服从 CORRECTION。
-Proof location (section numbers of this report): REPORT §§3–4，TRIANGLE47 §§2–4，INDEXHOLDER §§1–3，DESCENDCOST §§2–4，SCALEDCHAIN §§2–5，BRIDGETOP §§1–5.3，PACKETWIDTH §§1–4，COMMONHEIGHT §§1–6，RADICALDISC §§2–6，TRIANGLE88 §§2–3，FULLMASS §§2–6，COMMONPAIR §§2–10，COMMONPRIME §§2–8，FARPARITY §§1–2，BRIDGEGRAM §§1–2。
-Most fragile step: (3788) 的望远镜相消与 (3789) 的局部基，(3816) 的跨共同指标平方，(3820) 的容斥共同平滑，(3838) 使用 Euler 和的余量时不得重复。(3944) 需固定真 C，(3948) 先排除小乘积的非零目标。(4512) 必须逆序分配，(4406) 的比例统一缩放，(4456) 只取一次余量。
-Numerical checks done (what, code location, result): code/triangle47.py 的 32770 个有理圆周点及全区间插值，code/descendcost.py 的 768 个整窗，code/descendcheck.py 的 24000 个约数例和 278771 个有序搭档，code/scaledchain.py 的 20 个有理严格比较均通过。code/triangle88.py 的 65538 点证书及 fullmass.py 的两套各 2240 格、四列全质量比较通过。原共同界 .101611277229 的限制列为 10，另用不到 242000·10^-18，见 packetwidth.py、bridgetop.py、commonheight.py、commonpair.py。后者核 6155 颗真阶、12784 有序对、378 组截断。commonprime.py 核 25378 个局部计数，bridgegram.py 核 82944 个表元，farparity.py 核 6155 颗真素数。code/statement.py 复查 (4400) 四列余量均大于 841570·10^-18 及卡片一致性。
-What this does NOT show: 尚未证明 GRH 单独推出 (4400)、T 或 (N)。形式反例只排除所列估计的充分性，不能推出真 GRH 的逻辑不蕴涵。
-Inputs still missing for the target: (4400) 的桥段矩阵上界与远段分列净价的联合上界。
+Hypotheses / conditions (verbatim): 对每个正整数三元组 $(m,u,v)$ 满足 $u\mid m,\ v\mid m$，取 $\zeta_m=\exp(2\pi i/m)$ 和正实根。数域 $\mathbb Q(\zeta_m,9^{1/u},25^{1/v})$ 及 $\mathbb Q(i,\zeta_m,9^{1/u},25^{1/v})$ 的 Dedekind zeta 函数所有 $0<\Re s<1$ 的零点均有 $\Re s=1/2$。 另设 REPORT §§3.1.1–3.1.4 的真素数与真阶满足 $\max_{c\in\{00,01,10,11\}}\sup_{J\ge257}\min_{\mathcal D\in\mathscr D_{c,J}}\mathbf K_{c,J}(\mathcal D)/d_c\le1$，其中 $J$ 为整数，$\mathscr D_{c,J}$ 和 $\mathbf K_{c,J}$ 由 SHAREDCUT §§2–4 给出，$10^{18}d_c$ 按上述顺序为 155781353935798515、170129269221346593、158267629721354937、162784128120755107。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT §§2–4、9.9、10，P208、(U1)、(N1)、(U12)、(L5) 与 P-NTAIL-360。P-GRH-03、13、25、30、32、43、47、55、65、81、85、89、91–98、103、109、126、127，具体依赖按 CORRECTION、TRIANGLE47、SCALEDCHAIN、RADICALDISC、TRIANGLE88、FULLMASS、COMMONPAIR、COMMONPRIME、FARPARITY、BRIDGEGRAM、TOPTILT、SIFTDIR、SHAREDNORM、COMMONLINE、COMMONFIX、COMMONRECT、SHAREDCUT 与 USEFIELDS。P1、A2、V 的引用限 REPORT §4.2 所列项目输入。旧卡及旧条件见 1ef0a7fcf 与 ARCHIVE3507，旧条件统一服从 CORRECTION。
+Proof location (section numbers of this report): REPORT §§3–4，TRIANGLE47 §§2–4，INDEXHOLDER §§1–3，DESCENDCOST §§2–4，SCALEDCHAIN §§2–5，BRIDGETOP §§1–5.3，PACKETWIDTH §§1–4，COMMONHEIGHT §§1–6，RADICALDISC §§2–6，TRIANGLE88 §§2–3，FULLMASS §§2–6，COMMONPAIR §§2–10，COMMONPRIME §§2–8，FARPARITY §§1–2，BRIDGEGRAM §§1–2，TOPTILT §§1–4，SHAREDNORM §§1–5，SHAREDCUT §§1–4，删格依 SHAREDCUT §2 的各处。
+Most fragile step: (3788) 的望远镜相消与 (3789) 的局部基，(3816) 的跨共同指标平方，(3820) 的容斥共同平滑，(3838) 使用 Euler 和的余量时不得重复。(3944) 需固定真 C，(3948) 先排除小乘积的非零目标。(4512) 必须逆序分配，(4406) 的比例统一缩放，(4456) 只取一次余量。(5653) 需同一份跨轮边缘，(5657) 只舍去已分配的部分。
+Numerical checks done (what, code location, result): code/triangle47.py 的 32770 个有理圆周点及全区间插值，code/descendcost.py 的 768 个整窗，code/descendcheck.py 的 24000 个约数例和 278771 个有序搭档，code/scaledchain.py 的 20 个有理严格比较均通过。code/triangle88.py 的 65538 点证书及 fullmass.py 的两套各 2240 格、四列全质量比较通过。原共同界 .101611277229 的限制列为 10，另用不到 242000·10^-18，见 packetwidth.py、bridgetop.py、commonheight.py、commonpair.py。后者核 6155 颗真阶、12784 有序对、378 组截断。commonprime.py 核 25378 个局部计数，bridgegram.py 核 82944 个表元，farparity.py 核 6155 颗真素数。code/statement.py 复查 (4400) 四列余量均大于 841570·10^-18 及 (5600) 的严格差大于 758414·10^-18，卡片一致。toptilt、sharedzero、sharednorm、sharedcut 核 542342839 个前缀异对的三批收据、6403491 个当前点、每列 535 行、96 例跨轮小面板的 5303001 个点。
+What this does NOT show: 尚未证明 GRH 单独推出 (5600)、T 或 (N)。形式反例只排除所列估计的充分性，不能推出真 GRH 的逻辑不蕴涵。
+Inputs still missing for the target: (5600) 对任意截点的联合上界，或 (5660) 对剩余份额的上界。
 Suggested target status: PARTIAL
-Proposed next sub-task (at most 3 lines): 用真底数与共同阶约束控制同一 q,r 上的多颗聚集，按 q 的幂次和真实低位分别核付。
+Proposed next sub-task (at most 3 lines): 在 (5659) 上按真实低位方向限制大重数集合的总变差消耗，先估算 10 列。
 === END CARD ===
