@@ -32,3 +32,10 @@ python3 -I -B -S code/indexholder.py | cmp - code/receipts/indexholder.txt
 ~~~
 
 第一份程序重算两个端点、两个修正系数，核 5,100 组实窗。第二份在 (3622) 检查 $120$ 及其余常数。
+
+## 4. 足以用于主链的改进
+
+[TRIANGLE47 (3641)–(3647)](TRIANGLE47.md) 换用 $a=2^{1/47}$ 的同一梯形，以有限三角多项式和全轴零点公式证明 (1144)、(1145)、(1219) 在 $\theta=.99$ **统一缩放**后成立，另证整份容斥的 (1563)–(1564) 在这一缩放下成立。原有 (1149) 的未缩放误差系数没有恢复。新证明不扩充 GRH。重放时还需
+~~~sh
+python3 -I -B -S code/triangle47.py | cmp - code/receipts/triangle47.txt
+~~~
