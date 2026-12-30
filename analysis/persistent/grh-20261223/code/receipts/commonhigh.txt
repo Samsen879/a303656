@@ -1,0 +1,20 @@
+first selection: H=128, H=5000, nine support tests OK
+angular/support constants OK, (5831) exponent upper x10^5 -125640
+remaining shape boundaries OK
+moving cutoff: twelve N anchors from 128 to 4096 OK
+mixed split and subgroup constants OK
+clipping and pair constants OK, (5872) exponent upper x10^5 -241839
+joint direction constants OK
+support partitions on 0.01 grid 46625 outside open interval 11546 balanced/gap witnesses 293 13091
+balanced shape tests: nearest pair 16383 maximal 24462 small-factor bounds 6785
+restricted subgroup pairs 69 kernel and density checks 56277
+fixed-order support bounds 596
+adaptive three-layer total mass 1002001/1055200 orbits 1079 clipping loss checks 17133 Haar pair caps 3072
+equal lift tests 73 nonzero integer vector reductions 2040 adaptive score histogram [144, 576, 864, 576, 144]
+inert <2^17 6155 top exponent >=2 117 Gamma>1 71 C in exponent band 26 extra prime powers 72
+prime support: C^4 >= X 14 with divisor in [sqrt(C),X^.16] 3
+cutoff tests 19794 noninitial 6875
+adaptive orbit prefix checks 12570 non-Haar marginals 4411
+ordered pair projections 27337 weighted divisor tests 6218
+unequal root indices 14215 (5855) triples 4388 axis cutoffs 18692
+joint smooth and rough line tests 23125
