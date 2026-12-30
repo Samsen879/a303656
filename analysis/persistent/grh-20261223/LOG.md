@@ -2096,3 +2096,6 @@ python3 -I -B -S -c 'from pathlib import Path;p=Path("code/markedcap.py");exec(c
 - 16:39　把失效的未缩放推导及给定代数表移入 ARCHIVE3507，现行 REPORT 从定义到 (3682) 及 (N) 的链重新编排。P-GRH-100 与报告末卡同步。statement.py 首次读三角系数时字符串未转整数，Fraction 即时报错，已显式转为 int，修正后的主值、历史表与四列余量复核通过。16:33:37 系统更新截止为 2026-12-31 16:33:37 UTC；用户的 48 小时要求自 2026-12-30 16:14:07 UTC 起。
 
 - 16:45 UTC　暂停使用基线 P-NTAIL-448 (R18)。只读复核发现 UNIT_RELATION §3.3 把每档的组数写成 $8\cdot10^{24}(K')^4$。引用的 UNIT_BOX (U1)、§6.1 与 NEWTON_BOX §2 (U12) 给的是固定尺度 $U,V$ 下的数，不能直接去掉对尺度的求和。此为推导缺口，未给出结论反例。不动任何基线状态。影响本分支旧备选 KERNELCUT §2.1 和尚未合入的 COMMONHEIGHT，未见 (3682) 主证明使用。先核用约化基投影减小盒数能否在同一额度内修复，备选改用保留尺度数的 (U12)。
+
+- 16:44 结束的 REPORT (3682) 回放已读回，fibrekit 全 15 项、statement、修正 logsplit、triangle47、indexholder、descendcheck、descendcost、16 cut 和 scaledchain 均 PASS。
+- 16:49　按约化基的第二根投影长度对各尺度的最后一轴收实际所占的盒数，(3691) 对尺度合计 <4·10^6 K′，(3692) 全档 ≤32·10^24(K′)^4 组，补足上次记录的尺度求和。改用 (N1) 即可得 10^49 TK^5 ln X，KERNELCUT 与 COMMONHEIGHT 两处均改用 (3690)，无需 R17、R18。若另接受 R17，(R18) 的系数也足以容纳补项。245 组二进参数、三种网格每种 177288 个位置和原 kernelcut 收据已复核。没有改基线或冻结项。

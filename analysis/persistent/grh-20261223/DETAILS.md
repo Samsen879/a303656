@@ -439,7 +439,7 @@ $$
 
 [RATIOHEIGHT (1550)–(1555)](RATIOHEIGHT.md) 在交群中对非零和按比值计数，(1539) 的直接价 $d_p$ 还可与 (1554) 取小。对于 $j\ge2^{180}$、$j^{5/2}\le D\le j^{13/5}$、$n\ge j^{3/4}$，逐项可取 $j^{-1/10}$，尚需合计。这一步在实际底数的完整周期上使用。
 
-[KERNELCUT (1556)–(1560)](KERNELCUT.md) 将 P-NTAIL-448 的现成格包上界用于 (1539)。$s=\lfloor\lg j\rfloor\ge128$ 时按 (1558) 先免去相应零型和非零型，新增费用不超过 $2^{-20}/127$，仍在 (1540) 的舍入余量内。特别地，当 $0<\epsilon\le1/4,\ s\ge\max(1024/\epsilon^2,2^{1/\epsilon}/\epsilon)$ 时，两类分别在 $D^4\le j^{10-6\epsilon}$ 和 $D^5\le n j^{12-6\epsilon}$ 付清。未用格包界处理 $D$ 为 $p$ 固定正次幂的情形。
+[KERNELCUT (1556)–(1560)](KERNELCUT.md) 将 [PACKETWIDTH (3690)](PACKETWIDTH.md) 的格包上界用于 (1539)。$s=\lfloor\lg j\rfloor\ge128$ 时按 (1558) 先免去相应零型和非零型，新增费用不超过 $2^{-20}/127$，仍在 (1540) 的舍入余量内。特别地，当 $0<\epsilon\le1/4,\ s\ge\max(1024/\epsilon^2,2^{1/\epsilon}/\epsilon)$ 时，两类分别在 $D^4\le j^{10-6\epsilon}$ 和 $D^5\le n j^{12-6\epsilon}$ 付清。未用格包界处理 $D$ 为 $p$ 固定正次幂的情形。
 
 [EXACTSIEVE §§1–4](EXACTSIEVE.md) 用同一平滑核在分裂素数和中作容斥，先排除比真 $C$ 多出小素因子的指标。$[60,C[d,a]]$ 的符号扩张只用第一族，$a$ 取至多五颗指定素数的平方自由积。给出的 (1563) 可用于 (1436) 的两列。已列的 (1536)、(1540) 仍用原价。
 
