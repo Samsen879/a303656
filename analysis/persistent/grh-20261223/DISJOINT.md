@@ -418,3 +418,17 @@ bash code/qbench.sh 4 16 199967 200001 list
 bash code/qmask.sh 4 16 199967 200001
 python3 -I -B -S code/qwide4.py | cmp - code/receipts/qwide4.txt
 ~~~
+
+### 8.8 第 22 片的整数边界（P-GRH-84 续，FINITE COMPUTATION）
+
+扩大奇素数表的容量到 30000，生成至 300001 时用到 25996 个。试除停止前的素数平方最多检查至 $557^2$，$2048\cdot300001<2^{32}$，$2^{36}\cdot300001<2^{55}$。$[200001,300001)$ 内有 8013 个素数，首个为 200003，首批仍以 200001 为下端，前 125 组各 64 颗，最后 13 颗从 299857 开始。除扩展起迄检查外，算法及舍入不变。
+
+对 $[4,16)$ 先解码最后 13 颗的合并表，再用 299983、299993 独立按候选 $p$ 筛素数，取真阶核对 3535 条，没有 $D^2\le p$ 的遗漏。对 36 个矩阵格逐项核了 9214 次短倍数访问、17793 个搭档批，与 §8.1 的同一反演相符。这里不对整片价格下结论。
+
+~~~sh
+set -euo pipefail
+bash code/qmask.sh 4 16 299857 300001
+bash code/qbench.sh 4 16 299983 300001 list
+bash code/qmask.sh 4 16 299983 300001
+python3 -I -B -S code/qwide5.py | cmp - code/receipts/qwide5.txt
+~~~

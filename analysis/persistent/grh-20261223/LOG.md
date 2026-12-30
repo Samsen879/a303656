@@ -1839,3 +1839,5 @@ if ! test -e .work/full4.bin; then .work/unpack4 >.work/full4.bin; fi
 grep '  [.]work/full4[.]bin$' code/receipts/worklarge.sha256 | sha256sum -c -
 .work/unpack4 | cmp - .work/full4.bin
 ~~~
+
+- 06:59–07:00　第 22 片扩大奇素数表容量，独立筛最后两颗 top 的 3535 条。两次 qwide5.py 输出相同。按第 21 片最大 107.087 CPU 秒及 q 增大后的 y 缩短，预计每组至多约 480 墙钟秒，单次内存约 7 MiB，126 组各自有超时。预计存储 210 MiB。
