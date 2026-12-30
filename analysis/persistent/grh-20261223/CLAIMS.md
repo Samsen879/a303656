@@ -1382,12 +1382,12 @@ Lane / sub-task / target: A / 零方向平均与偏差的分离 / N-COND
 Headline (one sentence): 通过对共同模数的素数幂作有限平均，抽出零线的方向偏差且保持非零端 (105) 的方差价格。
 Claim type: PROVED
 Polarity: POSITIVE (toward (N))
-Exact statement(s): (325)–(326)。对 $p>2^{39},C=1$ 的全部零型以及 $k\le31$ 的非零型，(327) 的三项成立。代入 $\Delta=.02$ 时上界为 .059266098027 以内。 (3178)–(3184) 给实际零型的另一方向分解，取原支撑时逐对不超过 (L3)。 (3185)–(3189) 在所有 $p>2^{41}, P^+(M)=q>97$ 上同时付四类零型 $1/C$ 份额的平均部分，每类的范数不超过 .019375283872。 (3207) 对 (3199) 同时控制去 top 后的小比率与共同方向的小约数，显式常数 (3214)，其余为 (3206)。
-Hypotheses / conditions (verbatim): 原 schedule C，原 D-CRIT (12) 同一个新旧全体历史，任一共同 parity、每颗固定目标、任一有限惰性面板及子面板，两类型任意非负份额。$b_p$ 为非零型整体均值乘 $D_p$ 的上界，$v_p(d)$ 同时上界所有非零目标的 $V_p(m),m\mid d$，定义见 CENTER (106)。不使用 GRH。 (3181) 用同一历史、任意有限表，$w_p\ge0,\ r_p\mid x_p,\ P^+(x_p)<q_p$，含 $x_p=1$，可任选提升概率分布。 (3186) 须 $r_p\mid x_p\mid M/q^{v_q(M)},0\le w_p\le1/C$，按各自固定 parity 的符号合格表。 (3207) 对 (3185) 的任意有限子表 B，用真 r 和权 1/C，每个 s，奇数 1≤J,Z≤55，不用 GRH。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT (4)、P26，P-GRH-25–27、38、65。 其符号检验用本目录 ORIENT §1.2。 本卡 (3178)–(3189)，P-GRH-38 的 j，CENTER (110)。
-Proof location (section numbers of this report): SPREAD.md §§1–2。 RADIAL.md §1。 RADIAL.md §2。 RADIALTWIN.md §§1–2。
-Most fragile step: 随机因子仅作有限恒等式，须按整块保留。实际并集与零型子表扩大只对未拆分的非负方向平方和单调。 (3182) 允许同一颗取两次独立提升，乘积核本身非负，单独的方向偏差不得按子表减去。
-Numerical checks done (what, code location, result): code/spread.py，10108 个分布恒等式、528 个真实标签和各类比较通过。原已算 (108)、(112) 表按有理数重用，e>65535 有解析上界。 code/radial.py check 两次核 3348 个局部输入和 2855 对真方向。 code/radialsieve.sh 1、2、3，code/radial.py price 两次一致，3 张各 39087128307 个位置的表和 84 个下界检验。 radialtwin.py 两次，37776 个正项、2168 个约数对、228600 次指数与符号切分，12 行向上价格经逐行核对。
+Exact statement(s): (325)–(326)。对 $p>2^{39},C=1$ 的全部零型以及 $k\le31$ 的非零型，(327) 的三项成立。代入 $\Delta=.02$ 时上界为 .059266098027 以内。 (3178)–(3184) 给实际零型的另一方向分解，取原支撑时逐对不超过 (L3)。 (3185)–(3189) 在所有 $p>2^{41}, P^+(M)=q>97$ 上同时付四类零型 $1/C$ 份额的平均部分，每类的范数不超过 .019375283872。 (3207) 对 (3199) 同时控制去 top 后的小比率与共同方向的小约数，显式常数 (3214)，其余为 (3206)。 (3217)–(3224) 在每个约数上有精确对角系数 η，按 q,e,M/(qe),M 截断。两种方向核可以整体取小。
+Hypotheses / conditions (verbatim): 原 schedule C，原 D-CRIT (12) 同一个新旧全体历史，任一共同 parity、每颗固定目标、任一有限惰性面板及子面板，两类型任意非负份额。$b_p$ 为非零型整体均值乘 $D_p$ 的上界，$v_p(d)$ 同时上界所有非零目标的 $V_p(m),m\mid d$，定义见 CENTER (106)。不使用 GRH。 (3181) 用同一历史、任意有限表，$w_p\ge0,\ r_p\mid x_p,\ P^+(x_p)<q_p$，含 $x_p=1$，可任选提升概率分布。 (3186) 须 $r_p\mid x_p\mid M/q^{v_q(M)},0\le w_p\le1/C$，按各自固定 parity 的符号合格表。 (3207) 对 (3185) 的任意有限子表 B，用真 r 和权 1/C，每个 s，奇数 1≤J,Z≤55，不用 GRH。 (3223) 对 (3185) 的任意有限表、真 r、1/C 权，(3222) 四笔取给定上界，截断如 (3221)，不需要 GRH。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 D-CRIT (4)、P26，P-GRH-25–27、38、65。 其符号检验用本目录 ORIENT §1.2。 本卡 (3178)–(3189)，P-GRH-38 的 j，CENTER (110)。 本卡 (3179)–(3183)、(3212)。
+Proof location (section numbers of this report): SPREAD.md §§1–2。 RADIAL.md §1。 RADIAL.md §2。 RADIALTWIN.md §§1–2。 RADIALGRID.md §1。
+Most fragile step: 随机因子仅作有限恒等式，须按整块保留。实际并集与零型子表扩大只对未拆分的非负方向平方和单调。 (3182) 允许同一颗取两次独立提升，乘积核本身非负，单独的方向偏差不得按子表减去。 (3218) 第二步仅对整套约数，不能逐行取小，如 e=15。
+Numerical checks done (what, code location, result): code/spread.py，10108 个分布恒等式、528 个真实标签和各类比较通过。原已算 (108)、(112) 表按有理数重用，e>65535 有解析上界。 code/radial.py check 两次核 3348 个局部输入和 2855 对真方向。 code/radialsieve.sh 1、2、3，code/radial.py price 两次一致，3 张各 39087128307 个位置的表和 84 个下界检验。 radialtwin.py 两次，37776 个正项、2168 个约数对、228600 次指数与符号切分，12 行向上价格经逐行核对。 radialcore.py 2048 个模数，497 颗真素数，12 组，重复一致。
 What this does NOT show: 未证真实方向偏差 ≤.02。仅用方向平均不足以计价。 (3186) 没有给 $\mathcal D^2$ 作上界。 (3206) 没有小量估计。
 Inputs still missing for the target: 未付标签的方向偏差及其余投影。
 Suggested target status: PARTIAL
