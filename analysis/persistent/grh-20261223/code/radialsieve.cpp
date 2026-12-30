@@ -104,7 +104,11 @@ int main(int argc,char**argv){
         U price=active?unit:(s>3?halfUpper:0);
         a.t[x]=(gcd(2*x+1,R)==1?price:0);
     }
-    array<D,countD> sum{};vector<bool> comp(Q+1);
+    array<D,countD> sum{};
+#ifdef RADIAL_TWIN
+    array<D,countD> diag{},other{};
+#endif
+    vector<bool> comp(Q+1);
     int stage=0,count=0,used=0;U ops=0;
     for(int p=3;p<=Q;p+=2)if(!comp[p]){
         if(p<=Q/p)for(int f=p*p;f<=Q;f+=2*p)comp[f]=true;
@@ -124,6 +128,12 @@ int main(int argc,char**argv){
                 int d=2*i+1,j=a.id(d,d);check(j>=0);
                 D x=a.top(floors[i],j,b,p);
                 D v=x*x;check(sum[i]+v>=sum[i]);sum[i]+=v;
+#ifdef RADIAL_TWIN
+                D w=(x<<32), y=(w+p-2)/(p-1);
+                check(diag[i]+y>=diag[i]);diag[i]+=y;
+                D z=(y+p-1)/p;
+                check(other[i]+z>=other[i]);other[i]+=z;
+#endif
             }
         }
         a.advance(p);
@@ -131,13 +141,21 @@ int main(int argc,char**argv){
     cerr<<"end "<<Q<<" cells "<<a.cells<<" ops "<<ops<<" CPU "<<double(clock())/CLOCKS_PER_SEC<<"\n";
     cout<<"# "<<s<<" "<<Q<<" "<<u<<" "<<L<<" "<<R<<" "<<count<<" "<<used<<" "<<unit<<" "<<ops;
     for(int z:cuts)cout<<" "<<z;
-    cout<<"\nd,i,numerator,terminal\n";
+    cout<<"\nd,i,numerator,terminal";
+#ifdef RADIAL_TWIN
+    cout<<",diag,other";
+#endif
+    cout<<"\n";
     for(int i=0;i<countD;i++){
         int d=2*i+1;U m=0;
         for(int j=0;j<a.W;j++)if(gcd(j,a.W)==gcd(d,a.W)){
             int l=a.id(j,d);check(l>=0);m=max(m,a.t[l]);
         }
         check(m<(U(1)<<61));
-        cout<<d<<","<<floors[i]<<","<<show(sum[i])<<","<<m<<"\n";
+        cout<<d<<","<<floors[i]<<","<<show(sum[i])<<","<<m;
+#ifdef RADIAL_TWIN
+        cout<<","<<show(diag[i])<<","<<show(other[i]);
+#endif
+        cout<<"\n";
     }
 }
