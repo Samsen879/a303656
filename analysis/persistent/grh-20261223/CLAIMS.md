@@ -1454,13 +1454,13 @@ Lane / sub-task / target: A / 共同显式公式的次数和判别式 / N-COND
 Headline (one sentence): 圆分模数与 Kummer 循环子群同时反演后，各层仍有正次数和 (351) 的判别式下界。
 Claim type: PROVED
 Polarity: NEUTRAL
-Exact statement(s): LAYERS (349)–(354)。$\widetilde d>0,\ \widetilde A/\widetilde d\ge(\log M)/4-2$。原极点重数、次数、判别式对数和每个局部 Dirichlet 系数均满足 (350)。MULTIPLICITY (869) 对开带任一点的真实零点重数作两种反演，所得有符号整数均被 φ(t) 整除。 (1204)–(1206) 将原不完全留数比例降到次数至多 2m 的子域。t=2 时达到 2m 的项至少 m∏_{ℓ|m}(1+1/ℓ)，在逐元素置换表达中取到。 JOINTRES (1251) 对奇 m≥7、任意 u,v|m 保持 (1205) 的留数恒等式与 2m 次上限。 PRIMEFIELD (1270)–(1271)、(1275)–(1277) 对所有 $p\ge7,\ p\equiv3\bmod4,\ d\mid(p-1)/2$ 从一个整数行列式的八个区间判读真实素数 2、3、5 在相应子群内的成员资格。
-Hypotheses / conditions (verbatim): $M$ 为任意正奇数，$W\le (M^{-1}\mathbb Z/\mathbb Z)^2\oplus\mathbb Z/2$，$H\le W$ 循环，域为 LAYERS §1 的 $E(M,W)$。$g^\circ,\widetilde g$ 依 (349)。对 (352) 另要求 $\log M\ge2^{1024}$。无 GRH 假设。 (1204)–(1206) 用奇 m≥7，(u,v)=(m,1),(1,m),(m,m)，次数上限 2m，最小性限于 G×C₂ 上同一指示函数的实系数传递置换固定点展开。
-Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P98、205，P-GRH-75 的次数、迹配对及延拓部分。 MULTIPLICITY §§2–3.1 和 ZETAR §2 的局部固定点系数证明，均不需 GRH。
-Proof location (section numbers of this report): LAYERS.md §§1–2，另 MULTIPLICITY.md §§1–3，经 (871) 以整数个置换分解证明 (874)，不要求辅助域有 GRH。 TRIAD.md §5–5.1。 JOINTRES.md §5。 PRIMEFIELD.md §2。
-Most fragile step: 在 $\ell$ 处只对与 $\ell$ 互素的部分作整投影。用小格的相对迹提出其行列式后，余行的圆分整除给足秩差。反演圆分模数时还需要 (353) 的上界。 在阶 2m 角色上必须有一条满长的平移轨道，其余方向不能同时出现。
-Numerical checks done (what, code location, result): code/layers.py 核 462 个子群、29 个圆分迹矩阵、289564 次角色和、30456 个局部区间及相关赋值，均通过。zeromult.py 直接核 1165776 个群元素及 10260 行赋值。 code/triadsplit.py 验 18 个秩、模数组合的平移、CRT 分解及最高次数的项数。 jointsmall.py 在 61 组核 8945 个平移值。 detfour.py 在 517 颗素数上核 1591 个行列式，含 904 次直接排列对照。
-What this does NOT show: 没有假定或证明相应的每个 zeta 商全纯。判别式下界不控制方向相关。 未限定只在留数值上相等的恒等式。
+Exact statement(s): LAYERS (349)–(354)。$\widetilde d>0,\ \widetilde A/\widetilde d\ge(\log M)/4-2$。原极点重数、次数、判别式对数和每个局部 Dirichlet 系数均满足 (350)。MULTIPLICITY (869) 对开带任一点的真实零点重数作两种反演，所得有符号整数均被 φ(t) 整除。 (1204)–(1206) 将原不完全留数比例降到次数至多 2m 的子域。t=2 时达到 2m 的项至少 m∏_{ℓ|m}(1+1/ℓ)，在逐元素置换表达中取到。 JOINTRES (1251) 对奇 m≥7、任意 u,v|m 保持 (1205) 的留数恒等式与 2m 次上限。 PRIMEFIELD (1270)–(1271)、(1275)–(1277) 对所有 $p\ge7,\ p\equiv3\bmod4,\ d\mid(p-1)/2$ 从一个整数行列式的八个区间判读真实素数 2、3、5 在相应子群内的成员资格。 (2774)–(2775) 对任意带原子测度，只要密度下界 >10kB，可取对称、各重数为 k 倍的点列，在 [-B,B] 对所有 C_c^4 测试保持 Fourier 公式且区间误差 ≤3k。
+Hypotheses / conditions (verbatim): $M$ 为任意正奇数，$W\le (M^{-1}\mathbb Z/\mathbb Z)^2\oplus\mathbb Z/2$，$H\le W$ 循环，域为 LAYERS §1 的 $E(M,W)$。$g^\circ,\widetilde g$ 依 (349)。对 (352) 另要求 $\log M\ge2^{1024}$。无 GRH 假设。 (1204)–(1206) 用奇 m≥7，(u,v)=(m,1),(1,m),(m,m)，次数上限 2m，最小性限于 G×C₂ 上同一指示函数的实系数传递置换固定点展开。 (2774) B>0，k 为正整数，μ 对称非负局部有限，∫(1+|s|)^(-4)dμ 有限，μ≥a ds、a>10kB。无 GRH。
+Depends on (repo results with commit, earlier claim IDs, external theorems with exact references): 基线 746e4ff051208df29c8ecaf2069cc1875ced14c8 的 P98、205，P-GRH-75 的次数、迹配对及延拓部分。 MULTIPLICITY §§2–3.1 和 ZETAR §2 的局部固定点系数证明，均不需 GRH。 TRACEFIT §1.1 的 Fourier 约定与反演，(2777) 不动点见自证。
+Proof location (section numbers of this report): LAYERS.md §§1–2，另 MULTIPLICITY.md §§1–3，经 (871) 以整数个置换分解证明 (874)，不要求辅助域有 GRH。 TRIAD.md §5–5.1。 JOINTRES.md §5。 PRIMEFIELD.md §2。 ATOMROUND.md §§1–4。
+Most fragile step: 在 $\ell$ 处只对与 $\ell$ 互素的部分作整投影。用小格的相对迹提出其行列式后，余行的圆分整除给足秩差。反演圆分模数时还需要 (353) 的上界。 在阶 2m 角色上必须有一条满长的平移轨道，其余方向不能同时出现。 在半整数跳点按左右极限定义重数，R 只需几乎处处为奇。
+Numerical checks done (what, code location, result): code/layers.py 核 462 个子群、29 个圆分迹矩阵、289564 次角色和、30456 个局部区间及相关赋值，均通过。zeromult.py 直接核 1165776 个群元素及 10260 行赋值。 code/triadsplit.py 验 18 个秩、模数组合的平移、CRT 分解及最高次数的项数。 jointsmall.py 在 61 组核 8945 个平移值。 detfour.py 在 517 颗素数上核 1591 个行列式，含 904 次直接排列对照。 code/atomround.py 1463 个有理周期例，101722 个单侧值，含 100 个端点例。
+What this does NOT show: 没有假定或证明相应的每个 zeta 商全纯。判别式下界不控制方向相关。 未限定只在留数值上相等的恒等式。 取整点列不一定属于真实 L 函数。
 Inputs still missing for the target: 能够排除 (338) 式稀疏聚集的整体解析控制。
 Suggested target status: PARTIAL
 Proposed next sub-task (at most 3 lines): 核对这些层在有限 Fourier 支撑显式公式中的相容性。
