@@ -97,9 +97,9 @@ struct Worker{
     int size=0;
     Totals stat;
     bool detail=false;
-    Worker(U lim):slots(SMALL+mask+1),cut(lim){
+    Worker(U lim,I initial=item_limit):slots(SMALL+mask+1),cut(lim){
         cells.reserve(3u*((mask+1)/4));
-        a.reserve(item_limit);aux.reserve(item_limit);
+        a.reserve(initial);aux.reserve(initial);
     }
     inline I locate(const Node& d){
         I i=d.d<SMALL?I(d.d):SMALL+I((d.d*0x9e3779b97f4a7c15ULL)>>(64-bits));

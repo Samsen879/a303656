@@ -16,7 +16,12 @@ int main(int argc,char** argv){
 #else
     chk(256<=lo&&lo<end&&end<=(1<<(maxbits-31))&&end-lo<=512&&0<=s0&&s0<s1&&s1<=BRIDGE_LOW);
 #endif
-    rlimit mem{6480ull<<20,6480ull<<20};chk(!setrlimit(RLIMIT_AS,&mem));
+    // A caller can impose a lower limit. Never raise either inherited bound.
+    rlimit mem{};
+    chk(!getrlimit(RLIMIT_AS,&mem));
+    mem.rlim_max=min<rlim_t>(mem.rlim_max,6480ull<<20);
+    mem.rlim_cur=min(mem.rlim_cur,mem.rlim_max);
+    chk(!setrlimit(RLIMIT_AS,&mem));
     const auto start=chrono::steady_clock::now();
     Blocks blocks(end,".work/lo",lo);
     init();
@@ -25,7 +30,9 @@ int main(int argc,char** argv){
 #else
     Work base(23);
 #endif
-    orient::Worker w(997);
+    // The first two slices never enter Worker::group. The five-slice
+    // prefix needs much less virtual address space than the general job.
+    orient::Worker w(997,s1<=2?0u:(BRIDGE_LOW==5?28000000u:orient::Worker::item_limit));
     vector<Entry> rows;
 #ifdef BRIDGE_FUSED
     cout<<"fused,";

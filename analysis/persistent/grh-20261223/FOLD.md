@@ -714,3 +714,17 @@ done
 ~~~sh
 python3 -I -B -S code/front.py count 4864 | cmp - code/receipts/count_4864.txt
 ~~~
+
+### 4.9 至 $10\cdot2^{40}$ 的计数与前两片（P-GRH-84 续，FINITE COMPUTATION）
+
+从 4608 块起 §4.4 的 32 批新增 18339446769 颗，五片保留 7374964 颗，压缩流共 22585339 字节。对第 5–34 片用 [SPACING §3](SPACING.md) 后两上界差的下界为 $21795848234023$ 个 $10^{-18}$。至第 5120 块，共 $189627829046$ 颗，逐段计数和 PI4 一致。第 0、1 片合并全部前缀得 94014 颗，其中新增 2215 颗，17304596 次访问、2381576230 个有序项。以下转入较小的虚拟内存限额，Worker 初始化容量变小，项数上限和整数运算不变。实测墙钟 15.3618 秒，CPU 4.04094 秒，峰值 856036 KiB。
+
+~~~sh
+set -euo pipefail
+ulimit -v 2200000
+python3 -I -B -S code/front.py count 5120 | cmp - code/receipts/count_5120.txt
+python3 -I -B -S code/spacing.py 4608 5120 5 | cmp - code/receipts/spacing4608_5120_5.txt
+bash code/fused.sh 5120 0 2
+python3 -I -B -S code/front.py fused .work/fused0_5120_0_2.csv
+cmp .work/fused0_5120_0_2.csv code/receipts/tiny0_5120_0_2.csv
+~~~
