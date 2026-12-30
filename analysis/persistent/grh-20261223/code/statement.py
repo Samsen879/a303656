@@ -63,4 +63,18 @@ step,=re.findall(r'\\le (\.\d+) \.\s*\\quad\}\s*\\tag\{2743a\}',doc)
 t=F(uniform)+F('.000192225784')-F('.000057489457350')-F('.000061484')-F('.000037002502')
 assert F(step)==F('.101304189611')<t and F('.101285807258')<t-F('.000018382353')
 print('threshold',uniform,'step',step,'rows',len(rows))
+new=verified('14_cut')
+num,=re.findall(r'\\le (\.\d+) \.\\quad\}\s*\\tag\{2998\}',doc)
+base=min(new[c,0][0]for c in range(4))
+assert base==F('.101393877320') and min(new[c,0][1]for c in range(4))==35757
+assert F(num)==F('.101430127144')<base+t-F(uniform)==F('.101430127144650')
+sa=fields('code/receipts/stairaudit14.txt')
+assert sa[-1]==['PASS'] and len(sa)==8
+assert all(row[:6]==['col','plans','allowance','x1e12','margin','x1e18'] and int(row[-1])>0 for row in sa[1:5])
+assert [int(row[6]) for row in sa[1:5]]==list(range(4))
+adj=min(F(int(row[-2]),10**12)for row in sa[1:5])
+free=adj+t-F(uniform)-F('.000018382353')-F(5,4096*255)-F('.0000544')-F('.000006')
+assert int(free*10**15)==int(sa[-2][-2])==101319930399571
+assert free-F('.000000106')>F('.101319824399')==F('.101320746899')-F('.000001845')/2
+print('14_cut',num,'stair x1e15',sa[-2][-2])
 print('PASS')
