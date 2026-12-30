@@ -1,0 +1,29 @@
+6ln(2)-4 times L/lambda^2 floor x1e6 84657746
+kernel heights: t=0,4/lambda,.4 bounds at log2 L=16 x1e9 ceil 156372071 4319091797 4772949219
+integer primorial comparison x1e6 floor 3520562
+tails and outer weighted sum <2^-1220 PASS
+log2 L 16 height ceiling x1e9 4418253563
+log2 L 24 height ceiling x1e9 2945502376
+log2 L 32 height ceiling x1e9 2209126782
+log2 L 48 height ceiling x1e9 1472751188
+log2 L 64 height ceiling x1e9 1104563391
+log2 L 71 height ceiling x1e9 995662775
+log2 L 128 height ceiling x1e9 552281696
+log2 L 256 height ceiling x1e9 276140848
+log2 L 512 height ceiling x1e9 138070424
+log2 L 1024 height ceiling x1e9 69035212
+log2 L 8192 height ceiling x1e9 8629402
+compact splines exact 405
+toy d prime plateau higher 3 1 1 0
+toy d prime plateau higher 5 2 1 0
+toy d prime plateau higher 7 3 1 2
+toy d prime plateau higher 9 7 3 0
+toy d prime plateau higher 11 3 1 0
+toy d prime plateau higher 13 5 1 0
+toy d prime plateau higher 15 14 5 0
+toy d prime plateau higher 17 8 3 0
+toy d prime plateau higher 19 11 4 1
+toy d prime plateau higher 21 35 7 3
+toy d prime plateau higher 23 21 8 0
+Euler tests, powers, prime diff, higher diff, plateau, both split 73956 337 110 6 35 231
+PASS
