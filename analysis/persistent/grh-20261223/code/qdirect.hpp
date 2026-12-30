@@ -58,15 +58,15 @@ struct Packet {
             <<cert<<' '<<omitted<<' '<<atq<<' '<<xs<<'\n';
     }
 };
-static I primes[10000];
+static I primes[20000];
 static int npr;
 static void build(){
     npr=0;
-    for(I i=3;i<=100001;i+=2){
+    for(I i=3;i<=150001;i+=2){
         bool ok=true;
         for(int j=0;j<npr&&primes[j]*primes[j]<=i;++j)
             if(i%primes[j]==0){ok=false;break;}
-        if(ok){must(npr<10000);primes[npr++]=i;}
+        if(ok){must(npr<20000);primes[npr++]=i;}
     }
 }
 static void resources(chrono::steady_clock::time_point beg){
@@ -84,7 +84,7 @@ struct Search:Packet {
     U inv[nfilter];
     Search(int start,int stop,I first,I last):A(U(start)<<30),B(U(stop)<<30),
             qlo(first),qhi(last){
-        must(start>=1&&start<stop&&stop<=8192&&first>=251&&first<last&&last<=100001);
+        must(start>=1&&start<stop&&stop<=8192&&first>=251&&first<last&&last<=150001);
         qq=lower_bound(primes,primes+npr,qlo);
         nq=lower_bound(qq,primes+npr,qhi)-qq;
         must(0<nq&&nq<=64);

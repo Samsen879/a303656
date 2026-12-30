@@ -377,3 +377,15 @@ bash code/qbench.sh 4 16 99989 100001 list
 bash code/qmask.sh 4 16 99989 100001
 python3 -I -B -S code/qwide2.py | cmp - code/receipts/qwide2.txt
 ~~~
+
+### 8.6 第 20 片的整数边界（P-GRH-84 续，FINITE COMPUTATION）
+
+把 qdirect 中的奇素数表容量调为 20000，上端改为 150001（到 150000 有 13847 个奇素数，150001 是否列入不影响半开区间）。试除只需用到 389 的平方。$2048\cdot150001<2^{32},\ 2^{36}\cdot150001<2^{54}$。其它界与 §§8.4–8.5 相同，按旧上端生成的各组不变。对 $q=149971,149993$、$[4,16)$ 的块，独立筛法与递归枚举逐项一致，7228 颗的真阶和指标全核过，无 $D\le\sqrt p$ 遗漏，36 个矩阵格共核 19042 次短倍数访问、36747 个搭档批。还解码了末组 32 个 top。未用这两个 top 外推其余数据。
+
+~~~sh
+set -euo pipefail
+bash code/qmask.sh 4 16 149603 150001
+bash code/qbench.sh 4 16 149971 150001 list
+bash code/qmask.sh 4 16 149971 150001
+python3 -I -B -S code/qwide3.py | cmp - code/receipts/qwide3.txt
+~~~
