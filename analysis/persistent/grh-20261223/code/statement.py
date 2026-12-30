@@ -177,4 +177,14 @@ assert min(ss)==ss[2]>=F(423356,10**18)>cutcost
 assert F(int(full[-3][-1]),10**18)<cutcost<ss[3]
 assert F('.010589738948466307')>new*new
 print('full',fulllim,'rounded slack net floor x1e18',int(10**18*(min(ss)-cutcost)))
+pairlim, = re.findall(r'\\le (\.\d+) \.\\quad\}\s*\\tag\{4100\}', current)
+assert pairlim==fulllim and r'\max(F_0^\#,F_1^\#)-L_j(C)-J_p' in current.split('=== RESULT CARD ===')[-1]
+assert assumption in Path('COMMONPAIR.md').read_text().splitlines()
+assert assumption in Path('ZEROBAND.md').read_text().splitlines()
+assert F(2,2**64)+F(1,2**75)+F(1,2**63)<F(1,2**60)
+total=cutcost+F(1,2**60)
+assert total<F(242000,10**18)
+assert min(ss)-total>F(181770,10**18)
+assert (Path('code/receipts/commonpair.txt').read_text().splitlines()[-1].endswith('integer tail checks 24'))
+print('common-index cut',pairlim,'rounded slack net floor x1e18',int(10**18*(min(ss)-total)))
 print('PASS')

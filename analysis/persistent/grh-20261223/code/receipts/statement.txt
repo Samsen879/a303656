@@ -11,4 +11,5 @@ threshold .101267939787 step .101304189611 rows 35
 after cuts .101182810893 slack floor x1e18 505454
 corrected .101182810893 slack x1e18 747039
 full .101611277229 rounded slack net floor x1e18 181771
+common-index cut .101611277229 rounded slack net floor x1e18 181770
 PASS
