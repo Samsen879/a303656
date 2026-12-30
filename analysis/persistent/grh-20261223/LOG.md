@@ -2099,3 +2099,5 @@ python3 -I -B -S -c 'from pathlib import Path;p=Path("code/markedcap.py");exec(c
 
 - 16:44 结束的 REPORT (3682) 回放已读回，fibrekit 全 15 项、statement、修正 logsplit、triangle47、indexholder、descendcheck、descendcost、16 cut 和 scaledchain 均 PASS。
 - 16:49　按约化基的第二根投影长度对各尺度的最后一轴收实际所占的盒数，(3691) 对尺度合计 <4·10^6 K′，(3692) 全档 ≤32·10^24(K′)^4 组，补足上次记录的尺度求和。改用 (N1) 即可得 10^49 TK^5 ln X，KERNELCUT 与 COMMONHEIGHT 两处均改用 (3690)，无需 R17、R18。若另接受 R17，(R18) 的系数也足以容纳补项。245 组二进参数、三种网格每种 177288 个位置和原 kernelcut 收据已复核。没有改基线或冻结项。
+
+- 16:50　(2574) 扣除到第 26 片。5964802187 颗逐一访问，0 颗留在原价，第 4608 块合并 Gax≤174108658003787·10^-18，前缀四列 ≤.002408767547752。最大墙钟 1000.92 秒、峰值 6532 KiB。qjoin 两种核对和 grantcheck 均通过。
