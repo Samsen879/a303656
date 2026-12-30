@@ -26,7 +26,7 @@ def verified(key):
 doc = Path('REPORT.md').read_text()
 assert doc[doc.index('=== RESULT CARD ==='):] in Path('CLAIMS.md').read_text()
 assumption, = [l for l in doc.splitlines() if l.startswith('> 对每个正整数三元组')]
-for f in ('SPLIT', 'MIXPLAN', 'CONE', 'TOPCUT', 'ORDERGRID', 'GRH'):
+for f in ('SPLIT', 'MIXPLAN', 'CONE', 'TOPCUT', 'ORDERGRID', 'GRH', 'ENVELOPE'):
     assert assumption in Path(f + '.md').read_text().splitlines()
 print('GRH and card agree')
 bands = [(int(t[0]), int(t[3])) for t in fields('code/receipts/gapcover.txt')
@@ -52,5 +52,15 @@ for endpoint, tag, *vals in rows:
     prices=verified(key)
     assert list(map(F,vals)) == [prices[c,int(mode[3])][0] for c in range(4)]
 assert len(rows)>=3
-print('threshold',uniform,'rows',len(rows))
+env = Path('ENVELOPE.md').read_text()
+etab=[list(map(int,l[1:-1].split('|'))) for l in env.splitlines()
+      if l.startswith('|') and l[1].isdigit() and l.count('|')==9]
+assert etab==[list(map(int,l)) for l in fields('code/receipts/envelope.txt')[3:33]]
+assert sum(r[4]>0 for r in etab)==27
+ej={r[0]:F(r[4],10**5) for r in etab}
+assert all(ej[j]==F(b) for j,b in [(512,'.183'),(1024,'.202'),(65536,'.2341')])
+step,=re.findall(r'\\le (\.\d+) \.\s*\\quad\}\s*\\tag\{2743a\}',doc)
+t=F(uniform)+F('.000192225784')-F('.000057489457350')-F('.000061484')-F('.000037002502')
+assert F(step)==F('.101304189611')<t and F('.101285807258')<t-F('.000018382353')
+print('threshold',uniform,'step',step,'rows',len(rows))
 print('PASS')
