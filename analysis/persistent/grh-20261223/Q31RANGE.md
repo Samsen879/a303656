@@ -151,3 +151,37 @@ $$
 ~~~sh
 python3 -I -B -S code/q31quota.py | cmp - code/receipts/q31quota.txt
 ~~~
+
+## 5. 把四次根部分推到 $2^{63}$（P-GRH-98 续，PROVED）
+
+本节先说明增加的表应包括哪些标签及计算方法。只处理
+$$
+ \mathcal L_+=\{p=2M+1\ \text{素数},\ M\text{ 奇}:
+       2^{60}\le M<2^{63},\ q\le31,\ C^3\le D\}.                     \tag{4120}
+$$
+末式等价于 $C\le M^{1/4}$，故 $D\ge2^{45}, C<65536$。沿用 (4111) 的实际费用，取 $\Gamma_p$，不删 $\Gamma_p>1$ 的任何行。由 (4112) 更换 $R=2^{60},T=2^{63}$，上端将 32767 改为 $\min(65535,\lfloor D^{1/3}\rfloor)$。同一 (4113) 验证素性，不靠合数密度。若按 §4 的 $d\ge4$ 只付 $C\le M^{1/d}$ 的部分，则 (4110) 和 (4120) 的并集包含所有 $M<2^{63}$ 的该部分。
+
+[完整 64 位模数程序](code/q31plus.cpp) 用 $P<S_0=2^{64}$，$P$ 仍为奇数。存 $1$ 的量用无符号的 $(0-P)\bmod P$，第一次减法在模 $S_0$ 下。对 $x,y<P$ 令 $t=xy$，$z=P((-tP^{-1})\bmod S_0)$。两者分别小于 $S_0^2$。此时不假定 $t+z$ 在 128 位内，而用
+$$
+ \frac{t+z}{S_0}=\left\lfloor t/S_0\right\rfloor+
+    \left\lfloor z/S_0\right\rfloor+\mathbf1_{S_0\nmid t}.            \tag{4121}
+$$
+两低字之和只可能为 0 或 $S_0$。右边至多 65 位且小于 $2P$，用 128 位累加，单次减法后才降回 64 位。单独的 3 倍也在 128 位上做。$2DC+1\le2^{64}-1$，区间检查直接用 $DC$。$D$ 最大 63 位，$16\Gamma_p$ 二分上限改为 $2^{27}$（$D<2^{60}$ 的旧分支不变），因为 $41^3 k/n<2^{80}$。此时 (4114) 分子小于 $2^{126}$，分母小于 $2^{83}$，单价格数小于 $2^{62}$，全体候选不足 $2^{42}$，价和及素数和均小于 $2^{106}$。小表用 $D\ge2^{13}$，候选对数量小于 $2^{24}\cdot128$，单价格数小于 $2^{76+7+23-13}+1$，价和同在 128 位内。
+
+### 5.1 全域和实现检查（P-GRH-84 续，FINITE COMPUTATION）
+
+以 [Python 程序](code/q31plus.py) 沿 §3.1 素因子非增顺序对整数区间的最小奇数、截到立方根后的最大整数分别计算，独立核定 [180 个格](code/receipts/q31plus_u.txt) 共有 11762990 个非空 $D$、15477750718 个候选。另将 $18\le\lg M<24$ 时 §3 的全部真标签按 $C^3\le D$ 过滤，逐颗与扩展程序比对，在 110 格共 2467 颗、61 颗 $\Gamma>1$，重复检查了每个记账字段。
+
+完整 64 位方向的[检验收据](code/receipts/q31plus_test.txt) 取 $61\le j\le63$，$P$ 在 $[2^j,2^{j+1})$ 每段 65536 次。直接以 128 位乘法取余比较四种底数的幂、正负号与 gcd，核对 786432 组。另与直接的 $S_0$ 倍验证式核对 196608 次 (4121)，其中 $t+z$ 直接相加会溢出 3395 次。
+
+~~~sh
+set -euo pipefail
+bash code/q31plus.sh build
+bash code/q31plus.sh 18 24 13 24 3 31 1 > .work/q31plus.toy
+{ bash code/q31plus.sh audit
+  python3 -I -B -S code/q31plus.py toy .work/q31plus.toy .work/q31toy.txt
+} | cmp - code/receipts/q31plus_test.txt
+python3 -I -B -S code/q31plus.py universe | cmp - code/receipts/q31plus_u.txt
+~~~
+
+其中 .work/q31toy.txt 由 §3 首段命令生成。
