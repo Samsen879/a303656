@@ -38,7 +38,7 @@ assert all(x[0] < y[0] for x,y in zip(bands,bands[1:]))
 print('z', *[v for j,v in bands])
 current=doc
 assert doc.count("$$")%2==0
-for stem in ("CORRECTION","TRIANGLE47","SCALEDCHAIN","INDEXHOLDER","DESCENDCOST"):
+for stem in ("CORRECTION","TRIANGLE47","SCALEDCHAIN","INDEXHOLDER","DESCENDCOST","COMMONHEIGHT","BRIDGETOP"):
     checkdoc=Path(stem+".md").read_text()
     assert assumption in checkdoc.splitlines() and checkdoc.count("$$")%2==0
 # The historical numbers are arithmetic inputs for the revised calculation.
@@ -146,5 +146,17 @@ for i in range(4):
     slacks.append(F(int(gap),10**18)+F(value)-F(lim))
 assert min(slacks)==F(747039,10**18)>F(650,10**15)>paid
 assert "(3682)" in current and "CORRECTION" in current
+cutlim, = re.findall(r'\\le (\.\d+) \.\\quad\}\s*\\tag\{3750\}', current)
+assert lim==cutlim
+assert sum(F(1,2**a) for a in (47,62,60,51))<F(1,2**46)
+cutcost=F(1,2**42)+F(1,2**46)
+assert cutcost<F(242,10**15)<min(slacks)
+brows=fields("code/receipts/bridgetop.txt")
+first_cut=brows[brows.index(next(r for r in brows if r[:2]==['s','peak_b']))+1]
+assert first_cut[:3]==['0','180','174'] and F(first_cut[-1])<F('.947168')
+assert "tag{3690}" in Path('PACKETWIDTH.md').read_text()
+assert "(3690)" in Path('COMMONHEIGHT.md').read_text()
+assert "另设 REPORT §§3.1.1–3.1.3" in current
+print('after cuts',cutlim,'slack floor x1e18',int(10**18*(min(slacks)-cutcost)))
 print('corrected',lim,'slack x1e18',int(10**18*min(slacks)))
 print('PASS')
