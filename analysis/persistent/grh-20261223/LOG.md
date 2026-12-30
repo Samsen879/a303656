@@ -1989,3 +1989,5 @@ grep '  [.]work/full4[.]bin$' code/receipts/worklarge.sha256 | sha256sum -c -
 ~~~bash
 python3 -I -B -S -c 'from pathlib import Path;p=Path("code/markedcap.py");exec(compile(p.read_text().replace("formula(dict(e),pr,True)","formula(dict(e),pr,False)"),str(p),"exec"),{"__file__":str(p),"__name__":"__main__"})' | cmp - code/receipts/markedcap.txt
 ~~~
+
+- 12:54　5712–5728 计 570013686 颗，低五片 213331 颗，累计从 5632 块起间距压缩的确定节约下界 552444772762·10^-18。16 文件和边缘流的 SHA 均重核，峰值 2076868 KiB，墙钟 6712.99 秒。尚不将未合计的段计入已付前缀。
