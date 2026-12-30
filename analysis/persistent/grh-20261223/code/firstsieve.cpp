@@ -64,6 +64,9 @@ struct Sieve{
         return t;
     }
     void run(const char* file){
+#ifdef FIRST_EXPOSE
+        ofstream extra(string(file)+".units",ios::binary);
+#endif
         ofstream f(file,ios::binary);
         uint32_t end=1;ck(*(uint8_t*)&end==1);
         int n=(N+1)*R;
@@ -115,6 +118,9 @@ struct Sieve{
                     if(J<=12)cout<<"delta,"<<l<<','<<i<<','<<a<<','<<v<<','<<y<<','<<old[j]<<'\n';
                     improved+=total[j]>old[j];gain+=v;base+=old[j];raw+=y;
                 }
+#ifdef FIRST_EXPOSE
+                extra.write((const char*)best.data(),4*l*R);ck(bool(extra));
+#endif
             }
             f.write((const char*)disc.data(),4*n);ck(bool(f));
             ps.push_back(l);
