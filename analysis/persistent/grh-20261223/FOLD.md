@@ -958,3 +958,31 @@ for i in 2 3 4; do
   cmp ".work/$f" "code/receipts/$f"
 done
 ~~~
+
+### 4.17 交接时已经完成的五批（P-GRH-84 续，FINITE COMPUTATION）
+
+6656 至 6735 块共 2835254973 个标签，保留 985161 个，压缩流 3061062 字节。80 份流和 5 份边界二进文件的 SHA-256 以及五个 csv 的 fold.py check 均通过。独立总人数核对仍截至第 6656 块端点。表中左端包含，右端不包含。
+
+|块区间|标签|保留|字节|
+|---|---:|---:|---:|
+|6656–6672|567131383|197469|613820|
+|6672–6688|567119750|197179|612347|
+|6688–6704|567045883|196888|612028|
+|6704–6720|566991651|196582|610635|
+|6720–6736|566966306|197043|612232|
+
+按 §4.4 的环境分批运行，每次只取一个起点 a，从 6656、6672、6688、6704、6720 中选。
+
+~~~sh
+set -euo pipefail
+a=6656
+b=$((a+16))
+bash code/spaced.sh "$a" "$b" census
+n="fold${a}_$b"
+for ext in csv sha256 edge census; do cmp ".work/$n.$ext" "code/receipts/$n.$ext"; done
+sha256sum -c --quiet "code/receipts/$n.sha256"
+sha256sum -c --quiet "code/receipts/$n.census"
+python3 -I -B -S code/fold.py check ".work/$n.csv"
+~~~
+
+另附 6656 块前缀的选择器和矩形计数。按 [FRONT §6.21](FRONT.md) 的命令用 6656 替换 6144，运行到 topsel 的 check、price、bands 为止。两次 rows.csv 相同，front.py direct 和 topsel.py 三个输出均已重放一致。未在这个新端点完成后续整套联合定价。

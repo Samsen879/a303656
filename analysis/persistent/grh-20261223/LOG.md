@@ -2318,3 +2318,5 @@ python3 -I -B -S -c 'from pathlib import Path;p=Path("code/markedcap.py");exec(c
 - 22:23　code/last44.sh 完成，原 PI4 递推的 17 个端点、两列，耗墙钟 560.838 秒，CPU 220.737 秒。读回先核首行，front.py count 6656 首查输出与新查除通过提示外完全一致，另复跑 6144 和 6656 均与收据相同。前缀标签累计 244302371699 颗，第 0、1 片 99795 颗。重跑 spacing、front.py fused 及收据 cmp 均通过。
 
 - 22:36　FOLD §4.16 逐字核对 6144 到 6656 块间第 2、3、4 片的三份收据，fold.py check 均 PASS。6451754 加上 1804 正好回到全部 6453558。这里只计本批内部，不外推旧新交叉。
+
+- 2026-12-31 05:10–05:13 UTC　收到“目前为止的所有产出，发现全部开一个pr 然后待命”，停止新研究。按原起点分支作为 PR 目标。其远端 2b1cd817f 已从原基线前进 129 个提交，不引入这些提交，不改该分支。五批已结束的 16 块计算和选择器收据见 FOLD §4.17。四份补充稿随同归档，末次重放 fibrekit 全通过，statement、commonsmall、lowexception_join、siftrest_price、siftrest_audit 的输出均与收据一致。SIFTLOW 的八份重放在交接前通过。未重跑所有大扫描，未将四稿收入主证明。原分支的勘误和中间尝试仍保留。此前有一次运行在 wave4/tools 下产生忽略的 pyc，按目录限制未手动删除，未进入提交。
