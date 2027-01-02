@@ -1,0 +1,2436 @@
+% !TeX program = xelatex
+% From analysis/writeup-20270102/ run
+%   latexmk -xelatex -interaction=nonstopmode -halt-on-error main.tex
+% or xelatex main && bibtex main && xelatex main && xelatex main
+% Requires Latin Modern and Noto Serif CJK SC (for the author's name).
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=28.5mm,top=27mm,bottom=27mm,headheight=15pt,headsep=12pt]{geometry}
+\usepackage{amsmath,amsthm,amssymb,mathtools,mathrsfs}
+\usepackage{fontspec}
+\setmainfont{Latin Modern Roman}
+\setsansfont{Latin Modern Sans}
+\setmonofont{Latin Modern Mono}[Scale=MatchLowercase]
+\newfontfamily\han{Noto Serif CJK SC}
+\usepackage{microtype,array,booktabs,tabularx,enumitem,needspace}
+\usepackage{xcolor,fancyhdr,titlesec}
+\definecolor{ink}{HTML}{143B53}
+\definecolor{sea}{HTML}{14605F}
+\definecolor{slate}{HTML}{425660}
+\usepackage[unicode,bookmarksnumbered,linktoc=all,colorlinks,
+            linkcolor=ink,citecolor=sea,urlcolor=sea]{hyperref}
+\usepackage{bookmark}
+\hypersetup{pdftitle={Inert prime coverings and the exceptional set for Sun's conjecture A303656},
+  pdfauthor={Samsen（郭企洋）},pdfsubject={Additive number theory. Research synthesis and conditional reductions.}}
+\urlstyle{same}
+\usepackage{refcount}
+\setlength\parindent{1.2em}
+\setlength\emergencystretch{1.5em}
+\setlist{leftmargin=1.65em,itemsep=.15em,topsep=.4em}
+\newcommand{\displayglue}{%
+  \setlength\abovedisplayskip{8pt plus 2pt minus 2pt}%
+  \setlength\belowdisplayskip{8pt plus 2pt minus 2pt}}
+\AddToHook{cmd/normalsize/after}{\displayglue}
+\AtBeginDocument{\displayglue}
+\clubpenalty=7000 \widowpenalty=7000 \displaywidowpenalty=6000
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\color{slate}Samsen\quad /\quad A303656}
+\fancyhead[R]{\footnotesize\sffamily\color{slate}\nouppercase{\leftmark}}
+\fancyfoot[C]{\small\thepage}
+\renewcommand\sectionmark[1]{\markboth{\thesection\quad #1}{}}
+\renewcommand\headrulewidth{.35pt}
+\titleformat{\section}{\large\bfseries\color{ink}}{\thesection.}{.6em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{.65em}{}
+\titlespacing*{\section}{0pt}{2.0ex plus .5ex}{1.1ex}
+\titlespacing*{\subsection}{0pt}{1.9ex plus .4ex}{.7ex}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}
+\newtheorem{problem}[theorem]{Problem}
+\numberwithin{equation}{section}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Zd}{\widehat{\mathbb Z}}
+\newcommand{\E}{\mathbb E}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\LP}{\mathrm{LP}}
+\newcommand{\POS}{\mathrm{POS}}
+\newcommand{\tail}{\mathrm T}
+\newcommand{\NC}{\mathrm{(N)}}
+\newcommand{\GRH}{\mathrm{GRH}_{9,25}}
+\newcommand{\MSS}{\mathrm{MSS}_{9}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\floor}[1]{\lfloor #1\rfloor}
+\newcommand{\cyl}{\mathcal F}
+\newcommand{\cc}{\mathcal C}
+\DeclareMathOperator{\ord}{ord}
+\DeclareMathOperator{\lcm}{lcm}
+\DeclareMathOperator{\supp}{supp}
+\DeclareMathOperator{\Law}{Law}
+\DeclareMathOperator{\rad}{rad}
+\newcommand{\DOI}[1]{\href{https://doi.org/#1}{doi:\nolinkurl{#1}}}
+\newcommand{\ARX}[1]{\href{https://arxiv.org/abs/#1}{arXiv:\nolinkurl{#1}}}
+\newcommand{\status}[1]{\mbox{\sffamily\bfseries\footnotesize\color{ink}#1}}
+\newcommand{\proven}{\status{PROVEN}}
+\newcommand{\leanok}{\status{LEAN-VERIFIED}}
+\newcommand{\cond}{\status{CONDITIONAL}}
+\newcommand{\opn}{\status{OPEN}}
+\newcommand{\step}[1]{\par\smallskip\noindent\emph{#1.}\enspace}
+% All repository links resolve at the single input revision.  The source key
+% at the end gives printable paths, including links to the two original PDFs.
+\def\revision{44587dcd18dfbae079c005c22dd9b69977f4c91b}
+\def\repo{https://github.com/Samsen879/a303656}
+\def\blob{\repo/blob/\revision/}
+\def\pin#1#2{\expandafter\def\csname path#1\endcsname{#2}}
+\pin{N}{analysis/persistent/n-tail-20261213}
+\pin{W}{analysis/persistent/wall-20261223}
+\pin{D}{analysis/persistent/wd3-20261227}
+\pin{G}{analysis/persistent/grh-20261223}
+\pin{F}{analysis/persistent/lean-20261223}
+\pin{A}{analysis/wave4}
+\pin{R}{analysis/wave3}
+\pin{T}{analysis/triage_wave_2026_11_14/source}
+\newcommand{\file}[2]{\href{\blob#1}{#2}}
+\newcommand{\raw}[2]{\file{\csname path#1\endcsname/#2}{\sffamily #1/\nolinkurl{#2}}}
+\newcommand{\src}[2]{\raw{#1}{#2.md}}
+\newcommand{\leanfile}[1]{\file{\csname pathF\endcsname/A303656lean/#1.lean}{\sffamily\nolinkurl{#1.lean}}}
+\newcommand{\aTwo}{\file{\csname pathT\endcsname/full_reports/a303656_lane_a2_report.pdf}{\textsf{A2}}}
+\newcommand{\vRep}{\file{\csname pathT\endcsname/full_reports/a303656_lane_v_audit_20261112.pdf}{\textsf{V}}}
+\newcommand{\litRep}{\file{\csname pathT\endcsname/full_reports/A303656_L_Research_Report_2026-11-14.md}{\textsf{L}}}
+\newcommand{\crit}{\file{\csname pathA\endcsname/rounds/R01/S1-A-D-CRIT/report.md}{\textsf{D-CRIT}}}
+\newcommand{\wave}{\file{\csname pathR\endcsname/W/A303656-Wave3.tex}{\textsf{Wave 3}}}
+\newcommand{\where}[1]{\par\nobreak\smallskip
+  {\raggedright\noindent\footnotesize\color{slate}\textsf{\textbf{Sources}}\enspace #1\par}\smallskip}
+\newcommand{\id}[1]{{\ttfamily\nolinkurl{#1}}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\begin{document}
+\thispagestyle{plain}
+\pdfbookmark[0]{A303656}{cover}
+\noindent{\footnotesize\sffamily\bfseries\color{sea}ADDITIVE NUMBER THEORY
+   \hfill PREPRINT\quad / \quad 2 JANUARY 2027}\par
+{\color{ink}\noindent\rule{\linewidth}{.65pt}\par}
+\vspace{1.1em}
+\begin{center}
+{\fontsize{19}{24}\selectfont\bfseries\color{ink}
+ Inert prime coverings and the\\[2pt]
+ exceptional set for Sun's conjecture A303656\par}
+\vspace{.85em}
+{\large Samsen{\han （郭企洋）}\par}
+\end{center}
+\begin{abstract}
+Sun asked whether every integer greater than one is a sum of two squares,
+a power of three and a power of five. We survey a sufficient condition for density one.
+For each parity class and each finite set of inert primes it asks for
+a single exponent pair avoiding one prescribed fibre per prime. We explain why this would give
+positivity of a limiting density on the profinite integers and how a
+mean-square estimate transfers positivity to the integers. The covering
+criterion leaves a quadratic tail in the orders of \(9\) and \(25\).
+Its divisor expansion retains interactions between distinct order
+ratios. We describe a necessary lower bound on orders, an obstruction
+in a model with varying bases, and two conditional results. We specify
+which implications have Lean proofs. Both the density-one assertion and Sun's full conjecture
+remain open.
+\end{abstract}
+\noindent{\small\itshape
+Research disclosure.\enspace AI systems carried out most of the research,
+computation and checking. This synthesis reports existing arguments. It has
+not undergone human peer review.}\par
+
+\section{The integer problem and the status of the results}\label{sec:intro}
+\noindent Sun's conjecture \cite[Conjecture~4.1(i)]{sun} asks for
+\begin{equation}\label{sun}
+ n=a^2+b^2+3^c+5^d,\qquad a,b,c,d\in\Z_{\ge0},\qquad n>1.
+\end{equation}
+Write \(E\) for the integers \(n>1\) without such a representation.
+The sequence \href{https://oeis.org/A303656}{OEIS A303656} counts
+quadruples with \(a\le b\). Counting only successful exponent pairs
+gives \href{https://oeis.org/A303429}{OEIS A303429}, with the same zero
+set. We study mainly the weaker assertion \(\#(E\cap[2,x])=o(x)\).
+Even this density statement would allow infinitely many exceptions.
+\where{\litRep, \S1, lines 24--30 (including the OEIS attribution).
+\wave, \S1, Conjecture 1 and (1).}
+
+\subsection{What was checked on integers}
+In a comment dated 30 July 2022 on OEIS A303656, Sun credits Jiao-Min
+Lin with checking \(2\le n\le240\,000\,000\,000\). The comment as
+quoted gives no algorithm. The Wave~4 S3 report describes a
+separate check of this range by a two-square bitmap and a sliding
+window with direct checks for shifts outside the window. The X06 audit
+checked the two large-shift witnesses by substitution and left the full
+S3 scan as an author-reported computation.
+
+Two independently written C++ programs in the project record cover
+\[
+      240\,000\,000\,001\ \le n\le\ 241\,600\,000\,000 .
+\]
+For each distinct shift they remove the integers hit by lattice points
+in the corresponding annulus. The programs interchange the outer square
+coordinate and use different integer square-root algorithms. Both report
+zero survivors on this interval of \(1\,600\,000\,000\) integers.
+\where{\litRep, \S1, line 30. \src{A}{rounds/R01/S3-L-LIT/report},
+\S7 (Q7), lines 255 and 301--308. \file{README.md}{\textsf{README.md}}, lines 14--23.
+\src{A}{rounds/R01/X06/VERIFICATION}, S3 rows.
+\file{docs/FINITE_COMPUTATIONS.md}{\textsf{docs/FINITE\_COMPUTATIONS.md}}, F-001.
+\file{src/search_twosquares_bitset.cpp}{\textsf{src/search\_twosquares\_bitset.cpp}},
+lines 1--8, and \file{src/search_twosquares_clean.cpp}{\textsf{src/search\_twosquares\_clean.cpp}}, lines 1--7.}
+
+\subsection{How far the reductions go}
+There are also unconditional upper bounds on exceptional
+\emph{proportions}. For example the project's \#212 gives, for real
+\(X\), a limsup at most \(664964/10^9\) on \((X,2X]\), both overall and
+in each fixed residue class modulo \(216\), using the actual number of
+integers in the relevant set as denominator. The subsequent \#2056 gives
+a whole-window limsup strictly below \(224.201827084073\) parts per
+million. These are selected benchmarks. Neither estimate supplies
+a last exceptional integer.
+
+For \#212 the exponent phase is fixed within each residue class.
+The mean-square approximation transfers the bound for small values
+of the model profile to the integers. One first takes the window
+limit at fixed positive threshold, then sends the threshold to zero.
+For \#2056 the choice of phase also uses five prime residues but
+does not inspect the target modulo \(43\). The proof conditions on
+that target to deduct the convex part of the slack in a quadratic
+majorant for the inverse survival mass. The deduction is made once.
+The project AI auditors replayed the finite inputs by independent
+enumeration and exact arithmetic.
+\where{\src{R}{R1/card}, accepted \#212 theorem and finite receipt.
+\wave, \S6.1.
+\file{analysis/consolidation/W2/STATE_OF_KNOWLEDGE.md}{\textsf{W2/STATE\_OF\_KNOWLEDGE.md}},
+U05, U08 and lines 221--223.
+\file{analysis/analysis/pro_all43_strict_asymptotic/README.md}{\textsf{Pro-43/README.md}},
+lines 3--7. \file{analysis/analysis/pro_all43_strict_asymptotic/all43-proof.md}{\textsf{Pro-43/all43-proof.md}},
+(1)--(3), (6a) and lines 156--177. \file{analysis/analysis/pro_all43_strict_asymptotic/independent-audit.md}{\textsf{Pro-43/independent-audit.md}},
+lines 3--35.}
+
+In the remainder, \(\LP\) and \(\POS\) refer to a joint probability
+law on the profinite integers. The covering assertion \(\NC\) requires
+one pair of exponents to avoid a finite family of forbidden congruences.
+The tail \(\tail\) is an arithmetic sufficient condition when combined
+with an old-prime estimate. The arrows of interest are
+\[
+ \boxed{\quad
+ \text{old certificate}+\tail\ \Longrightarrow\ \NC\
+ \xRightarrow{\rm P1}\ \LP\ \xLeftrightarrow{\rm A2}\ \POS\
+ \xRightarrow{\rm V}\ \#(E\cap[2,x])=o(x).
+ \quad}
+\]
+\noindent In the table, \proven\ records an argument in the cited source
+within its stated scope. \leanok\ applies to the indicated formal
+implication, including its hypotheses. Finite checks are identified
+separately. The cited sections give the sources for each row.
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.13}
+\begin{tabularx}{\linewidth}{@{}lYl@{}}
+\toprule
+Status & Statement or precise scope & Section\\
+\midrule
+\proven & The two asymptotic upper bounds above, with finite inputs. & \ref{sec:intro}\\
+\leanok & P1 forward and the A2 zero-set identity, unconditionally. & \ref{sec:law}, \ref{sec:lean}\\
+\proven & V transfers positivity to density one using Chamizo's published
+estimate. Lean takes the estimate as input. & \ref{sec:law}\\
+\leanok & D-CRIT, the extension with the old certificate and \(\tail\),
+and the exact order-ratio test. & \ref{sec:crit}, \ref{sec:tail}\\
+\proven & Noncoverage for primes through \(10^7\) by a finite calculation.
+The exact residual form of P211 includes cross terms. & \ref{sec:crit}, \ref{sec:tail}\\
+\proven & P196, a necessary condition for \(\tail\). WALL B(2), an
+obstruction for a model with variable local bases. & \ref{sec:wall}\\
+\proven & Failure of the whole-line deficiency (JZ2) forces many
+equal-order witnesses and pairs of them. & \ref{sec:wd}, \ref{sec:open}\\
+\cond & \(\MSS\) implies WD3-count and hence (JZ2). & \ref{sec:wd}\\
+\cond & \(\GRH\) and the additional joint estimate (5600) imply
+\(\NC\), using the cited finite bounds. & \ref{sec:grh}\\
+\proven & A relaxed sieve table exceeds the allowance in (4100). & \ref{sec:formal}\\
+\cond & Under \(\GRH\), modified local powers pass the specified
+word tests while the sum in (3750) exceeds \(V^{10}\). & \ref{sec:formal}\\
+\opn & \(\tail\), \(\NC\), \(\LP\), \(\POS\), density one, \eqref{sun} for every \(n\),
+WD3-count, (5600) and the pair estimate \eqref{openproblem}. & \ref{sec:wd}, \ref{sec:grh}, \ref{sec:open}\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\noindent\small The source key on page~\pageref{key} fixes all file paths to
+one repository revision. Equation numbers in source notes refer to the
+original files.\normalsize
+
+\clearpage
+\section{From finite avoidance to density one}\label{sec:law}
+
+\subsection{The distribution of the periodic part}
+Let \(H\) be Haar probability on \(G=\Zd=\prod_p\Z_p\).
+For \(b=3,5\) and \(\gamma\in G\), define \(T_b(\gamma)\) by its
+compatible residues
+\[
+ T_b(\gamma)\bmod p^k=
+ \begin{cases}
+ b^{\,\gamma\bmod\ord_{p^k} b}\bmod p^k & p\ne b,\\
+ 0 & p=b .
+ \end{cases}
+\]
+This is the periodic part of the integer power sequence at each
+modulus. In particular the \(b\)-coordinate is zero even when
+\(\gamma=0\). In the integer problem \(b^0=1\) throughout.
+
+Take independent Haar variables \(\alpha,\beta,U,V\) on \(G\). Put
+\(S=T_3(\alpha)+T_5(\beta)\), \(\nu=\Law(S)\) and
+\(\rho=\Law(S+U^2+V^2)\). For \(m\ge1\) write
+\[
+ \beta_m(t)=\frac1m\#\{(u,v)\bmod m:u^2+v^2\equiv t\pmod m\}.
+\]
+The two normalizations of the profile that occur in the sources are
+\begin{equation}\label{prof}
+ \begin{split}
+ F_m(A)&=m\rho(A+mG)
+  =\E_{\alpha,\beta}\prod_{p^k\parallel m}
+             \beta_{p^k}(A-S_p),\\
+ f_m(A)&=\pi F_m(A).
+ \end{split}
+\end{equation}
+The product follows by the Chinese remainder theorem (CRT) for \(U,V\)
+\emph{after} fixing \(\alpha,\beta\). A positive integrand at one
+exponent pair suffices, since it is locally constant. An order at one
+prime can use an exponent digit at another prime. Averaging separately
+at different primes would lose this dependence.
+\where{\aTwo, \S2 and (1). \vRep, \S3.3 and (18).
+\wave, \S3.1, formula for \(F_q\).
+\leanfile{Profile} and \leanfile{Limit}.}
+
+We use \(F=d\rho/dH\) and \(f_\infty=\pi F\), whose existence in
+\(L^2\) is recalled below. The two positivity assertions are
+\begin{align*}
+ \LP&:\quad f_m(A)>0\quad\text{for every }m\ge1,\ A\in\Z/m\Z,\\
+ \POS&:\quad H(f_\infty>0)=1.
+\end{align*}
+
+\subsection{Inert primes and the one-way reduction P1}
+In this paper an \emph{inert prime} means a prime \(p>3\) congruent
+to \(3\bmod4\). The prime \(3\) will be treated separately. Set
+\[
+ h_p=\ord_p9,\quad g_p=\ord_p25,\quad H_p=\max(h_p,g_p),\quad
+ D_p=[h_p,g_p].
+\]
+We use \([u,v]\) for the least common multiple and \((u,v)\) for the
+greatest common divisor when the arguments are integers in divisor
+formulas. Both orders divide the odd number \((p-1)/2\), and \(h_p>1\)
+since \(p\nmid8\). A \emph{panel} is a finite set \(\mathcal P\) of such
+primes. On
+\[
+ G_{\mathcal P}=(\Z/N_3\Z)\times(\Z/N_5\Z),\qquad
+ N_3=\lcm_{p\in\mathcal P}h_p,\quad N_5=\lcm_{p\in\mathcal P}g_p
+\]
+use empty least common multiples equal to one. For \(c=(i,j)\in
+\{0,1\}^2\) define the fibre
+\[
+ F_p^c(z)=\{(a,b)\in G_{\mathcal P}:3^i9^a+5^j25^b=z\text{ in }\F_p\}.
+\]
+The superscript distinguishes this set from the profile in \eqref{prof}.
+The assertion under study is
+\begin{equation*}\tag{N}\label{no}
+ \forall c\ \forall\mathcal P\ \forall(z_p)\in\prod_{p\in\mathcal P}\F_p
+ \quad G_{\mathcal P}\setminus\bigcup_{p\in\mathcal P}F_p^c(z_p)
+ \ne\varnothing .
+\end{equation*}
+Each \(z_p\) is fixed for the whole torus, including all rows and all
+later choices of coordinates. Zero is an allowed target.
+\where{\src{A}{_seed/01_PROBLEM_DOSSIER}, \S\S2.1--2.2.
+\wave, \S3.4, (N). \leanfile{Inert}, \leanfile{Fibre}, \leanfile{Criterion}.}
+
+\begin{proposition}[P1, forward, \leanok]\label{p1}
+If \(f_m(A)=0\), the panel of inert primes \(p\) with \(p^2\mid m\),
+at the common targets \(z_p=A\bmod p\), covers at least one parity class
+in the sense of \eqref{no}. Hence \(\NC\Rightarrow\LP\).
+\end{proposition}
+\begin{proof}
+For an odd prime \(p\equiv3\bmod4\) the norm factor at \(p^k\)
+vanishes exactly when the residual has odd valuation strictly less
+than \(k\). Indeed \(p\mid u^2+v^2\) implies \(p\mid u,v\). Remove
+successive squares of \(p\) and use surjectivity of the finite-field
+norm and nonsingular lifting for units. A zero residual modulo \(p^k\)
+passes. At split odd primes, writing the norm as
+\((u+iv)(u-iv)\) using a square root of \(-1\) gives all residues.
+
+Choose the parity \(j\) of \(\beta\) so that \(A\not\equiv(-1)^j
+\bmod3\). The shift at \(3\) is \(5^\beta\), so this choice is safe
+throughout its parity. At \(2\), conditional on parity \(c=(i,j)\),
+the shift is uniform in \(r_{ij}+8\Z_2\), where
+\[
+ (r_{00},r_{01},r_{10},r_{11})=(2,6,4,0).
+\]
+Indeed \(9,25\) both generate \(1+8\Z_2\) topologically, as is seen
+by successive squaring. The sums of two squares modulo \(8\) omit
+exactly \(3,6,7\). No two of these differ by \(2\bmod8\), whereas
+changing \(i\) changes \(r_{ij}\) by \(2\bmod8\). For the admissible
+choice of \(i\), lift a solution modulo \(8\) by keeping its square
+pair fixed and using the uniform shift in the coset. This gives a
+nonempty dyadic exponent cylinder at every required precision.
+
+An avoiding pair for that class specifies two odd-period residues
+for the half-exponents \(a,b\), where \(\alpha=i+2a,\ \beta=j+2b\).
+Combine these with the permitted dyadic digits by CRT. Every residual
+at a panel prime is then a unit. Any other inert factor occurs to
+exponent at most one and always passes. The integrand in \eqref{prof}
+is positive on a nonempty open set, a contradiction.
+\end{proof}
+\where{\src{R}{R4/card}, corrected L1, L2 and P1.
+\wave, \S\S3.3--3.4, P1. \leanfile{P1}, \id{AC.Local.P1} and
+\id{N_implies_LP} (lines 31--47).}
+
+A single class covered modulo the primes gives neither failure at the
+required prime powers nor simultaneous failure for every other
+admissible class. The converse in this generality is unproved. In
+particular, at depth \(k\) the equality of the shift and target
+modulo \(p^k\) does not obstruct a norm.
+\where{\src{R}{R2/card}, sibling compatibility. \src{R}{R4/card},
+scope corrections after P1.}
+
+\subsection{The zero set of the limiting law}
+\begin{theorem}[A2, \leanok]\label{a2}
+The functions \(f_{j!}\) converge in \(L^2(H)\) and almost surely to
+\(f_\infty=\pi\,d\rho/dH\). With \(K=\supp\rho\),
+\begin{equation}\label{zero}
+ \bigcup_{m\ge1}\{f_m=0\}=G\setminus K
+ \quad\text{pointwise},\qquad
+ \{f_\infty=0\}=G\setminus K\quad\bmod H\text{-null sets}.
+\end{equation}
+Consequently \(\LP\Longleftrightarrow\POS\).
+\end{theorem}
+\begin{proof}
+We give the main estimates, including the uniformity needed for the
+second equality. All conditional expectations here use Haar measure on
+the output unless a law is specified.
+
+\step{An integrable majorant}
+For independent \(S,S'\) with law \(\nu\), let \(\Delta=S-S'\).
+Set \(d_0=d/5^{v_5(d)}\), with \(\ord_1 5=1\).
+Prescribing three of the four exponents fixes at most one value of
+the fourth power of \(5\) modulo \(d_0\). Consequently
+\begin{equation}\label{series}
+ \Pr(d\mid\Delta)\le\frac1{\ord_{d_0}5},\qquad
+ \sum_{d\ge1}\frac{1}{d\,\ord_{d_0}5}<\infty .
+\end{equation}
+For the series, the integers coprime to \(5\) of order at most \(T\)
+divide \(\prod_{j\le T}(5^j-1)\). Their reciprocal sum is
+\(O(\log(2T))\) by the standard bound for the reciprocal divisor sum
+of this product. Partial summation and a geometric sum over the
+removed powers of \(5\) give \eqref{series}.
+
+The kernel \(K_m(t)=m^{-1}\sum_{u\bmod m}\beta_m(u)\beta_m(u+t)\)
+is multiplicative in the modulus. For odd \(\ell\) prime and \(e\ge1\),
+\begin{align}
+ K_{\ell^e}(t)
+  &=(1-\ell^{-2})\sum_{j=0}^{e-1}\ell^{-j}\ind_{\ell^j\mid t}
+       +\ell^{-e}\ind_{\ell^e\mid t},\notag\\
+ K_{2^e}(t)&=1+\sum_{j=2}^{e}2^{2-2j}c_{2^j}(t),\qquad
+                  0\le K_{2^e}\le2,                             \label{kernel}
+\end{align}
+where \(c_m\) is the Ramanujan sum. Indeed the Fourier transform of
+\(\beta_m\) is the square of a normalized quadratic Gauss sum. At
+primitive denominator \(\ell^j\) its squared modulus is
+\(\ell^{-2j}\) for odd \(\ell\), zero for \(\ell^j=2\), and
+\(2^{2-2j}\) for \(2^j\ge4\). Grouping frequencies gives \eqref{kernel}.
+Thus \(\norm{f_m}_2^2=\pi^2\E K_m(\Delta)\) is uniformly bounded by
+\eqref{series}. Compatibility of cylinder masses makes \(f_{j!}\)
+a martingale. Its limit has integral \(\pi\) and agrees with
+\(\pi\rho\) on integration over every cylinder, proving the density
+assertion. The first equality of \eqref{zero} follows because cylinders
+form a countable basis.
+\where{\vRep, \S\S3.1--3.4 and (10), (16)--(18).
+\litRep, Appendix A, \S\S3--4. \aTwo, \S3.
+\leanfile{Martingale}, \id{along_ae}, \id{convergence_iff}.}
+
+\step{Uniform control after fixing low coordinates}
+For an integer \(P\ge5\) put \(Q_P=\prod_{\ell\le P}\ell\) over primes
+and \(r_P(n)=\prod_{\ell>P}\ell^{v_\ell(n)}\). The arithmetic estimate
+is
+\begin{equation}\label{rough}
+ \sum_{(d,Q_P)=1}\frac{1}{d\,r_P(\ord_d5)}\le C_0
+ \qquad\text{uniformly in }P.
+\end{equation}
+Here is the version using the weaker bound proved in Lean. For
+\(2\le y\le x\) the number of primes \(p\le x\), \(p\ne5\), for which
+\(\ord_p5\) has no prime factor above \(y\), is at most
+\(12800\,x\log y/(\log x)^2\). The sieve proof bounds the number of
+primes \(p\equiv1\bmod \ell^j\) by \(264x/(\ell^j\log x)\)
+for prime powers \(\ell^j\le\sqrt x\). When \(y\le\sqrt x\), small
+orders through \(x^{1/4}\) are counted by the product of \(5^t-1\).
+For larger smooth orders expand their logarithms over prime powers
+dividing \(p-1\). Retaining exponents up to \(\ell^j\le\sqrt x\)
+accounts for at least a third of each valuation, giving the stated
+bound upon summation. For \(y>\sqrt x\) a prime-counting upper bound
+suffices. With \(L=\log y\), group \(p>y\) by
+\(k=\floor{\log p-L}\). The reciprocal sum over each such group is
+at most \(38400(L/(L+k)-L/(L+k+1))\). This gives an absolute bound
+\(38400\) for the whole smooth-order prime tail at integer \(y\ge5\).
+
+If \(r_P(\ord_d5)\le T\), every \(p\mid d\) has \(\ord_p5\) smooth
+up to \(\max(P,T)\). Majorizing by the Euler product over allowed
+primes, including all their powers, bounds the sum of \(1/d\) by
+\(O(\max(1,\log T/\log P))\). Indeed the factors up to \(\max(P,T)\)
+give the usual ratio of prime products and the later factors are
+bounded by the reciprocal estimate. Integration against \(dT/T^2\)
+for \(T\ge1\) gives \eqref{rough}.
+\where{\aTwo, Lemma 8 and Theorem 9, (11)--(13).
+\src{F}{REPORT}, G5 and the discussion of the uniform constant.
+\leanfile{SievePrimes}, \id{prime_progression}.
+\leanfile{OrderMoment}, \id{weak_count}.
+\leanfile{UnconditionalA2}, \id{all_bands}, \id{primeTail}.
+\leanfile{T9}, \id{T9}.}
+
+\step{Detection of zeros}
+Let \(\cyl_P\) reveal the \emph{entire} output coordinates for
+\(p\le P\), and set \(L_P=\E(F\mid\cyl_P)\). First fix the exponent
+coordinates there, denoted by \(\theta\). These already determine the
+low shift since every prime dividing \(p^{k-1}(p-1)\) is at most \(p\).
+At a conductor \(d\) coprime to \(Q_P\) the conditional base-\(5\)
+power runs uniformly over exactly \(r_P(\ord_d5)\) residues.
+Parseval over all \(d\) numerators gives a sum of squared transforms
+\(d/r_P(\ord_d5)\). At primitive conductor \(d\), the squared Fourier
+coefficient for \(U^2+V^2\) is \(d^{-2}\), and the remaining power
+contributes at most one. Summing over conductors gives a conditional high-coordinate
+density \(g_\theta\) with \(\norm{g_\theta}_2^2\le C_0\) by
+\eqref{rough}. The conditional law given a low \emph{output} is a
+mixture of these densities, weighted by the low-output likelihoods.
+The weights sum to \(L_P\) before normalization. Jensen's inequality
+and then conditional Cauchy--Schwarz give
+\[
+ \E(F^2\mid\cyl_P)\le C_0 L_P^2,\qquad
+ \Pr_H(F>0\mid\cyl_P)\ge C_0^{-1}\quad\text{on }\{L_P>0\}.
+\]
+When \(L_P=0\), nonnegativity gives vanishing almost everywhere there.
+Since the conditional probabilities converge almost surely to
+\(\ind_{\{F>0\}}\), almost every zero of \(F\) is detected by some
+\(L_P\).
+
+\step{Passing to finite precision}
+For these finitely many primes fix residues of both exponents modulo
+common multiples of their prime-to-\(p\) periods, including parity
+at \(2\). In a fixed residue class write an exponent as \(a+M\gamma\).
+At \(p\ne b\) choose \(M\) so that \(b^M\) is \(1\bmod p\), or
+\(1\bmod4\) at \(2\). Lifting the exponent shows that the remaining
+\(p\)-coordinate of the power is Haar on
+\(b^a+p^{v_p(b^M-1)}\Z_p\). At \(p=b\) the other base still supplies
+a ball. Once the residues are fixed the free primary variables at
+distinct primes are independent. Thus each of finitely many
+conditional shift laws is invariant under an open product subgroup.
+Intersect those subgroups and convolve with the norm law. The
+resulting low marginal has a locally constant density. A zero of this
+version of \(L_P\) therefore gives a zero-mass finite cylinder. This
+proves \eqref{zero}, since \(F\) vanishes almost everywhere on all
+such cylinders. Every nonempty cylinder has positive Haar measure,
+which gives the equivalence.
+\end{proof}
+\where{\aTwo, Theorems 10--12, (14)--(19), and Proposition 13.
+\src{R}{R2/card}, first two findings.
+\leanfile{PrimeMarginal}, \id{Prop13}.
+\leanfile{Profinite}, lines 18--26. \leanfile{OutputSupport}, \id{support_finite}.
+\leanfile{UnconditionalA2}, lines 51--60.}
+
+\subsection{Weighted transfer to ordinary integers}
+Let \(r_2(u)\) count signed, ordered integer square pairs, with
+\(r_2(0)=1\) and \(r_2(u)=0\) for \(u<0\). For \(n>1\) set
+\[
+ s_{a,b}=3^a+5^b,\quad
+ \mathcal D(n)=\{(a,b)\in\Z_{\ge0}^2:s_{a,b}\le n\},\qquad
+ W(n)=\frac{\sum_{(a,b)\in\mathcal D(n)}r_2(n-s_{a,b})}{|\mathcal D(n)|}.
+\]
+Each exponent pair has its own weight even when shifts coincide.
+Then \(n\in E\) precisely when \(W(n)=0\).
+\where{\vRep, (20), (I.1). \leanfile{Weight}, \id{domain}, \id{W}, \id{W_pos}.}
+
+\begin{theorem}[V, \proven]\label{transfer}
+For integer \(X\) and the closed window \(J_X=[X,2X]\cap\Z\), use
+\(\norm{u}_{2,X}^2=X^{-1}\sum_{n\in J_X}|u(n)|^2\). For each fixed
+\(m\ge1\),
+\begin{align}
+ \lim_{X\to\infty}\norm{W-f_m}_{2,X}^2
+   &=\norm{f_\infty}_2^2-\norm{f_m}_2^2, \label{Vmoment}\\
+ \limsup_{X\to\infty}\frac{\#(E\cap J_X)}X
+   &\le H(f_\infty=0). \label{Vlim}
+\end{align}
+In particular \(\POS\) implies that \(E\) has natural density zero.
+\end{theorem}
+\begin{proof}
+We spell out the two moment comparisons. The external analytic
+input is Chamizo's correlation estimate
+\cite[Theorem 1.1 and Lemma 2.3]{chamizo}. For \(1\le h\le y\),
+write \(h=2^k u\) with \(u\) odd. Its specialization in the V audit is
+\begin{align}
+ \sum_{0\le t\le y}r_2(t)r_2(t+h)
+ &=y\,\mathfrak S(h)+O_\eps(y^{71/96+\eps}),\label{Cham}\\
+ \mathfrak S(h)&=8b_2(h)\sum_{d\mid u}\frac1d,\qquad
+ b_2(h)=
+ \begin{cases}1&k=0,\\ 2-3\cdot2^{-k}&k\ge1.\end{cases}\notag
+\end{align}
+In the four ranges of the cited theorem the admissible spectral
+exponent \(7/64\) gives the bound used here on \(h\le y\). Taking
+\(\eps=1/96\) gives the sufficient \(O(y^{3/4})\) error.
+All differences of distinct shifts in this problem are even, so the
+factor \(b_2\) matters. Using a prefix starting at \(1\) instead
+changes each prefix by the same \(r_2(h)\).
+\where{\vRep, \S2.1, (E1)--(E3). \litRep, Appendix C, \S\S2--3
+(the alternate corollary there is unnecessary).
+\leanfile{Chamizo}, \id{coeff_eq} and \id{Chamizo2022}.
+\leanfile{CorrRange}, \id{E3} and \id{specialize}.}
+
+\step{Second moment}
+Begin with the fixed inner rectangle \(3^a,5^b\le X/4\) of
+size \(M\asymp(\log X)^2\), averaging \(r_2(n-s_{a,b})\) over it.
+For shifts \(s>s'\) in this rectangle the endpoints for
+\(h=s-s'\) in \eqref{Cham} are \(2X-s\) and \(X-s-1\). Both are
+at least \(h\) since \(X-2s+s'-1\ge1\). Subtraction and division by
+\(X\) give \((1+1/X)\mathfrak S(h)+O(X^{-1/4})\), uniformly.
+
+There are at most \(3M\) ordered equal-shift pairs. Indeed besides the
+diagonal, after choosing an orientation one has
+\(3^a(3^i-1)=5^b(5^j-1)\) for positive gaps \(i,j\). Their valuations
+determine \(a,b\), leaving at most \(M\) choices per orientation. The
+bound \(\sum_{0\le t\le y}r_2(t)^2\ll y\log(2y)\) makes their
+normalized contribution \(O(\log X/M)=o(1)\).
+\where{\vRep, \S\S2.2--2.4, (E4) and (14).
+\leanfile{ShiftTies}, \id{tie_count}. \leanfile{NormPairs}, \id{diagonal}.
+\src{F}{REPORT}, discussion of the diagonal.}
+
+To pass from finite congruences to \(\mathfrak S\), one must control
+all odd divisors, including composite ones. On the rectangle let
+\(L_5\) be the number of exponents of \(5\). Two independent uniform
+labels have
+\[
+ \Pr(d\mid s-s')\le(\ord_{d_0}5)^{-1}+L_5^{-1}.
+\]
+The extra term allows a partial period. In the unequal-shift average
+the contribution of \(Y<d\le X^\eta\) to the reciprocal divisor sum is
+bounded by the tail of \eqref{series} plus
+\((1+\eta\log X)/L_5\). For \(d>X^\eta\) it is
+\(O_\eta(X^{-\eta/2})\) by the divisor bound for the nonzero
+difference. Take \(X\to\infty\), then \(\eta\downarrow0\), then
+\(Y\to\infty\). The finite congruences converge to those of \(\Delta\)
+by eventual periodicity. The dyadic term is uniformly approximable by
+\(K_{2^e}\), with \(b_2(0)=2\) on \(\Z_2\).
+The limiting second moment is therefore
+\begin{equation}\label{limitmoment}
+ 8\,\E\left[b_2(\Delta)
+     \sum_{d\ {\rm odd}}\frac{\ind_{d\mid\Delta}}d\right]
+ =\norm{f_\infty}_2^2.
+\end{equation}
+For the equality, let \(m=j!\) in \eqref{kernel}. Each fixed odd-divisor
+coefficient apart from \(1/d\) tends to
+\(\prod_{\ell>2}(1-\ell^{-2})=8/\pi^2\) over odd primes. The majorant
+in \eqref{series} justifies dominated convergence.
+\where{\vRep, Lemmas T1--T4, (10)--(17).
+\litRep, Appendix A, \S\S3--6. \wave, \S2.1, divisor-tail argument.}
+
+\step{The moving boundary and fixed-modulus mean}
+Between the inner rectangle and \(\mathcal D(2X)\) there are
+\(O(\log X)\) labels, since at least one power lies between \(X/4\)
+and \(2X\). Each shifted count has window norm \(O(\sqrt{\log X})\)
+by the diagonal bound. Minkowski's inequality after division by \(M\),
+and the uniform relative change \(O(1/\log X)\) in the denominator,
+give \(o(1)\) in norm on passing to \(W\).
+For fixed \(m\), counting points of each square residue pair in a
+disk by tiling with squares of side \(m\) gives
+\[
+ \sum_{\substack{0\le t\le y\\ t\equiv u\bmod m}} r_2(t)
+     =\frac{\pi y}{m}\beta_m(u)+O_m(\sqrt y+1).
+\]
+Subtract the two prefixes for a fixed shift and average over the
+rectangle. The shifts converge modulo \(m\) to \(\nu\bmod m\),
+so the mean on a residue class, with denominator \(X\), tends to
+\(f_m(A)/m\). The mixed moment with \(f_m\) tends to
+\(\norm{f_m}_2^2\), as does the window mean of \(f_m^2\) by periodicity.
+Expanding the square proves \eqref{Vmoment}.
+\where{\vRep, (18)--(21), (I.1)--(I.3). \leanfile{WindowFirst},
+\id{first_W}. \leanfile{WindowSecond}, \id{I3_of_Chamizo}.}
+
+\step{Zeros}
+For \(\tau>0\), on \(E\cap\{f_m>\tau\}\) the squared error is at
+least \(\tau^2\). Equidistribution at fixed modulus gives
+\[
+ \limsup_X\frac{\#(E\cap J_X)}X
+ \le H(f_m\le\tau)+\tau^{-2}\norm{f_\infty-f_m}_2^2
+ \le H(f_\infty\le2\tau)+2\tau^{-2}\norm{f_\infty-f_m}_2^2.
+\]
+Let \(m=j!\to\infty\) before \(\tau\downarrow0\). This proves
+\eqref{Vlim}. Under \(\POS\), for any \(\epsilon>0\) all sufficiently
+late windows contain at most \(\epsilon X\) exceptions. Iterating
+the estimate for \mbox{\(B(N)=\#(E\cap[2,N])\)},
+\[
+ B(N)\le B(\floor{N/2})+\epsilon\floor{N/2}+1,
+\]
+gives \(B(N)\le\epsilon N+O_\epsilon(1+\log N)\), as required.
+\end{proof}
+\where{\vRep, \S7, (I.3)--(I.4a). \src{R}{R1/card}, V scope.
+\src{G}{REPORT}, \S4.2. \leanfile{DensityZero}, \id{I4a_of_Chamizo}.}
+
+The argument compares the integer sequence with \emph{finite} profiles.
+A version of \(f_\infty\) can be changed on every ordinary integer
+without changing its Haar class. No evaluation of that version on
+the integers, or converse to \eqref{Vlim}, is used.
+\where{\vRep, \S4.5 and \S7. \wave, \S2.2.}
+
+\section{A second-moment criterion for noncoverage}\label{sec:crit}
+\subsection{Exposing whole prime powers}
+Fix the panel, parity and targets of \eqref{no}. Let \(\mu\) be uniform
+measure on \(G_{\mathcal P}\). Abbreviate \(F_p^c(z_p)\) to \(F_p\).
+Write
+\[
+ \omega_p=\mu(F_p),\qquad w_p=\max_z\mu(F_p^c(z))\le H_p^{-1}.
+\]
+Indeed, in a fundamental \(h_p\times g_p\) rectangle, fixing either
+exponent leaves at most one value of the other.
+
+Factor the torus by CRT and reveal in order of increasing prime \(q\)
+the \emph{entire} block
+\[
+  G_q=(\Z/q^{v_q(N_3)}\Z)\times(\Z/q^{v_q(N_5)}\Z),\qquad q\mid N_3N_5.
+\]
+Assign \(p\) to round \(R_q\) if \(P^+(D_p)=q\), where \(P^+\) is the
+largest prime factor. For \(p\in R_q\) put
+\begin{equation}\label{split}
+ \begin{gathered}
+ h_p=m_ps_p,\quad g_p=n_pt_p,\qquad
+ s_p=q^{v_q(h_p)},\quad t_p=q^{v_q(g_p)},\\
+ L_p=\max(s_p,t_p),\qquad r_p=[m_p,n_p]=D_p/L_p,\quad
+ J_p=\{\ell:\ell\text{ prime},\ \ell\mid r_p\}.
+ \end{gathered}
+\end{equation}
+Given the earlier blocks \(x\), write \(a_0,b_0\) for the residues
+modulo \(m_p,n_p\). Let \(N_p(x)\) count the hits at
+\((a_0+m_p i,b_0+n_p j)\) for \(0\le i<s_p,\ 0\le j<t_p\).
+These are equally weighted projections of the new block. The conditional
+fraction, called the trace, satisfies
+\begin{equation}\label{trace}
+ \tau_p(x)=\frac{N_p(x)}{s_pt_p},\qquad \E_\mu\tau_p=\omega_p,\qquad
+ \norm{\tau_p}_\infty\le1/L_p .
+\end{equation}
+The row and column argument gives \(N_p(x)\le\min(s_p,t_p)\), even
+when one power is one. When the powers coincide, a zero target can
+occupy a whole line. For \(p=7\), \(c=(0,1)\), \(z_p=0\), the fibre
+is \(a=1+2b\bmod3\). This check uses direct enumeration in the project's
+\id{fibrekit} tests.
+\where{\crit, \S2, (1). \src{N}{TARGET}, \S2.
+\raw{A}{tools/test_fibrekit.py}, check 6, lines 111--113.}
+
+\subsection{Distortion and the common coordinates}
+Choose \(0<\delta_q\le1/2\). We write
+\[
+ \kappa_q=\frac1{4\delta_q(1-\delta_q)},\qquad
+ I(J)=\prod_{\ell\in J}(1-\delta_\ell)^{-1},
+ \qquad I(r)=I(\{\ell\text{ prime}:\ell\mid r\}).
+\]
+In particular \(I(1)=1\). For the fixed targets set
+\begin{equation}\label{phi}
+ \Phi_q=\sum_{p\in R_q} I(J_p)\norm{\tau_p}_\infty w_p+
+ \sum_{\substack{p,p'\in R_q\\p\ne p'}}
+ I(J_p\cup J_{p'})\,\E_\mu(\tau_p\tau_{p'}).
+\end{equation}
+Throughout, a sum over two primes is ordered unless specified otherwise.
+
+\begin{theorem}[D-CRIT, \leanok]\label{dcrit}
+If \(\sum_q\kappa_q\Phi_q<1\), a point of \(G_{\mathcal P}\) avoids
+every \(F_p\).
+\end{theorem}
+\begin{proof}
+Use the distortion argument of Balister et al.~\cite{bbmst}, with a
+parameter at each step. We give the calculation for the present sets,
+which need not be hyperplanes. Let \(B_q=\bigcup_{p\in R_q}F_p\), and
+let \(\alpha_q(x)\) be the fraction of \(G_q\) in \(B_q\) over \(x\).
+Starting with unit mass at the empty prefix, condition on the earlier
+blocks. With \(\alpha=\alpha_q(x)\), \(\delta=\delta_q\), allocate mass
+\((\alpha-\delta)_+/(1-\delta)\) uniformly to the bad part and the
+rest uniformly to its complement. An empty part receives zero.
+The conditional mass of a point is at most
+\(1/((1-\delta)|G_q|)\). The prefix law \(P_{<q}\) is preserved and
+can depend on every earlier target. Thus under the final law \(P\)
+\begin{equation}\label{pospart}
+ P(B_q)=\E_{P_{<q}}\frac{(\alpha_q-\delta_q)_+}{1-\delta_q}
+   \le\kappa_q\E_{P_{<q}}\alpha_q^2 ,
+\end{equation}
+by \((\alpha-2\delta)^2\ge0\).
+
+For a nonnegative function \(u\) of earlier blocks in \(J\),
+\begin{equation}\label{infl}
+ \E_{P_{<q}}u\le I(J)\E_\mu u.
+\end{equation}
+To see this, prescribe one atom on \(J\). At a prescribed block
+multiply by at most \(1/((1-\delta_\ell)|G_\ell|)\). At a free block
+sum the conditional distribution to one. Sum over the atoms with
+coefficients \(u\).
+
+Now square \(\alpha_q\le\sum_{p\in R_q}\tau_p\). On the diagonal use
+\(\tau_p^2\le\norm{\tau_p}_\infty\tau_p\) and \eqref{infl} on \(J_p\).
+For a pair apply \eqref{infl} once on \(J_p\cup J_{p'}\). This bounds
+\(\E_{P_{<q}}\alpha_q^2\) by \(\Phi_q\). The union bound under the
+same final law gives \(P(G_{\mathcal P}\setminus\bigcup_p F_p)>0\).
+\end{proof}
+\where{\crit, \S\S3--4, (2)--(6). \src{A}{rounds/R01/S3-L-LIT/report},
+lines 118--137, on the scope of \cite{bbmst}. \leanfile{Phi}, \id{dcrit_phi},
+and \leanfile{Criterion}, \id{dcrit}.}
+
+\step{An upper bound using only periods}
+For \(p,p'\in R_q\) distinct, let \(d_3=(m_p,m_{p'})\),
+\(d_5=(n_p,n_{p'})\), \(d=d_3d_5\), and
+\(H_{p\mid d}=\max(h_p/d_3,g_p/d_5)\), with the same convention
+for \(p'\). Let \(K_p(u)\) count fibre points in the fundamental
+rectangle over \(u=(a\bmod d_3,b\bmod d_5)\), and
+\(b_p(u)=dK_p(u)/(h_pg_p)\). The exact identity is
+\begin{equation}\label{prodtr}
+ \E_\mu(\tau_p\tau_{p'})=\frac1d\sum_u b_p(u)b_{p'}(u).
+\end{equation}
+Under \(\mu\), conditional on the common residues, any compatible
+pair modulo \(m_p,m_{p'}\) has one lift modulo their lcm. The two
+remaining choices are independent, and likewise on the other axis.
+Averaging each trace over its remaining lower residues gives \(b_p(u)\)
+or \(b_{p'}(u)\). The identity concerns a product of two conditional
+fractions. The probability of simultaneous hits at the same new
+point would be a different quantity. We used Haar measure only after
+\eqref{infl}.
+
+Take any \(\bar w_p\ge w_p\). Counting all points, then counting rows
+and columns over \(u\), gives
+\(b_p(u)\le\min(d\bar w_p,1/H_{p\mid d})\). Since the mean is at most
+\(\bar w_p\), the following bounds result.
+\begin{align}
+ C_{pp'}&=\min\left\{d\bar w_p\bar w_{p'},
+    \frac{\bar w_p}{H_{p'\mid d}},\frac{\bar w_{p'}}{H_{p\mid d}}\right\}
+    \ge\E_\mu(\tau_p\tau_{p'}),\label{cheap}\\
+ \Psi_q&=\sum_{p\in R_q} I(J_p)\frac{\bar w_p}{L_p}
+       +\sum_{\substack{p,p'\in R_q\\p\ne p'}}
+          I(J_p\cup J_{p'}) C_{pp'}\ge\Phi_q .\label{psi}
+\end{align}
+In particular \(\bar w_p=1/H_p\) uses no target information.
+\where{\crit, \S5, (7)--(9). \src{N}{TARGET}, \S2.}
+
+\subsection{Schedule C and the old primes}
+Fix the schedule and the old panel as follows.
+\begin{equation}\label{sched}
+ \delta_q=\begin{cases}1/4&q\le31,\\1/2&q>31,\end{cases}
+ \qquad \mathcal O=\{p\text{ inert}:p\le10^7\}.
+\end{equation}
+
+\begin{proposition}[Finite D-CRIT certificate, \proven]\label{coarse}
+No subpanel of \(\mathcal O\) covers, for any of the four parities or
+any choice of targets.
+\end{proposition}
+\begin{proof}[Proof with the finite computation]
+Use \(1/H_p\) throughout. The integer verifier \id{coarse.py} in the
+D-CRIT archive gives
+\begin{equation}\label{oldnum}
+ \sum_q\kappa_q\Psi_{\mathcal O,q}
+ \le\frac{26336861318087946002093}{29524500000000000000000}
+ <0.892035<1.
+\end{equation}
+A sieve supplies \(p\) and the factors of \((p-1)/2\). Divide out a
+prime factor whenever the smaller power still gives one, separately for
+each base. The final powers and all their one-prime reductions are
+tested. Group by largest prime factor of \(D_p\). Round each
+\(1/(H_pL_p)\) and each minimum in \eqref{cheap} upwards in units of
+\(10^{-18}\) before applying the multiplicity. Within each group of
+terms with the same numbers of early and late primes in the union
+of supports and the same \(\delta_q\), apply \(I\) and \(\kappa_q\)
+by rational arithmetic. There are \(332\,397\) primes in \(77\,648\)
+nonempty rounds and \(53\,393\,428\) ordered pairs of distinct primes.
+Theorem~\ref{dcrit} applies. To treat a subpanel, extend its targets
+arbitrarily and project an avoiding point.
+\end{proof}
+\where{\crit, \S\S6, 8, (9).
+\raw{A}{rounds/R01/S1-A-D-CRIT/code/replay.zip},
+\id{coarse.py}, \id{receipts/coarse.json}, field \id{schemes.split.cost}.
+\src{A}{rounds/R01/X06/VERIFICATION}, S1 census row.
+\src{A}{gates/G1-revision/README}, D-CRIT scope table.}
+
+X06 independently obtained the outward decimal bound. The two AI
+reviews recorded at the revised G1 gate (OpenAI W4-R02-S3 and Claude
+Opus 5.5 REF2) agree on the criterion and this finite noncoverage
+statement. For this write-up an AI reran the archived \id{coarse.py}
+and compared all fields except elapsed time with its receipt.
+The stronger estimates below have separate verification histories.
+
+\subsection{Two ways of adjoining primes}\label{sec:two}
+Take an arbitrary finite panel \(\mathcal V\) of primes above \(10^7\)
+and work on the torus of \(\mathcal O\cup\mathcal V\). Write
+\(\alpha_{U,q}\) for the corresponding fraction from a subfamily \(U\).
+All expectations in this paragraph use the full history,
+including the earlier targets from both subfamilies. Extending the
+ambient torus gives equally many lifts to every point, preserving the
+trace calculations and the factors \(I\).
+
+\step{Splitting the second moment}
+If \(B_U\) bounds \(\sum_q\kappa_q\E_{P_{<q}}\alpha_{U,q}^2\)
+for \(U=\mathcal O,\mathcal V\), then
+\begin{equation}\label{oldnewcs}
+ \sum_q\kappa_q\E_{P_{<q}}\alpha_q^2
+       \le(\sqrt{B_{\mathcal O}}+\sqrt{B_{\mathcal V}})^2 .
+\end{equation}
+Use \(\alpha_q\le\alpha_{\mathcal O,q}+\alpha_{\mathcal V,q}\),
+then Cauchy--Schwarz first in the prefix and then in \(q\).
+The D-CRIT author's sharper upper bounds on
+\(\max_z\sum_q\kappa_q\Phi_{\mathcal O,q}\) in parity order
+\(00,01,10,11\) are
+\begin{equation}\label{orbnum}
+ (0.305457,\quad0.534760,\quad0.626804,\quad0.442877).
+\end{equation}
+For \(p\le30\,000\) the calculation retains a common multiplicative
+orbit of the chosen target at all incidences of \(p\). In each round
+it bounds a sum of single-orbit and pair terms. Adding a function of one
+orbit to its single term and subtracting it from an incident pair leaves
+the sum unchanged for every assignment. Summing separate maxima after
+such changes gives an upper bound at every step. For larger primes use
+\eqref{psi} internally, and the projected counts of the small fibres
+for mixed pairs. X06 checked the receipt arithmetic for this table.
+The joint G1 review of Proposition~\ref{coarse} did not reproduce
+the sharp table.
+\where{\crit, \S\S9.4, 9.7, 9.9 (row C, \(B_c\)), \S10 (12).
+\src{A}{gates/G1-revision/README}, D-CRIT, rows 2--4.}
+
+\step{Splitting the positive part}
+Put \(\lambda=39/50\). The hypothesis called \id{OldCertificate}
+is the following bound for \emph{all} \(\mathcal V,c,z\).
+\begin{equation}\label{oldcert}
+ \sum_q\frac{\E_{P_{<q}}(\alpha_{\mathcal O,q}-\lambda\delta_q)_+}
+                 {1-\delta_q}\le 0.798137 .
+\end{equation}
+Define \(B(\mathcal V)=\sum_q\kappa_q\Psi_{\mathcal V,q}\) by
+\eqref{psi} using only members of \(\mathcal V\), always with
+\(\bar w_p=1/H_p\). The open tail condition is
+\begin{equation*}\tag{T}\label{T}
+ \text{for every finite }\mathcal V\subset\{p\text{ inert}:p>10^7\},
+       \qquad B(\mathcal V)<11/250=0.044 .
+\end{equation*}
+All rounds, even \(q=3\), occur if present. The cutoff is on \(p\).
+
+\begin{theorem}[Extension, \leanok]\label{extension}
+Assume \eqref{oldcert} and \eqref{T}. Then \(\NC\) holds.
+\end{theorem}
+\begin{proof}
+For \(x,y\ge0\),
+\((x+y-\delta)_+\le(x-\lambda\delta)_++(y-(1-\lambda)\delta)_+\).
+Apply this in the equality of \eqref{pospart}, and apply the
+quadratic bound to the second part only. The original schedule still
+determines the density factor in \eqref{infl}. Thus
+\[
+ \sum_q P(B_q)\le0.798137+\frac{B(\mathcal V)}{1-\lambda}
+ <0.798137+\frac{0.044}{0.22}<1 .
+\]
+Complete any omitted old primes and project as before.
+\end{proof}
+\where{\crit, \S10, (13)--(14), last conditional statement.
+\src{N}{TARGET}, \S\S2--3. \leanfile{ScheduleC}, \id{TailCondition},
+and \leanfile{Extension}, \id{extension44}, \id{OldCertificate}, \id{tail_implies_N}.}
+
+\step{How the old certificate is computed}
+Take \(s_q\ge\E_{P_{<q}}\alpha_{\mathcal O,q}^2\) by \eqref{phi} or
+its certified upper bounds. For \(\theta=\lambda\delta_q\) put
+\[
+ A_q=\min\left(1,\sum_{p\in R_q\cap\mathcal O}
+       \min(1/L_p,m_pn_p\bar w_p)\right),\qquad u=\min(A_q,2\theta).
+\]
+The total number of hits and \eqref{trace} give
+\(\alpha_{\mathcal O,q}\le A_q\). The summand of \eqref{oldcert}
+vanishes for \(A_q\le\theta\). Otherwise it is bounded by
+\[
+ \frac{1}{1-\delta_q}
+ \min\left(A_q-\theta,\ s_q\frac{u-\theta}{u^2}\right)
+\]
+since \((x-\theta)_+/x^2\) on \(0<x\le A_q\) is maximized at \(u\).
+The P04 AI replay regenerated the small-prime tables and the large-prime
+inputs with the original programs. A separate summation using the
+same regenerated orbit inputs gave a maximum upper endpoint of
+\(0.7981364604729898\). This checks the arithmetic for \eqref{oldcert}
+with those inputs. It leaves independent reconstruction of the orbit
+tables outside its scope. In particular the constants in
+\eqref{oldnum}, \eqref{orbnum} and \eqref{oldcert} bound different
+quantities.
+\where{\src{N}{RESERVE}, P04, \S\S1--3, last row of the \(10^{16}K\)
+table. \raw{N}{code/old_replay.py}, \raw{N}{code/audit_reserve.py}.
+\crit, \S10, between (12) and (15).}
+
+\section{Equivalent forms of the tail}\label{sec:tail}
+\subsection{Counting exact orders}
+The following reductions are identities. The resulting inequalities
+over unbounded ranges remain open. Here \(\mu_{\!M}\) denotes the
+Möbius function, and \(\Phi_j(X)\) with an argument is a cyclotomic
+polynomial. For odd positive \(h,g\) put
+\begin{align}
+ W(a,b)&=\omega^-_{>10^7}\!\left(\gcd(9^a-1,25^b-1)\right),\notag\\
+ c(h,g)&=\sum_{a\mid h,\ b\mid g}
+    \mu_{\!M}(h/a)\mu_{\!M}(g/b) W(a,b),\label{native}
+\end{align}
+where \(\omega^-_{>Y}\) counts distinct inert prime factors exceeding
+\(Y\). Möbius inversion selects exactly \(h_p=h,\ g_p=g\). Equivalently,
+take \(\gcd(\Phi_h(9),\Phi_g(25))\), remove all powers of primes
+dividing \(hg\), and count its remaining inert factors above \(10^7\).
+Indeed \(p\nmid hg\) ensures separability of both \(X^h-1\) and \(X^g-1\)
+modulo \(p\). An exact order is prime to \(p\).
+
+For a pair of orders \(x=(h,g)\) write \(D_x,H_x,q_x,m_x,n_x,L_x,r_x\)
+as in \eqref{split}, with \(q_x=P^+(D_x)\). Omit \(D_x=1\),
+whose count is zero. For \(x'=(h',g')\) in the same round put
+\(u=(m_x,m_{x'})\), \(v=(n_x,n_{x'})\). Define
+\begin{equation}\label{K}
+ K(x,x')=\frac{\kappa_{q_x} I([r_x,r_{x'}])}{H_x H_{x'}}
+ \min\left\{\frac{uH_x}{h},\frac{vH_x}{g},
+            \frac{uH_{x'}}{h'},\frac{vH_{x'}}{g'}\right\}
+\end{equation}
+and set \(K=0\) in different rounds. For finitely supported counts
+\(b,b'\) let
+\[
+ \mathcal Y(b,b')=\sum_{x,x'}b(x)K(x,x')b'(x'),\qquad
+ \mathcal Y(b)=\mathcal Y(b,b).
+\]
+\where{\src{N}{ENERGY}, P05, (E1), (E4). \src{N}{SHAPES}, \S4,
+definition of \(\mathcal Y\). \leanfile{NativeCounts} and \leanfile{Prices}.}
+
+\begin{proposition}[P05, \leanok]\label{p05}
+Let \(X_M=\{(h,g):h,g\text{ odd positive},\ 1<[h,g]\le M\}\) and
+\(c_M=c\,\ind_{X_M}\). Then
+\begin{equation}\label{eqequal}
+ \eqref{T}\quad\Longleftrightarrow\quad
+ \mathcal Y(c_M)\le11/250\qquad\text{for every integer }M\ge1 .
+\end{equation}
+\end{proposition}
+\where{\src{N}{ENERGY}, \S2, proof of (E2), (E4). \leanfile{Fresh},
+\leanfile{JointCut}, \id{tail_iff_joint}. \leanfile{Energy}, \id{P05}.}
+\begin{proof}
+With both weights equal to the reciprocal of the larger order, the
+three candidates in \eqref{cheap}, multiplied by \(H_xH_{x'}\),
+are \(uv\) and the two separate minima over the ends in \eqref{K}.
+The longer axis at either end bounds its minimum by \(u\) or \(v\),
+so \(uv\) is redundant. At \(x=x'\) the minimum is \(H_x/L_x\).
+Thus \eqref{K} also gives the diagonal charge, and a cell with \(c\)
+primes contributes \(c^2\) ordered terms.
+
+Each \(X_M\) captures a finite panel by \eqref{native}. Every finite
+panel occurs in some such truncation. To see why the weak bound on the
+right suffices, enlarge a given panel by one fresh inert prime above the
+cutoff. A prime congruent to \(3\bmod4\) dividing four times the product
+of the excluded primes minus one will do. The new diagonal is positive
+and all other terms are nonnegative. The original panel therefore
+satisfies the strict inequality. No strict bound on the supremum is
+asserted.
+\end{proof}
+
+\step{A signed square expansion}
+For comparison with the formal result \id{T_iff_equal}, let
+\[
+ U_{q,d,e,a,b,f}(z)=
+ \sum_{\substack{x\in X_M,\ q_x=q,\ ad\mid m_x,\ be\mid n_x,\ f\mid r_x\\
+                  zh\le dH_x,\ zg\le eH_x}}
+              \frac{I(r_x)c(h,g)}{H_x}.
+\]
+The quantity on the right of \eqref{eqequal} before comparison with
+the threshold is
+\begin{equation}\label{E2}
+ \mathcal Y(c_M)=
+ \sum_q\kappa_q\sum_{d,e}\frac1{I(de)}
+ \sum_{\substack{a,b,f\\(f,de)=1}}
+ \mu_{\!M}(a)\mu_{\!M}(b)\mu_{\!M}(f)
+ \prod_{\ell\mid f,\ \ell\ {\rm prime}}\delta_\ell
+ \int_0^\infty U_{q,d,e,a,b,f}(z)^2\,dz .
+\end{equation}
+All positive integer indices are at most \(M\), with \(q\) an odd
+prime. Expand at fixed \(M\). The \(a,b\) sums force \(d=u,e=v\).
+Writing \(r_*=(r_x,r_{x'})\), the \(f\) sum contributes
+\(\prod_{\ell\mid r_*,\ \ell\nmid de}(1-\delta_\ell)\) over primes.
+Together with \(1/I(de)\) this is \(1/I(r_*)\), leaving the factor
+\(I([r_x,r_{x'}])\). The length of the interval of allowed \(z\)
+is the minimum in \eqref{K}. This argument requires no rearrangement
+of an infinite signed sum.
+\where{\src{N}{ENERGY}, (E2), \S2. \leanfile{Energy},
+\id{integral_square}, \id{J_eq}, \id{T_iff_equal}.
+\leanfile{Lebesgue}, \id{Jreal_eq} and \id{T_iff_integral}.}
+
+\subsection{A positive divisor expansion by ratios}
+Write \(h=bn,\ g=an\) with \(\sigma=(a,b)\) coprime and odd, and
+\(n=(h,g)\). Let \(t=\max(a,b)\), \(\alpha=a/q^{v_q(a)}\),
+\(\beta=b/q^{v_q(b)}\). In this subsection \(x\) is an odd integer
+prime to \(q\). Set
+\begin{equation}\label{Y2}
+ W_{\sigma,q}(x)=I(\alpha\beta x)
+ \sum_{\substack{j\ge0,\ 1<abq^jx\le M\\P^+(abq^jx)=q}}
+             \frac{c(bq^jx,aq^jx)}{tq^jx}.
+\end{equation}
+The term \(j=0\) is essential when \(q\mid ab\).
+For a second ratio \(\sigma'=(a',b')\) use primes on the corresponding
+symbols. Put \(S=\alpha\beta\alpha'\beta'\),
+\(A=\min(t/b,t'/b')\), \(B=\min(t/a,t'/a')\), and let \(u,v\) range
+over positive integers supported on the primes of \(S\), including one.
+Define
+\begin{align*}
+ \Gamma(u,v)&=\frac{\min\{A\gcd(\beta u,\beta' v),\,
+                            B\gcd(\alpha u,\alpha' v)\}}
+                  {I(\gcd(\alpha\beta u,\alpha'\beta' v))},\\
+ X_{\sigma,u}(d)&=\sum_{\substack{z\ {\rm odd},\ (z,Sq)=1\\d\mid z}}
+               W_{\sigma,q}(uz),&
+ J(d)&=\sum_{l\mid d}\mu_{\!M}(d/l)\frac l{I(l)}.
+\end{align*}
+Here \(q,S,M\) in \(X_{\sigma,u}\) are understood. The source
+notation \(C_\sigma(n)\) means \(c(bn,an)\).
+\where{\src{N}{SHAPES}, P113, (Y1)--(Y2) and the definitions preceding
+(Y3). \leanfile{Shape}, \leanfile{ShapeWeight}.}
+
+\begin{theorem}[P113, \leanok]\label{p113}
+Condition \eqref{T} is equivalent to the following family of
+inequalities, one for each integer \(M\ge1\).
+\begin{equation}\label{Y3}
+ \sum_q\kappa_q\sum_{\sigma,\sigma'}\sum_{u,v}
+ \Gamma(u,v)\!\!\sum_{\substack{d\ {\rm odd}\\(d,Sq)=1}}\!\!
+ J(d)X_{\sigma,u}(d)X_{\sigma',v}(d)\ \le\ \frac{11}{250}.
+\end{equation}
+All coefficients are nonnegative, and only finitely many summands are
+nonzero at each \(M\).
+\end{theorem}
+\begin{proof}
+Write \(n=q^jx\). Then \(H=tq^jx,\ D=abq^jx\), and the two lower
+orders are \(\beta x,\alpha x\), with lcm \(r=\alpha\beta x\).
+The other end gives \(y\) in place of \(x\). Extracting the two factors
+\(I(r)\) into \eqref{Y2} leaves the denominator \(I((r,r'))\).
+Write \(x=uz,\ y=vz'\) with \(u,v\) the maximal divisors supported
+on \(S\). The parts on \(S\) of the three gcds give exactly \(\Gamma\).
+Outside \(S\) each gcd contributes the same \(e=(z,z')\). Thus the
+remaining factor is
+\[
+ \frac e{I(e)}=\sum_{d\mid z,\ d\mid z'}J(d).
+\]
+The function \(J\) is multiplicative with \(J(1)=1\),
+\(J(\ell)=(1-\delta_\ell)\ell-1\) and
+\(J(\ell^i)=(1-\delta_\ell)(\ell^i-\ell^{i-1})\) for odd primes and
+\(i\ge2\). All are positive. Substitution recovers
+\(\mathcal Y(c_M)\), so Proposition~\ref{p05} applies.
+\end{proof}
+\where{\src{N}{SHAPES}, \S1, (Y3), proof and (Y4).
+\leanfile{Ratio}, \id{Y3_eq}, \id{T_iff_ratio}.}
+
+\step{What can be written as a sum of squares}
+For a single ratio put \(S_0=\alpha\beta\), \(c_q=ab/S_0\), and
+let \(I^*_{S_0}(l)\) omit the factors of \(I(l)\) at primes dividing
+\(S_0\). When \(\sigma=\sigma'\) the numerator for \(x,y\) reduces to
+\((t/c_q)\gcd(x,y)\) since \(a,b\) are coprime. The denominator is
+\(I(S_0) I^*_{S_0}(\gcd(x,y))\). Thus the contribution at \(q\)
+before multiplication by \(\kappa_q\) is
+\begin{equation}\label{Y4}
+ \frac{t}{c_q I(S_0)}
+ \sum_{\substack{d\ {\rm odd}\\q\nmid d}}
+ J_{S_0}(d)\left(\sum_{d\mid x} W_{\sigma,q}(x)\right)^2,
+ \qquad J_{S_0}(d)=
+     \sum_{l\mid d}\mu_{\!M}(d/l)\frac l{I^*_{S_0}(l)} .
+\end{equation}
+The coefficient is positive by the same prime-power calculation.
+The square includes pairs with different \(j\).
+\where{\src{N}{SHAPES}, \S1.1, (Y4).
+\leanfile{Same}, \id{Y4_finite}. \raw{N}{code/shape.py},
+exact comparisons of (Y3)--(Y5).}
+
+Between ratios the bilinear terms remain. The primes
+\(16\,791\,083\) and \(22\,896\,931\) have order pairs
+\(x=(763231,763231)\) and \(x'=(763231,3745)\). P51 gives
+\[
+ \frac{K(x,x')^2}{K(x,x)K(x',x')}=\frac43 .
+\]
+Thus \(K\) need not be positive semidefinite. The use of
+Cauchy--Schwarz in \eqref{oldnewcs} was on the actual random fractions.
+The P51 calculation uses trial division, reduction of the orders by
+their prime factors and rational arithmetic.
+\where{\src{N}{GRAM}, P51, (M1), \S4. \raw{N}{code/not_psd.py}.
+\src{N}{SHAPES}, (Y4).}
+
+\subsection{The computed prefix and its complement}
+Let \(Y=4\cdot10^9\), and use the P208 prefix
+\[
+ A_{4,*}=\{p\text{ inert}:10^7<p\le Y\}
+         \ \cup\ \{p\text{ inert}:p>Y,\ D_p\le300001\}.
+\]
+The first set has \(94\,650\,316\) members. The second consists of
+\(5\,415\,470\,351\) and \(8\,705\,089\,891\). If \(a_4(x)\) is the
+multiplicity of \(x\) on \(A_{4,*}\), the reported enclosure, with
+\(400\,820\,689\,020\) ordered terms including the diagonals, is
+\begin{equation}\label{prefix}
+ 0.005181480010835031
+   \le\mathcal Y(a_4)\le 0.005181480011749123.
+\end{equation}
+The P208 computation used segmented sieving, order reduction and
+divisor grouping by ratio, with direct evaluation for small groups
+and outward rounding. A separate implementation, \id{audit4.cpp},
+used a continuous sieve and modular power tests to verify the
+prime census, orders, rounds and number of terms in the first set.
+It did not independently price every term. The two extra primes
+come from the enumeration by \(D\). The two directions of their
+interactions with the first set and their diagonals are included.
+\where{\src{N}{SMOOTH}, \S\S5.3--5.4, P208, table rows \(A_4,A_{4,*}\).
+\src{N}{SHAPES}, (Y5), \S3.1. \raw{N}{code/raydata.cpp},
+\raw{N}{code/rays.cpp}, \raw{N}{code/audit4.cpp},
+\raw{N}{code/price4.py}. \src{N}{REVIEW}, item 2.}
+
+\begin{proposition}[P211, exact version, \proven]\label{p211}
+Let \(v_M(x)\) count inert \(p>Y\) of order pair \(x\) with
+\(300001<D_p\le M\). Then \eqref{T} is equivalent to
+\begin{equation}\label{exactrest}
+ \mathcal Y(v_M)+2\mathcal Y(a_4,v_M)
+      \le 11/250-\mathcal Y(a_4)\qquad(M=1,2,\ldots).
+\end{equation}
+\end{proposition}
+\where{\src{N}{WEIGHTED}, P211, \S2.1, (W5) and final paragraph.
+\src{N}{SHAPES}, \S4, (Y7).}
+\begin{proof}
+The two prime sets are disjoint even if they contribute to the same
+order cell. Their union has cost \(\mathcal Y(a_4+v_M)\). Expand this
+quadratic expression, using symmetry. The unions exhaust the tail, so
+the strictness argument of Proposition~\ref{p05} applies.
+\end{proof}
+
+\step{A sufficient variant}
+Subtracting the upper endpoint of \eqref{prefix}
+gives \(0.038818519988250877\) as a sufficient right-hand
+side in \eqref{exactrest}. One may also majorize \(v_M\) cell by cell by the
+height bound \(b_Y(h,g)\) on the same range of \(D\). These stronger
+hypotheses suffice by nonnegativity. Neither is known.
+
+For clarity, the height bound first removes from
+\(G(D)=\gcd(9^D-1,25^D-1)\) every prime dividing
+\(Y!\prod_{\ell\mid D,\ \ell\ {\rm prime}}G(D/\ell)\), with its full
+multiplicity. Call the remainder \(J_D\). For each sign choice take
+\[
+ W_{\sigma,\tau}=\gcd(J_D,\Phi_h(\sigma3),\Phi_g(\tau5)),
+                  \qquad \sigma,\tau\in\{-1,1\}.
+\]
+Omit \(\sigma=1\) when \(3\mid D\) and \(\tau=-1\) when \(5\mid D\).
+Indeed the existence of third or fifth roots of unity forces
+\(-3\) or \(5\), respectively, to be a square. Exactly one sign of
+each base has odd order at an inert prime. If \(u_1<u_2<\cdots\)
+are the integers \(1+2Dm>Y\) with \(m\) positive odd, bound each
+retained cell \(W=W_{\sigma,\tau}\) by the largest \(k\ge0\)
+satisfying
+\[
+ \left(\prod_{i=1}^k u_i\right)
+ u_1^{\ind_{W\not\equiv(-1)^k\bmod4}}\le W
+\]
+with zero allowed unconditionally. The sum of these maxima is \(b_Y\).
+The progression bounds the ordered list of distinct inert factors
+from below. A parity mismatch modulo four forces at least one
+additional inert factor with multiplicity. This explains both the
+bound and the possible loss from other factors.
+\where{\src{N}{HEIGHT}, P14, (H1)--(H3). \src{N}{WEIGHTED},
+\S2.1, (W5).}
+
+\section{Two obstructions and their scope}\label{sec:wall}
+\subsection{A necessary order estimate on smooth shifted primes}
+
+The strength of \eqref{T} can be tested by retaining only primes for
+which \(p-1\) has small prime-power divisors. All logarithms below
+are natural unless a base is indicated. Take integers \(Q,X,d\) with
+\begin{equation}\label{smoothrange}
+ Q\ge10^8,\qquad Q^8\le V=\log X\le Q^{12},\qquad
+ 1\le d\le e^{Q/100},\quad d\text{ odd},\quad B=4d .
+\end{equation}
+There is an odd squarefree \(f=f(Q)>1\) such that the following
+statements hold simultaneously when \(f\nmid d\). In particular
+\(d=1\) is allowed. Fix \(a\equiv1\bmod d,\ a\equiv3\bmod4\).
+Let \(S(X,d)\) consist of the primes in \((X,2X]\) congruent to
+\(a\bmod B\) for which \emph{every prime power} dividing \(p-1\)
+is at most \(y=X^\beta,\ \beta=453/1000\).
+\where{\src{N}{SMOOTH}, P193--P195, (P1), (P4), (P7).}
+
+\begin{lemma}[Smooth population, P195, \proven]\label{pop}
+Under \eqref{smoothrange} and the preceding exception convention,
+\(\#S(X,d)\ge 0.001 X/(\varphi(B)V)\).
+\end{lemma}
+\begin{proof}[Outline of the analytic estimates]
+Give each prime in the progression weight \(\log p\) and normalize
+by the total \(W\). P193 obtains
+\(\left|W-X/\varphi(B)\right|\le e^{-Q/10}X/\varphi(B)\)
+by a zero-free region with one possible exceptional conductor.
+P194 uses character orthogonality, Vaughan's identity and a large-sieve
+estimate to bound
+\[
+ \sum_{X^\xi<\ell\le X^\alpha}
+ \left|\sum_{p}\log p\left(\ind_{\ell\mid p-1}
+                            -\frac1{\ell-1}\right)\right|
+ \le X^{1-\xi/10},\qquad \xi=10^{-6},\quad\alpha=1/2-\xi ,
+\]
+where \(\ell\) is prime and \(p\) runs over the progression in the
+window. The proofs with the explicit errors are in (P1)--(P6) of
+the source.
+
+For distinct \(\ell\mid p-1\) put \(u=\log\ell/V\), and let \(t=0.61\).
+The indicator of a prime factor exceeding \(y\) is at most
+\[
+ \sum_{\beta<u\le\alpha}1+
+ \frac1t\left(\frac{\log(p-1)}V-\sum_{\xi<u\le\alpha}u\right)
+       +\sum_{\alpha<u\le t}(1-u/t).
+\]
+If a large factor is missed by the first sum, the middle term contains
+its \(u/t\), supplemented up to one by the last sum when necessary.
+Use P194 through \(\alpha\). Above it the interval sieve of (P8)--(P9)
+bounds the weight for \(\ell\mid p-1\) by
+\(2.001 X/(\varphi(B)(\ell-1)(1-u))\). Partial summation gives
+the upper bound
+\[
+ \log(\alpha/\beta)+\frac{1-\alpha+\xi}{t}
+   +2.001\int_\alpha^t\frac{1-u/t}{u(1-u)}\,du+10^{-5}
+\]
+for the average. The first three terms total less than \(1-0.00156\).
+P195 checks this by rational series bounds for logarithms. Higher
+powers \(m^k>y,\ k\ge2\), cost at most \(16V^2X^{1-\beta/2}<10^{-6}W\)
+by counting integers \(1\bmod m^k\) and summing \(m^{-k}\).
+Divide the remaining weight by \(V+1\) to get the assertion.
+\end{proof}
+\where{\src{N}{SMOOTH}, \S\S1--3.2, (P1)--(P12), in particular
+(P7), (P9), (P11) and the numerical check following \S3.3.
+\raw{N}{code/smooth_bounds.py}.}
+
+\begin{theorem}[P196, necessary condition, \proven]\label{p196}
+If \eqref{T} holds, then in every such window
+\begin{equation}\label{need}
+ \#\left\{p\in S(X,d):
+ H_p>\frac{X^{0.7735}}{10^4\varphi(B)\sqrt V}\right\}
+ \ge\frac{0.0009 X}{\varphi(B)V}.
+\end{equation}
+The displayed order threshold exceeds \(p^{0.7734}\) there.
+\end{theorem}
+\where{\src{N}{SMOOTH}, P196, (P13)--(P14).
+\src{N}{EXCESS}, \S3. \raw{N}{code/order_need.py}, bounded tests
+of the inequalities and rational constants.}
+\begin{proof}
+In a common round every entry of \eqref{K} is at least \(1/(H_pH_{p'})\),
+including the diagonal. The number of rounds used by \(S=S(X,d)\)
+is at most the number of prime-power digits in the two axes, bounded by
+\[
+ 2\sum_{\ell\le y,\ \ell\ {\rm prime}}
+       \left\lfloor\frac{\log y}{\log\ell}\right\rfloor
+ \le 2\left(\sqrt y\,\frac{\log y}{\log2}
+                 +\frac{16y}{5\log y}\right)\le\frac{16y}V.
+\]
+Here one splits at \(\sqrt y\) and uses
+\(\sum_{\ell\le y,\ \ell\ {\rm prime}}\log\ell\le8y/5\).
+Sum the reciprocal orders within rounds and apply Cauchy--Schwarz.
+For any finite collection of disjoint panels \(S_i=S(X_i,d_i)\),
+discarding the nonnegative terms between panels gives
+\begin{equation}\label{P14}
+ \sum_i\frac{V_i}{16y_i}\left(\sum_{p\in S_i}H_p^{-1}\right)^2
+       \le 0.044 .
+\end{equation}
+For one panel the number failing the strict order inequality in
+\eqref{need} is therefore at most
+\[
+ \frac{X^{0.7735}}{10^4\varphi(B)\sqrt V}
+      \sqrt{\frac{16\cdot0.044 X^\beta}{V}}
+ <\frac{0.0001 X}{\varphi(B)V}.
+\]
+Apply Lemma~\ref{pop}. Finally \(10^{-4}V>\log(2\cdot10^4 B\sqrt V)\)
+in \eqref{smoothrange}, giving the stated power of \(p\).
+\end{proof}
+
+The exponent in \eqref{need} concerns the \emph{larger} order.
+As a comparison, the unconditional estimate P-WALL-53 gives, for
+\(V\ge10^{240}\), at least \(99.99\%\) of the primes in every
+eligible \(S(X,d)\) satisfying
+\[
+ \min(h_p,g_p)>p^{1/2+10^{-200}},\qquad
+ D_p>p^{2/3+10^{-200}} .
+\]
+The source bounds the exceptional count using a divisor interval
+for \(p-1\), two upper sieves and the heights of short multiplicative
+relations, then divides by the lower bound of Lemma~\ref{pop}.
+These estimates leave \eqref{need} out of reach. P196 is a test of
+the quadratic majorant. It gives no such necessary condition for
+\eqref{no} itself, where unions can overlap.
+\where{\src{W}{MAJORITY}, P-WALL-53, (Q1)--(Q2), first specialization
+and \S\S2--5. \src{W}{LEDGER}, P196 table. \src{N}{SMOOTH}, \S4, scope.}
+
+\subsection{A relative obstruction with local bases}
+We now change the mathematical model. At each actual inert prime
+choose two units \(b_{3p},b_{5p}\) freely in \(\F_p\). In that row
+the output is
+\[
+ b_{3p}^{2a+c_1}+b_{5p}^{2b+c_2}.
+\]
+Orders now refer to the squares of these units. Call the original
+choice \((3,5)\) the fixed bases. The purpose of the model is to test
+what information about a family of rows can distinguish coverage
+from noncoverage.
+
+\begin{theorem}[WALL B(2), P-WALL-70, high orders, \proven]\label{b2}
+There are two tables of local bases on the inert primes, both using
+the fixed bases for \(p\le10^9\), with the following properties.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=2.2em]
+\item For each prime they have identical \(h_p,g_p\), second base,
+fibre cardinalities for every \(c,z\), and traces \(\tau_p^c(x;z)\)
+for every specified lower state \(x\) in the increasing order of whole
+blocks.
+\item For every \((i,j)\in\Z^2\setminus\{0\}\), write \(3^i5^j=A/B\)
+in lowest terms. In either table, for every \(r\ge1\),
+\begin{equation}\label{FQ4}
+ \prod_{\{p:\ord_p(b_{3p}^{\,i}b_{5p}^{\,j})=r\}}p
+    \le |\Phi_r(A,B)| ,
+\end{equation}
+where \(\Phi_r(A,B)=B^{\varphi(r)}\Phi_r(A/B)\).
+\item One table admits avoidance for all finite panels, parities and
+fixed targets. In the other, a finite subpanel in \(S(X,1)\) covers
+the entire torus for \(c=(0,1)\) and one fixed target per prime,
+for arbitrarily large \(X\).
+\end{enumerate}
+\end{theorem}
+\where{\src{W}{REPORT}, B(2), \S\S1.1--1.2, 3.4, 3.6--3.7.
+\src{W}{BRIDGE}, P-WALL-70, \S1, (FQ4), high-order pair.
+\src{W}{LAST}, (B15).}
+
+\begin{proof}[Proof outline, with the invariant in detail]
+On the rows that change, choose \(w\) of squarefree odd order \(D\)
+and bases \(w^s,-w\) with \(s\) a unit modulo \(D\).
+For \(c=(0,1)\) the zero target is the line
+\[
+ 2b+1\equiv s(2a)\pmod D .
+\]
+Let \(q=P^+(D)\). Choose the two slopes \(s_+,s_-\) congruent
+modulo \(D/q\), and set \(\lambda=s_+/s_-\bmod D\).
+The bijection
+\begin{equation}\label{permutation}
+ a\longmapsto\lambda a+(\lambda-1)c_1/2\pmod D
+\end{equation}
+sends the first output in the positive table to the corresponding
+output in the negative table, with \(b\) fixed. It fixes \(a\bmod D/q\).
+In each specified lower state the output multisets agree, including all
+lifts to larger ambient blocks. This proves (i). Different primes can
+use different permutations. The common new point need not be permuted
+in the same way in all rows.
+
+\step{Producing a covering table}
+For fixed \(0<v\le 1/1000\), the supply lemma of P-WALL-56 gives many
+records \(D=qLt\mid(p-1)/2\) on primes of the smooth window. A record
+has \(X^{1/2+v/15}<D<X^{1/2+3v/4}\), with all prime factors between
+\(X^{v/12}\) and \(X^{43v/20}\). One samples independently at the
+different primes, using zero lines subject to the short-relation
+exclusions in (B16), or supplementary points with their own output
+as target. For a fixed input, split the small primes according as it
+lies on a short direction there. The alternative in the supply lemma
+gives either many available directions or many records supporting
+the supplementary points. The two kinds of supplementary point in
+the source also treat a slope failing the second test in (B16).
+The mean number of hits is \(\gg_v X^{2.75v}/\log X\), while the
+logarithm of the number of inputs is less than \(X^{2.3v}\).
+Exponential concentration followed by the union bound works
+simultaneously for every input. The thinning and assignment in
+P-WALL-57, \S4, retain multiplicity at least \(X^{2.5v}\) and leave
+at most two zero lines in each group with fixed \(D,s\bmod D/q\).
+\where{\src{W}{SCALED}, \S1, (B10)--(B11), supply and \S\S2--4.
+\src{W}{LAST}, \S\S1, 3--4, (B13), (B16)--(B17).
+\src{W}{HIGHORDER}, (K8)--(K10).}
+
+\step{Concentrating the slopes}
+Preserve the protected directions. In each round move the other
+zero-line slopes at \(q\) to two common units, using different ones
+when necessary in a group. The supplementary rows stay fixed.
+For arbitrary new targets the zero part of the union has conditional
+fraction at most \(13q^{-0.52}\) in version Q of P-WALL-57.
+The nonzero part has total normalized second moment at most \(X^{-0.1}\)
+by the single-fibre estimate and the support bound. The resulting
+second moment for the inserted family is at most \(X^{-0.03v}\).
+Here the parameters are those of (X1), with \(\delta_q=1/4\)
+through \(31\) and \(1/5\) afterwards. Choose disjoint windows
+sufficiently far apart that the sum of the square roots of these
+bounds is small. With the common background rows this gives a
+second moment less than \(0.955\) on the actual joint history.
+The argument of \eqref{pospart} gives avoidance.
+\where{\src{W}{LAST}, Q in \S1, (B18)--(B19).
+\src{W}{DISTANCE}, \S3, (B23)--(B24). \src{W}{OPPOSITE}, (O2)--(O4).
+\src{N}{EXCESS}, (X1).}
+
+\step{Keeping all the height inequalities}
+The last part requires a simultaneous estimate over directions.
+For a primitive direction put
+\(\lambda_W=\max(i_++3j_+/2,i_-+3j_-/2)\), with \(x_\pm=\max(\pm x,0)\).
+For \(r=e\) or \(2e\) with \(e\) odd, use
+\(T_e=\lambda_W\varphi(e)\). The lower bound in (FQ5) is
+\(\log|\Phi_r(A,B)|\ge T_e\) for \(T_e\ge2000\).
+Between the fixed prefix and the first retained late windows, choose
+a common intermediate table with one full odd order, excluding
+directions where the prefix has used too much of the bound. The
+sieve and finite enumeration of (FQ1), followed by (FQ7), leave
+more than a quarter of the slopes available. Independent choices and
+a summable bound on failure probabilities in (FQ8) give one table
+with intermediate contribution at most \(T_e/4\) simultaneously.
+\where{\src{W}{SCREEN}, (FQ1), \S\S2--4.
+\src{W}{BRIDGE}, \S\S2--6, (FQ5)--(FQ8), including the verification
+of constants by \raw{W}{code/bridge.py}. \src{W}{HEADROOM}, (LQ2).
+\src{W}{OPPOSITE}, (O1).}
+
+For large \(T_e\) the late part has contribution at most \(T_e/4\)
+uniformly by (O1), and the fixed prefix can be bounded by \(T_e/4\).
+For the finitely many smaller parameters one can start the late part
+beyond their last occurrence. Where the intermediate part contributes,
+the prefix exclusion leaves sufficient room. Where only the prefix
+contributes, ordinary divisibility for the fixed bases suffices.
+The homogeneous cyclotomic identity (LQ2) handles nonprimitive
+directions. The intermediate rows have \(H=D=(p-1)/2\), so the
+background estimate still applies, now on the extended history.
+The retained late covering panels alone give (iii) for the other
+table.
+\end{proof}
+
+\step{A finite illustration of the lost information}
+In P-WALL-57 the row at \(358667\) has \(D=1309=77\cdot17\)
+and slopes \(310,387\), equal modulo \(77\).
+The script \id{last_axis.py} checks \eqref{permutation} on
+\(6\,853\,924\) cells over all four parities. Adjoin the unchanged
+row at \(1667\) with period \(7\cdot17\) and the second slope
+reduced modulo that period. For parity \(01\) and two zero targets the two union
+sizes are \(15\,631\) and \(14\,399\). The same finite script was
+rerun for this write-up. The example isolates the difference between
+a trace and the positions of hits inside a block.
+\where{\src{W}{LAST}, \S6, first experiment. \raw{W}{code/last_axis.py},
+\id{lower()}.}
+
+Theorem~\ref{b2} gives a size bound in \eqref{FQ4}. It imposes
+neither divisibility of the product into that integer nor simultaneous
+membership in two prescribed integer factorizations. Agreement between
+the two tables is also distinct from agreement with the fixed bases
+outside the prefix. No counterexample to \eqref{no} follows.
+\where{\src{W}{BRIDGE}, \S\S1, 6. \src{W}{REPORT}, end of \S3.7.
+\src{W}{PAIRED}, \S1.}
+
+\section{A conditional count of witnesses for whole lines}\label{sec:wd}
+\subsection{What a fixed prime must do}
+Return to the fixed bases and \(c=(0,1)\). Write \(A=2a,\ B'=2b+1\).
+A request of modulus \(D>1\), odd, is either a whole zero line
+\(B'\equiv sA\bmod D\) with \(s\) a unit, or a specified point
+\((a,b)\equiv(x,y)\bmod D\). In both cases the request concerns all
+integer lifts. A witness is one inert prime \(\ell\) with one target
+that covers the request, using zero for a line and the output at the
+specified point for a point.
+
+\begin{lemma}[P-WD3-01, \proven]\label{line}
+A point has witness \(\ell\) precisely when
+\(\ell\mid\gcd(9^D-1,25^D-1)\). For a given line the criterion is
+\begin{equation}\label{linecrit}
+ h_\ell=g_\ell=d\mid D,\qquad
+ 5^d\equiv-1,\qquad 25^s\equiv9\pmod\ell .
+\end{equation}
+Given equal orders \(d\mid D\) and the indicated sign, there are
+\(\varphi(D)/\varphi(d)\) possible unit slopes modulo \(D\).
+\end{lemma}
+\begin{proof}
+For the point, vary either coordinate by \(D\) separately.
+For the line use \((a,b)=(0,(D-1)/2),(1,s+(D-1)/2)\).
+These give \(5^D=-1\) and \(9=25^s\) in \(\F_\ell\).
+Hence \(g_\ell\mid D\), and \(s\) is coprime to \(g_\ell\), giving
+the equal orders. Since \(D/d\) is odd, \(5^d=-1\).
+Conversely \(2b+1=2sa+kD\) forces \(k\) odd and hence
+\(5^{2b+1}=-9^a\). Finally, in the cyclic group \(\F_\ell^\times\),
+two elements of order \(d\) generate the same subgroup. The unique
+unit exponent modulo \(d\) lifts along the surjection
+\((\Z/D\Z)^\times\to(\Z/d\Z)^\times\).
+\end{proof}
+\where{\src{W}{PAIRED}, \S1, two request types.
+\src{D}{WD3}, \S\S1--2, (1). No sign condition on \(3\) is required.}
+
+\subsection{The scale of WD3}
+Fix \(0<v\le 1/1000\) before taking \(X\to\infty\). In this section
+and Section~\ref{sec:open} use the local notation
+\begin{equation}\label{wdscale}
+ \begin{gathered}
+ V=\log X,\qquad u=v/12,\qquad
+ C=X^{1/3+3v/2},\quad Y=X^{1/2+3v/4},\\
+ L_0=X^{1/2+23v/10},\qquad H_0=X^{1/4-v},
+ \qquad T_v=X^{1/2+71v/30}.
+ \end{gathered}
+\end{equation}
+Let \(\mathcal D_v(X)\) be the squarefree integers \(C<d\le Y\)
+with every prime factor in \((X^u,X^{43v/20}]\).
+Count once each inert prime \(\ell\) satisfying
+\begin{equation}\label{wd3}
+ \begin{gathered}
+ L_0<\ell,\qquad \log\ell\le H_0,\qquad Y<\ell^{1-3v},\\
+ h_\ell=g_\ell=d\in\mathcal D_v(X),\qquad 5^d\equiv-1\pmod\ell .
+ \end{gathered}
+\end{equation}
+Call this count \(N_v(X)\). The assertion \emph{WD3-count} is
+\(N_v(X)=o_v(T_v)\). It has no dyadic restriction on \(\ell\).
+Here \(T_v\) denotes a scale, whereas \(\tail\) in \eqref{T} is an
+inequality on every finite panel.
+\where{\src{D}{REPORT}, \S2.1. \src{D}{WD3}, \S1, (WD3) and
+the definition following it.}
+
+\step{Deficiency of a table}
+Consider the original requests of LAST and THIN with the zero lines
+deduplicated as in P-WD3-02. THIN takes \(v=a^2\) with
+\(0<a\le1/1000\). The proof uses the following data. Each
+\(D\) is squarefree with factors in the same interval as for
+\(\mathcal D_v(X)\), and
+\[
+ D_*:=X^{1/2+v/15}<D<Y.
+\]
+The number \(P_0\) of point requests is at most \(X\). The minimum
+request multiplicity on \((\Z/M\Z)^2\), \(M\) the lcm of the moduli,
+is \(r\ge X^{5v/2}\). A point request counts only the prescribed
+residue. Put
+\begin{equation}\label{jz}
+ k=\floor{X^{v/5}/2},\qquad
+ L_k=\max_I\bigl(|I|-k|\mathcal W(I)|\bigr),\qquad
+ \text{(JZ2)}\quad L_k\ge r/2 ,
+\end{equation}
+where \(I\) runs over all subfamilies, including the empty one, and
+\(\mathcal W(I)\) is the union of their sets of distinct witnesses.
+Making \(k\) copies of each prime, a maximum matching leaves exactly
+\(L_k\) requests unmatched. Indeed alternating paths from unmatched
+requests reach a set \(I\) whose neighbouring copies are all matched
+inside \(I\), since otherwise a path augments the matching. The
+reverse bound follows by counting copies. Thus (JZ2) quantifies a
+limitation of this particular assignment rule.
+\where{\src{W}{PAIRED}, (JZ1)--(JZ2), \S\S2--3.
+\src{W}{SCALED}, (B10)--(B11). \src{W}{LAST}, \S\S1, 3--4.
+\src{W}{THIN}, \S3. \src{D}{WD3}, \S\S1, 3 and 5. \src{D}{REPORT}, \S2.1.}
+
+\begin{proposition}[P-WD3-02, \proven]\label{wd2}
+If (JZ2) fails for such a table, at least
+\((2-o_v(1))T_v\) distinct primes satisfy \eqref{wd3}.
+Consequently WD3-count implies (JZ2) for every sufficiently large
+table of the stated kind, at fixed \(v\).
+\end{proposition}
+\where{\src{D}{WD3}, \S4, (3)--(4). \src{D}{REPORT}, \S3.2.}
+\begin{proof}
+Write \(Z\) for the number of zero lines. The Haar fractions of
+a line and a point are \(1/D\) and \(1/D^2\), respectively. Averaging
+the multiplicity yields \(r\le Z/D_*+P_0/X\). Taking all the lines
+as \(I_0\), failure of (JZ2) forces
+\[
+ |\mathcal W(I_0)|>\frac{Z-r/2}{k}\ge
+ 2T_v\left(1-\frac1r-\frac1{2D_*}\right).
+\]
+The union has already removed every repetition of a prime.
+
+For \(y\ge1\) the elementary height estimate is
+\[
+ \sum_{\ell:\ D_\ell\le y}\log\ell\le44 y^{3/2}.
+\]
+Indeed \((\floor{\sqrt y}+1)^2>y\) monomials \(9^i25^j\)
+with \(0\le i,j\le\floor{\sqrt y}\) lie modulo each such prime in
+a group of order at most \(y\). A collision gives a nonzero relation
+vector. At sup norm \(m\) there are \(8m\) vectors, with cleared
+nonzero integers of absolute value at most \(225^m\). Summing their
+logarithms gives the estimate.
+\where{\src{W}{MOMENTS}, \S3, height calculation after (J4).
+\src{D}{WD3}, (2)--(3).}
+
+First delete \(\ell\le L_0\). Then use Lemma~\ref{line} and the
+height estimate to delete \(d\le C\) and \(\log\ell>H_0\). The loss
+divided by \(T_v\) is at most
+\[
+ \frac{L_0+44 C^{3/2}+44 Y^{3/2}/H_0}{T_v}
+ = X^{-v/15}+44X^{-7v/60}+44X^{-29v/120}=o_v(1).
+\]
+Each remaining order divides a request modulus. It inherits the factor
+range and squarefreeness, and
+\((1/2+2.3v)(1-3v)-(1/2+0.75v)=v(0.05-6.9v)>0\)
+gives the required strict inequality for \(\ell\).
+\end{proof}
+
+\subsection{The precise conjectural input}
+Use the upper bound of Murty, Séguin and Stewart
+\cite[Conjecture~1.4, p.~10]{mss} for just one recurrence.
+In \ARX{1711.06410v1} this is Conjecture~2.3. In our notation the
+assumption \(\MSS\) is that there exist \(K>0,\ N_0\ge2\) such
+that for every integer \(N\ge N_0\),
+\begin{equation}\label{mss}
+ \omega\left(\prod_{n=1}^N\frac{9^n-1}{8}\right)\le K N\log N .
+\end{equation}
+Here \(\omega\) counts distinct prime divisors of the entire product.
+\where{\src{D}{CONDITIONAL}, \S1, journal transcription and (2.1)
+on p.~11 of \cite{mss}. \src{D}{REPORT}, \S2.2.}
+
+\begin{theorem}[P-WD3-18, \cond]\label{w18}
+Assume \(\MSS\). Then WD3-count holds for each fixed \(v\) in
+\eqref{wdscale}, and the request tables above satisfy (JZ2) for all
+sufficiently large \(X\).
+\end{theorem}
+\begin{proof}
+The integers \(u_n=(9^n-1)/8\) satisfy \(u_0=0,\ u_1=1\),
+\(u_n=10u_{n-1}-9u_{n-2}\). The roots \(9,1\) and their coefficients
+\(1/8,-1/8\) are nonzero, and the quotient of the roots is not a
+root of unity. This verifies nondegeneracy. For \(\ell>3\),
+\(\ell\mid u_n\) exactly when \(h_\ell\mid n\). Take \(N=\floor Y\)
+in \eqref{mss}. Every counted prime occurs, so
+\[
+ 0\le\frac{N_v(X)}{T_v}
+ \le K(1/2+3v/4)(\log X) X^{-97v/60}\longrightarrow0 .
+\]
+Apply Proposition~\ref{wd2}.
+\end{proof}
+\where{\src{D}{CONDITIONAL}, \S2, (20). \src{D}{REPORT}, \S\S3.1--3.2.}
+
+There is no uniform assertion as \(v\) decreases to zero. The conclusion
+concerns the indicated \(k\), witnesses and whole requests. It leaves
+open the possibility of splitting a line among many primes or obtaining
+a cover in another way. In particular \(\NC\) does not follow from
+this argument.
+\where{\src{D}{WD3}, \S5. \src{D}{REPORT}, scope at the end of \S3.2.}
+
+\subsection{An unconditional reformulation}
+For \(d\in\mathcal D_v(X)\) define
+\begin{equation}\label{Ad}
+ A_d=\gcd(\Phi_d(9),\Phi_{2d}(5)),\qquad
+ W(d)=\omega_3(A_d)
+\end{equation}
+where \(\omega_3\) counts distinct inert primes \(>3\).
+For large \(X\), \(d>P^+(d)^2\). If an inert \(\ell\mid d\) divided
+\(A_d\), write \(d=\ell m\). Reducing
+\(\Phi_{\ell m}(z)\equiv\Phi_m(z)^{\ell-1}\bmod\ell\) would give
+\(h_\ell=m>\ell\). The remaining primes are prime to \(2d\), so
+separability gives \(h_\ell=d,\ \ord_\ell 5=2d\). This is precisely
+the equal-order and sign condition. Distinct \(d\)'s do not count
+the same prime. The preceding deletions give
+\[
+ 0\le\sum_{d\in\mathcal D_v(X)}W(d)-N_v(X)
+       \le L_0+44Y^{3/2}/H_0=o_v(T_v).
+\]
+\where{\src{D}{ARITHMETIC}, \S\S1, 3, (5), (7), (S).
+\src{D}{REPORT}, \S3.3.}
+P-WD3-07 proves \(|\mathcal D_v(X)|\asymp_v Y/\log X\) by separating
+the largest prime factor for the upper bound and adjoining a final
+prime to products from disjoint size ranges for the lower bound.
+Consequently WD3-count is equivalent to the open estimate
+\begin{equation*}\tag{S}\label{S}
+ \frac1{|\mathcal D_v(X)|}\sum_{d\in\mathcal D_v(X)}W(d)
+      =o_v\bigl(X^{97v/60}\log X\bigr).
+\end{equation*}
+
+\step{Finite comparison}
+For odd \(3\le d\le10^5\) the WD3 report records
+\(8\,566\) distinct pairs \((d,\ell)\) with
+\(\ell>d,\ \ell\mid\gcd(\Phi_d(9),\Phi_d(25))\). Among them \(6\,882\)
+are inert and \(3\,615\) are inert with \(5^d=-1\bmod\ell\).
+The calculation used exact cyclotomic gcds with GMP. An independent
+order enumeration over the \(94\,982\,713\) inert primes from \(7\)
+through \(4\cdot10^9\) agreed on all \(6\,882\) inert entries in
+the overlap, including signs. These cutoffs do not implement the
+asymptotic window in \eqref{wd3}.
+\where{\src{D}{NUMERICS}, \S\S1--2, row \(D=100000\) and overlap check.
+\src{D}{REPORT}, \S4. \raw{D}{code/check_report.py}, checks on the
+archived numerical rows.}
+
+\section{The GRH reduction and the limits of formal tables}\label{sec:grh}
+\subsection{What is assumed}
+For all positive integers \(m,u,v\) with \(u\mid m,\ v\mid m\), set
+\[
+ K_{m,u,v}=\Q(\zeta_m,9^{1/u},25^{1/v}),\qquad
+ L_{m,u,v}=K_{m,u,v}(i),
+\]
+using positive real radicals and \(\zeta_m=\exp(2\pi i/m)\).
+The hypothesis \(\GRH\) places every zero in \(0<\Re s<1\) of the
+Dedekind zeta functions of \emph{both} fields on \(\Re s=1/2\).
+The other hypothesis is a joint inequality denoted by (5600) in the
+source and below. It remains open even with this GRH assumption.
+\where{\src{N}{WEIGHTED}, P212, \S3. \src{G}{REPORT}, \S\S2--3.1.4.
+\src{G}{USEFIELDS}, field inventory.}
+
+\step{An example of the analytic input}
+For odd \(m\), put \(D_0=uv\varphi(m)\),
+\(c_*=3^{1-1/u}5^{1-1/v}\), and \(M_p=(p-1)/2\).
+For \(X\ge2\), let \(\Theta(X)\) sum \(\log p\) over inert \(X<p\le2X\)
+with \(m\mid M_p,\ u\mid M_p/h_p,\ v\mid M_p/g_p\).
+The conditional splitting estimate of P-GRH-03 is
+\begin{equation}\label{splitbound}
+ \Theta(X)\le\frac1{2D_0}+
+ \min\left\{
+ \frac{29X}{40D_0}+\frac92\sqrt X\log(4D_0c_*),\
+ \frac{59X}{100D_0}+\frac{32}5\sqrt X\log(4D_0c_*)\right\}.
+\end{equation}
+The two field degrees here are \(D_0,2D_0\). The difference of their
+negative logarithmic derivative coefficients, each divided by its field
+degree, is nonnegative. At the primes being counted, complete splitting
+in the first field and inertia in the quadratic extension give
+\(\log p\) in this difference. The proof applies a smoothed explicit
+formula to the difference, using root discriminant bounds \(D_0c_*\)
+and \(2D_0c_*\). The use of GRH is in estimating the zero contribution.
+For the weight functions, ramified factors and explicit constants we
+refer to the proof of (3) in the source.
+\where{\src{G}{SPLIT}, (3)--(7), \S\S2--4. \src{G}{REPORT}, \S4.1.
+For subsequent estimates see \src{G}{CORRECTION}, \S\S1--2, and
+\src{G}{FULLMASS}, \S\S2--6.}
+
+In the range \(C_p=M_p/D_p\asymp X^{1/4}\), applying a separate
+absolute error estimate for each common index is costly. For the
+family \(m=u=v=C_p\) the degree is \(C_p^2\varphi(C_p)\).
+The error allowance after converting log weight to a count can still
+be of order \(\sqrt X\) per index. Multiplying by \(C_p/M_p\)
+and summing across the band gives no decaying error bound per window.
+The distinction between such separate estimates and a common history
+is central to the last reduction.
+\where{\src{G}{REPORT}, \S6, item 2. \src{G}{TRIANGLE47}, (3641).}
+
+\subsection{The joint finite optimization}\label{sec:optimizer}
+We describe the optimization and give the precise specifications of
+its longer coefficient lists by reference. All those lists are fixed
+at the revision on page~\pageref{key}. In particular, changing the
+constraints changes the open question.
+
+\step{Primes, types and deletions}
+Fix a parity \(c\) and an integer \(J\ge257\). Take all inert primes
+\(10^7<p\le2^J\) and partition them into
+\begin{equation}\label{ranges}
+ \mathcal P=(10^7,2^{41}],\quad
+ \mathcal A=(2^{41},2^{256}]\setminus E_0,\quad E_0,\quad
+ \mathcal T_J=(2^{256},2^J].
+\end{equation}
+Intervals in this display are restricted to the indicated primes.
+The fixed subset \(E_0\) of the middle interval uses the two tests
+in G/REPORT, \S3.1.3. To spell them out put \(q=P^+(D_p)\),
+\(k=D_p/(h_p,g_p)\), \(t=D_p/H_p\), and
+\[
+ \Gamma_p=\begin{cases}
+ 1 &16k^2\le D_p,\\
+ \min\{t,\lceil(41^3k^2/D_p)^{1/3}\rceil/16\}&16k^2>D_p .
+ \end{cases}
+\]
+Include in \(E_0\) all primes with \(q>2^{180}\) and those with
+\(q>2^{174},\ q\nmid(h_p,g_p)\). For \(2^{32}<q\le2^{180}\),
+write \(b=\floor{\log_2 q},\ i=\lceil\log_2\Gamma_p\rceil\). Also
+include a prime if
+\[
+ p\le 2^{\min\{2b-102,\floor{(8b-184)/5}\}}\quad\text{or}\quad
+ \bigl(b\ge120+4i,\ C_p\,p^{1/4}\le 2^{b-62-2i}\bigr).
+\]
+Use two cells \(i=(p,s)\) per prime, with \(s=0\) for zero and
+\(s=1\) for a nonzero target. In each round put the zero cells from
+\(\mathcal P\cup\mathcal A\) first, then the other zero cells,
+each group sorted by \((L_p,p)\), then all nonzero cells in increasing
+order of \(p\).
+
+For \(p\in\mathcal T_J\), \(j=\floor{\log_2 p}\), the fixed cap is
+\begin{equation}\label{Rcell}
+ R_i=\frac{5\kappa_q I(r_p)}{M_p}
+        [T_{ps}-L_j(C_p)-J_p^{\rm ar}-J_{9,p}]_+ .
+\end{equation}
+Here \(J_p^{\rm ar}\) denotes the arithmetic subtraction called \(J_p\)
+in G/REPORT, unrelated to the support in \eqref{split}.
+The two \(T_{ps}\) are the separate terms of the maximum preceding
+(4400) there, with the indicated sign tests and exclusions. The finite
+family \(\mathscr D_{c,J}\) consists of unions permitted by the four
+rules in G/SHAREDCUT, \S2, including the empty choice. These use
+common directions, repeated removal of permitted groups, and
+rectangles of actual orders. A deletion sets
+\(R_i(\mathcal D)=R_i\ind_{i\notin\mathcal D}\). The cell and its
+history remain in the optimization.
+\where{\src{G}{REPORT}, \S\S3.1.1--3.1.4, (3750), (3900), (4100)
+and the definitions before (4400). \src{G}{SHAREDCUT},
+\S\S1--3.1, (5640)--(5643), including all restrictions on \(\mathcal D\).}
+
+\step{One distribution for all the rounds}
+There are nonnegative one- and two-cell marginals
+\(\pi_i,\pi_{ij}\). They sum to one on each prime and are compatible
+under projection to either prime. Types of a single prime are
+mutually exclusive. For each possible first crossing round \(q_*\)
+take the real positive semidefinite Gram matrices with vectors
+\(e,f,X_i,Y_i\) in each round \(q\), as in (5603). The intended
+functions are a constant, a normalized test function, and the scaled
+assigned and full conditional hit fractions for each cell. Use
+\[
+ b_i=\langle f,X_i\rangle,\quad x_q=\|f\|^2,\quad
+ \|e\|^2=\kappa_q\tau,\quad 0\le\tau\le1 .
+\]
+In the optimization these expressions are matrix entries.
+In particular one requires
+\begin{equation}\label{allx}
+ f=5\sum_{i:q_i=q} X_i,\quad \sum_q x_q=1,\quad
+ x_q=0\ (q>q_*),\quad \sum_{q<q_*}x_q\le\tau .
+\end{equation}
+The full list includes the single and pair bounds, the inequalities
+for first assignment, the intersection counts of the zero lines, and
+the constraints for nested lines. The precise list is (5603)--(5607),
+(5610)--(5614) with the scope in (5643)--(5644). In particular the
+first group of zero cells alone uses (5610)--(5613).
+\where{\src{G}{BRIDGEGRAM}, (4401)--(4406).
+\src{G}{SHAREDNORM}, \S\S1--2, (5601)--(5614).
+\src{G}{SHAREDCUT}, \S3.1, (5643)--(5645).}
+
+The same lower residues influence successive rounds. Put
+\(L=\lcm_{10^7<p\le 2^J}D_p\) over the inert primes. Process every
+\(q^a\parallel L\) in increasing order of \(q\), even if no cell is
+assigned to that round. Use coordinates \((2a'+c_1,2b'+c_2)\) in
+\((\Z/q^a\Z)^2\), where \(a',b'\) are the half-exponents of
+\eqref{no}. Multiplication by two is invertible on these odd blocks.
+Classify the vector by its common truncated valuation \(t\) and,
+for \(t<a\), its primitive direction after division by \(q^t\).
+The Haar probability of an orbit \(v\) is
+\[
+ \nu_v=\begin{cases}
+ (q^{a-t}-q^{a-t-1})/q^{2a}&t<a,\\
+ q^{-2a}&t=a\quad\text{(zero vector)} .
+ \end{cases}
+\]
+This follows by counting the unit multiples of a primitive vector.
+For each string \(u\) of earlier orbits use masses
+\begin{equation}\label{orbitmass}
+ \rho_{\varnothing}=\tau,\qquad \sum_v\rho_{uv}=\rho_u,\qquad
+ 0\le\rho_{uv}\le\frac{\nu_v\rho_u}{1-\delta_q}.
+\end{equation}
+The matrices decompose over \(u\), with
+\(\langle e,e\rangle=\kappa_q\rho_u\) locally. The upper bounds in
+(5604) on single and pair moments apply to the global matrix. Within a current orbit, the
+zero lines containing it are known. The extra vectors in (5648)--(5649)
+record the first such active line. Write \(h_u,o_u\) for the scaled
+new and old hit masses there, as in (5650), and put \(d=\delta_q\).
+Among the further constraints are
+\begin{equation}\label{variation}
+ \tfrac12\sum_v|\rho_{uv}-\nu_v\rho_u|
+ \le\min\{h_u+o_u,\ d(\rho_u-h_u)/(1-d)\}.
+\end{equation}
+There are also the two bounds on individual orbit masses when an
+orbit is covered by a zero cell, (5652)--(5653). These requirements
+link the distributions at different rounds.
+\where{\src{G}{SHAREDCUT}, \S\S3.2--3.3, (5646)--(5653), including
+the local Gram constraints and the old second moments in (5650).}
+
+\step{The objective and the open inequality}
+The source groups the second-moment bounds already obtained into
+\(535\) rows \((d_s,S_s,Y_s)\), giving a class, allowable supports and
+an upper bound on a squared norm. The supports \(a\) are the nonempty
+intersections in (5615). Use \(x_a=\sum_{q\in a}x_q\). The prefix
+class \(\mathrm P\) bounds the sum of the within-prefix Gram entries
+on the rounds specified for each row. For the other classes introduce
+nonnegative \(y_{sa},z_{da}\) with
+\[
+ \sum_{a\in S_s}y_{sa}\le Y_s,\quad y_{sa}=0\ (a\notin S_s),
+ \qquad z_{da}^2\le x_a\sum_{s:d_s=d}y_{sa}\quad(d\ne\mathrm P).
+\]
+This is the Cauchy--Schwarz bound for the inner product with the
+same test function on each support. Use the specified plan of (5616),
+including its replacement of the first two prefix pieces by individual
+rounds. For \(i\in\mathcal T_J\) add
+\(0\le s_i\le\min\{b_i,\pi_iR_i(\mathcal D)\}\). Maximize
+\begin{equation}\label{Kjoint}
+ \mathbf K_{c,J}(\mathcal D)=\max\left\{
+  \sum_{i\in\mathcal P\cup\mathcal A}b_i+
+  \sum_{d\ne\mathrm P,a}z_{da}+\sum_{i\in\mathcal T_J}s_i\right\}
+\end{equation}
+over the constraints just specified, including the choice of \(q_*\).
+The value for an empty feasible set is zero. For a fixed crossing round
+this is a finite semidefinite optimization. In particular there is
+no free choice of an infinite family of new target values.
+\where{\src{G}{SHAREDNORM}, \S4, (5615)--(5616), exact row definitions
+and plan. \src{G}{TOPTILT}, (5400)--(5405).
+\src{G}{SHAREDCUT}, \S\S3--4, (5643)--(5656).}
+
+For \(c\) in parity order, let \(D_c^{\rm full}\) be the explicitly
+summed linear contribution of (3840) in G/FULLMASS. Define
+\begin{equation}\label{dc}
+ d_c=\frac15-10^{-18}\left\lceil10^{18}D_c^{\rm full}\right\rceil
+                   +697\cdot10^{-12}.
+\end{equation}
+The exact thresholds are
+\begin{center}
+\begin{tabular}{@{}cr@{\qquad\qquad}cr@{}}
+\toprule
+ \(c\)&\(10^{18}d_c\)& \(c\)&\(10^{18}d_c\)\\
+\midrule
+ \(00\)&155781353935798515&\(01\)&170129269221346593\\
+ \(10\)&158267629721354937&\(11\)&162784128120755107\\
+\bottomrule
+\end{tabular}
+\end{center}
+The additional hypothesis is
+\begin{equation*}\tag{5600}\label{joint}
+ \boxed{\displaystyle
+ \max_{c\in\{00,01,10,11\}}\ \sup_{J\ge257}\
+ \min_{\mathcal D\in\mathscr D_{c,J}}
+           \frac{\mathbf K_{c,J}(\mathcal D)}{d_c}\le1 .}
+\end{equation*}
+The deletion list may depend on \(J,c\). It precedes the maximum
+over feasible moments in \eqref{Kjoint}. The repository's rational
+checks of the thresholds and the final slack were replayed against
+their archived outputs for this write-up. They do not evaluate
+the supremum.
+\where{\src{G}{FULLMASS}, (3840). \src{G}{SHAREDNORM}, \S6.3, (5629).
+\src{G}{REPORT}, \S3.1.4, joint table and (5600).
+\raw{G}{code/sharednorm.py}, \raw{G}{code/statement.py},
+\raw{G}{code/receipts/statement.txt}, row \id{joint}.}
+
+\subsection{Why the joint estimate suffices}
+\begin{theorem}[GRH reduction, \cond]\label{grhthm}
+Assume \(\GRH\) and \eqref{joint}, with the finite bounds of
+\eqref{orbnum} and the specified coefficient lists above.
+For every finite panel and fixed targets the actual new-prime
+second moment on the joint history satisfies
+\begin{equation}\label{new25}
+ \sum_q\kappa_q\E_{P_{<q}}\alpha_{\mathcal V,q}^2 <1/25 .
+\end{equation}
+Consequently \(\NC\) holds and \(\#(E\cap[2,x])=o(x)\).
+\end{theorem}
+\begin{proof}[Proof outline]
+Suppose instead that the sum reaches \(1/25\). Stop after the first
+complete round \(q_*\) at which this happens, setting later new
+fractions to zero. Write \(\alpha\) for this vector of fractions and
+use the direct sum inner product
+\[
+ \langle U,V\rangle=\sum_q\kappa_q\E_{P_{<q}}(U_qV_q),\qquad
+ \lambda=(5\|\alpha\|)^{-1}\le1,\quad F=5\lambda\alpha .
+\]
+Choose a finite \(J\ge257\) containing the panel under the cutoff
+\(2^J\). Scale every new hit fraction by the same \(\lambda\).
+Assign each newly covered point to the first hitting cell in the
+specified order. In round \(q\), \(e=\lambda,\ f=F_q\), and \(X_i,Y_i\)
+are the scaled assigned and full fractions. Assign zero to unused
+cells and use point masses for the actual types. Then
+\[
+ 5\sum_{i:q_i=q}X_i=F_q,\qquad
+ \|F\|=1,\qquad \sum_i b_i=1/5 .
+\]
+Taking \(\tau=\lambda^2\), the earlier rounds have
+\(\sum_{q<q_*}x_q\le\tau\) by first crossing. These genuine Gram
+matrices satisfy the single and pair bounds by \eqref{infl}, the
+rectangle counts and zero-line intersections. A restriction to
+assigned points only decreases the corresponding nonnegative
+fractions.
+\where{\src{G}{BRIDGEGRAM}, (4406). \src{G}{SHAREDNORM}, (5601)--(5614).
+\src{G}{SHAREDCUT}, (5643)--(5649).}
+
+Use the actual joint prefix probabilities multiplied by \(\tau\) in
+\eqref{orbitmass}, projecting or adding independent unused digits as
+necessary. Over a fixed lower state, for the full bad fraction
+\(\alpha_{\rm all}\), the mass moved by the kernel is exactly
+\[
+ \min\{\alpha_{\rm all},\ d(1-\alpha_{\rm all})/(1-d)\}.
+\]
+This follows by subtracting the bad mass in \eqref{pospart} from
+\(\alpha_{\rm all}\). Aggregation over lower states, using
+\(\alpha_{\mathcal V}\le\alpha_{\rm all}\le
+\alpha_{\mathcal V}+\alpha_{\mathcal O}\), gives \eqref{variation}.
+On a guaranteed hit the density is at most
+\(\min(1,\kappa_q\alpha_{\rm all})\) by the same square inequality
+as in \eqref{pospart}. These two bounds give (5652)--(5653) after
+integration. The old second moments in (5650) use \eqref{orbnum}.
+This supplies the required common history.
+\where{\src{G}{SHAREDCUT}, \S3.3, (5650)--(5653).
+\src{G}{REPORT}, \S4.1.1.}
+
+The analytic part of the reduction bounds \(\sum_i b_i\) for
+\emph{every} allowed \(\mathcal D\). We record the decomposition,
+since the placement of the minimum is important. Use the prefix
+and middle terms \(b_i\) directly, except for \(E_0\), whose total
+is bounded by \(2^{-42}\). On a selected distant cell set
+\(s_i=\min(b_i,R_i(\mathcal D))\), zero elsewhere. If \(s_i=b_i\),
+nothing more is required on that cell. Otherwise the splitting,
+common-index and direction estimates of G/REPORT, \S4.1, applied to
+its actual type, bound the part above the cap. The estimates of
+G/FULLMASS group the square contributions on their common supports
+before taking square roots. They give the allocations of (5616).
+For the linear part, (3840) and the parity saving (4456) give
+\(D_c^{\rm full}-698\cdot10^{-12}\). The other errors are bounded
+by \(2^{-46}\) and \(2^{-60}\), the latter including the allowed
+deletions. Only assigned contributions have been restricted. The
+underlying targets, test vector, full events and history stay fixed.
+The source obtains
+\begin{equation}\label{contradict}
+ \frac15\le D_c^{\rm full}-698\cdot10^{-12}
+       +2^{-42}+2^{-46}+2^{-60}+\mathbf K_{c,J}(\mathcal D).
+\end{equation}
+\where{\src{G}{REPORT}, \S\S4.1--4.1.1, for the full chain of bounds.
+\src{G}{BRIDGETOP}, (3702). \src{G}{COMMONHEIGHT}, (3748).
+\src{G}{SCALEDCHAIN}, (3674)--(3678).
+\src{G}{FULLMASS}, (3816), (3829), (3838)--(3840).
+\src{G}{FARPARITY}, (4456). \src{G}{SHAREDCUT}, (5642), (5656)--(5657).}
+
+Minimize in \eqref{contradict} and apply \eqref{joint} and \eqref{dc}.
+Its right side is at most
+\[
+ \frac15-10^{-12}+2^{-42}+2^{-46}+2^{-60}
+       <\frac15-758414\cdot10^{-18}.
+\]
+This contradiction proves \eqref{new25}. Since
+\(0.626804<0.64\), \eqref{oldnewcs} bounds the full second moment
+strictly below \((0.8+0.2)^2=1\). Now use \eqref{pospart}, P1, A2
+and V.
+\end{proof}
+\where{\src{G}{SHAREDCUT}, proof after (5657).
+\src{G}{REPORT}, \S\S4.1.1--4.2. \crit, \S10, (12).
+\raw{G}{code/sharedcut.py}, \id{checks()} and finite tests in \S5 of
+\src{G}{SHAREDCUT}.}
+
+The new-prime bound \eqref{new25} concerns the true union under the
+common history. Theorem~\ref{grhthm} proves neither the arithmetic
+majorant \eqref{T} nor \(\GRH\Rightarrow\NC\).
+The reduction uses the corrected estimates. The historical unscaled
+right sides in (3507), (3610) and (3632) were withdrawn after a
+normalization error in (1149).
+\where{\src{G}{CORRECTION}, \S\S1--2.
+\src{G}{REPORT}, \S\S3.2 and 6. \src{G}{ARCHIVE3507}, \S\S3--4.}
+
+\subsection{Counterexamples for relaxed tables}\label{sec:formal}
+The following two tests in the GRH report have different hypotheses.
+Their conclusions concern the information discarded by the respective
+upper bounds. Neither table is a counterexample to \eqref{joint}.
+
+\step{A finite sieve test, \proven}
+In the middle interval, allow a candidate \(n=2qv+1\) for every
+positive odd \(v\) with
+\[
+ 241<q<2^{22},\quad q\text{ prime},\quad
+ 3\mid v,\quad P^+(v)<q,\quad 2^{40}\le qv<2^{255},
+ \quad (n,\prod_{\ell\le z,\ \ell\ {\rm prime}}\ell)=1.
+\]
+Write \(\mathcal V_q(z)\) for this set of \(v\)'s.
+It can include composite \(n\). Give the two axes identical generators
+of an abstract cyclic group of order \(qv\), with matching lower
+directions. In the notation \(J(d)\) of Section~\ref{sec:tail},
+the resulting off-diagonal contribution is
+\begin{equation}\label{sift}
+ A_z^{\ne}=
+ \sum_q\frac1{q^2}\sum_{d\ge1,\ d\ {\rm odd}}J(d)
+ \sum_{\substack{v,v'\in\mathcal V_q(z),\ v\ne v'\\d\mid v,\ d\mid v'}}
+ \frac{I(v)I(v')}{vv'} .
+\end{equation}
+The P-GRH-142 calculation gives
+\[
+ A_{163}^{\ne}\ \ge\ 0.010394753740708597\
+       >\ (0.101611277229)^2 .
+\]
+Thus this enlarged term alone exceeds the entire squared allowance
+of the earlier sufficient condition (4100).
+
+For the finite calculation, restore the diagonal, restrict to the
+subsets of (4205)--(4209), and apply Cauchy--Schwarz against the
+multiplicative vector \(\sqrt{J(d)}I(d)B(d)/d\) of that source.
+The divisor sum factors by (4207). A second weighted application
+over groups of \(q\)'s gives a lower sum. SIFTEXT reports
+\(0.010671693506519249\) for that lower bound at \(z=163\).
+The separate upward recurrence (4231)--(4233) bounds the removed
+diagonal by \(0.000276939765810652\). The AI calculation uses integer
+rounding in the grouped sieve and a rational cross-check on restricted
+ranges. The cross-check and the comparison of endpoints were rerun
+here. The sieve does not impose the actual orders of the fixed bases
+or the shared Gram constraints.
+\where{\src{G}{BRIDGESIFT}, (3970)--(3971), with its \(j\) equal to
+our \(J\). \src{G}{SIFTEXT}, (4200)--(4209), (4231)--(4234),
+\S7, row \(163\). \raw{G}{code/siftext.cpp},
+\raw{G}{code/siftext_check.py}, \raw{G}{code/receipts/siftext_check.txt}.}
+
+\step{Prime positions, \cond\ on \(\GRH\)}
+The example in G/WORDPAIRS, \S6, uses genuine primes.
+Take \(X=2^j,\ V=\log X,\ j\ge 2^{2^{72}}\), and
+\(\eta=2^{-18}/10^4\). Let \(K_0\) be the product of the first
+\(\lceil48\log_2 V\rceil\) primes in \((V^2,2V^2]\).
+The splitting estimates and sieve of \S\S6.1--6.3 select inert primes
+\(p\in(X,2X]\) with \(C_p=1\), \(K_0\mid M_p\) and a prime
+\(\ell\in(X^{1/4},(1+\eta)X^{1/4}]\) dividing \(M_p\) exactly once
+and dividing both orders. At such a position replace both local
+bases by their \(a_p\)-th powers, where
+\[
+ a_p\equiv0\pmod\ell,\qquad a_p\equiv1\pmod{(p-1)/\ell}.
+\]
+Both orders are divided by \(\ell\) and still exceed \(p^{0.749}\).
+The common index becomes \(\ell\). After restricting to one dyadic
+range of the largest prime factor of \(\widetilde D_p=D_p/\ell\),
+at least \(X^{3/4}/(2V^{32}j^5)\) positions remain. The forced product
+divides the lower part \(\widetilde r_p\), so
+\(I(\widetilde r_p)\ge V^{48}\). By (3770) the nonnegative distant
+sum in (3750), also used in (3900), exceeds \(V^{10}\), since the
+contribution is at least \(2V^{16}/j^5\).
+
+The comparisons use normalized traces of words \(W\) in two
+Frobenius elements and their inverses. For instance, let \(F_{ij}\)
+average the trace over two independent conjugations, with indices
+\(0,1\) for the original and modified data. One of the tests passed is
+\[
+ \sum_{p\ne p'}\sup_W
+ \frac{|F_{11}-F_{10}-F_{01}+F_{00}|}{|W|^2}
+       \le 2304\,X/V^{64}.
+\]
+The sum uses ordered primes in the window prime to \(30m\), for
+each modulus \(m\) and representation in (3763), and the words are
+nonempty. For the other, weighted tests the gcd weight is reduced
+to one unless both orders \(\widetilde D\) are multiples of \(K_0\).
+The proof decomposes the representation by the normal translation
+subgroups at the primes \(\ell\). On each component a mixed difference
+requires changes at both ends. The group sizes per \(\ell\) and the
+congruence counts in \S6.4 then give the stated errors.
+\where{\src{G}{WORDPAIRS}, \S1 (3760)--(3766), \S\S2.2--3.3 (3770),
+\S\S6.1--6.4, last display of \S6.3 and second bound of \S6.4. \src{G}{REPORT}, \S3.1.3
+(3750), (3900), and \S6, item 2.}
+
+These examples show the insufficiency of the specified tests. The
+first enlarges the set of possible primes. The second changes the
+local powers. The common-history restrictions (5647)--(5653) of
+\eqref{joint} were not required in those tests. The examples say
+nothing about logical independence from GRH.
+\where{\src{G}{REPORT}, \S6, items 2, 4 and 5. \src{G}{CLAIMS},
+P-GRH-100, lines 1417--1430.}
+
+\clearpage
+\section{What the Lean development verifies}\label{sec:lean}
+\id{AC.Limit.DensityZero} asserts \(\#(E\cap[1,N])/N\to0\), with \(n>1\)
+in the exception predicate. The profiles have mean \(\pi\). As in
+Theorem~\ref{transfer}, the window has \(X+1\) terms and denominator \(X\).
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\linewidth}{@{}p{.46\linewidth}Y@{}}
+\toprule
+Lean name after \id{AC.} & Conclusion and inputs\\
+\midrule
+\id{dcrit_phi}, \id{dcrit_period} &
+Finite criteria using traces or only periods, with the strict
+second-moment bound as a hypothesis.\\
+\id{Energy.T_iff_integral}\newline
+\id{Ratio.T_iff_ratio} &
+Equivalences of \id{TailCondition} with the signed integral test and
+the ratio expansion, respectively.\\
+\id{tail_implies_N} &
+\id{OldCertificate} and \id{TailCondition} imply \id{NoCover}.\\
+\id{Local.N_implies_LP} &
+P1 gives \id{NoCover} \(\Rightarrow\) \id{Local.LP}.\\
+\id{Tail.A2_unconditional}\newline
+\id{Tail.POS_iff_LP_unconditional} &
+The zero-set identity and \(\POS\iff\LP\), both without an external
+arithmetic premise.\\
+\id{Limit.first_W}\newline
+\id{Limit.second_of_Chamizo}\newline
+\id{Limit.V_of_Chamizo} &
+The first moment is unconditional. The latter two entries take
+\id{Corr.Chamizo2022}.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\where{\src{F}{STATUS}, F1--F8 and G0--G5. \leanfile{Limit}, lines
+24--55. \leanfile{IntegerCRT}, lines 22--23.
+\leanfile{Phi}, \leanfile{Criterion}, \leanfile{Lebesgue}, \leanfile{Ratio},
+\leanfile{Extension}, \leanfile{P1}, \leanfile{UnconditionalA2},
+\leanfile{WindowFirst}, \leanfile{WindowSecond}.}
+
+\Needspace{9\baselineskip}
+The main entry in \leanfile{AlmostAll} is in \texttt{namespace AC}.
+{\small\leftskip=1em
+\begin{verbatim}
+theorem density_zero (hc : Corr.Chamizo2022)
+    (old : OldCertificate) (tail : TailCondition) :
+    Limit.DensityZero
+\end{verbatim}
+}
+\noindent The three external premises are the full four-range correlation
+estimate including the origin, the bound \eqref{oldcert} on every
+joint history, and \eqref{T}. They remain inputs to this theorem.
+
+The entries \id{density_zero_of_NoCover} and \id{density_zero_of_LP}
+keep the first premise and replace the other two by \(\NC\) or \(\LP\),
+respectively. The entry \id{density_zero_of_uniform} takes \(\LP\),
+\(A>0\) and
+\[
+ \left|\sum_{t=0}^x r_2(t)r_2(t+h)-x\mathfrak S(h)\right|
+       \le A x^{3/4} \qquad(x,h\in\Z,\ 1\le h\le x).
+\]
+The initial A2 proof used the external smooth-order estimate \id{PS02}.
+The final proof establishes the required weaker count and
+\texttt{PrimeTail 38400} internally, removing that premise.
+\where{\leanfile{AlmostAll}, lines 14--31. \leanfile{Chamizo},
+\id{branches}, \id{Chamizo2022}. \leanfile{CorrRange},
+\id{uniform}, \id{specialize}. \leanfile{OrderMoment}, \id{weak_count}.
+\leanfile{UnconditionalA2}, lines 17--60.
+\src{F}{REPORT}, G4--G5 and remaining premises 1--4.
+\raw{F}{code/FinalCheck.lean}.}
+
+\step{Extent of the audit}
+Using \id{leanchecker-paranoid} with Lean \id{4.38.0-rc2} and the
+pinned Mathlib, the project reports that the default kernel replayed
+\(1\,812\) proof bodies. In a separate audit of \(715\) distinct
+declarations including examples, the only reported axiom dependencies
+were \id{propext}, \id{Classical.choice} and \id{Quot.sound}. For
+this paper we checked the source record and archived listings.
+We did not repeat the kernel replay. The audit does not certify the
+WALL, WD3 or GRH arguments.
+\where{\src{F}{REPORT}, G0 and reproduction section, lines 168--190.
+\src{F}{TOOLCHAIN}, \src{F}{AUDIT}, introduction and individual
+\texttt{\#print axioms} entries. \raw{F}{code/replay.py},
+\raw{F}{code/check_sources.py}.}
+
+\clearpage
+\section{An open problem on primes of equal order}\label{sec:open}
+There is a common issue behind the calculations. The cost in
+\eqref{K} retains every ordered pair in a round, including all
+multiplicities at the same order pair. In Theorem~\ref{b2}, individual
+counts and traces leave open how the lines meet on the next block.
+In the GRH argument the direction constraints use a single distribution
+of earlier coordinates. The following existing WD3 question isolates
+a part of this problem using only divisibility of explicit integers.
+
+\begin{problem}[Same order and same direction, \opn]\label{pairproblem}
+Fix \(0<v\le1/1000\). For \(X>1\) let \(\mathcal D_v(X)\) consist of
+the squarefree integers
+\[
+ X^{1/3+3v/2}<d\le X^{1/2+3v/4},\qquad
+ X^{v/12}<\ell\le X^{43v/20}\quad\text{for every prime }\ell\mid d.
+\]
+For \(d\) in this set let \(q=P^+(d)\). Define
+\[
+ M_{d,t}=\omega_3\!\left(\gcd\bigl(
+       \Phi_d(9),\Phi_{2d}(5),9^{d/q}-25^{td/q}\bigr)\right),
+       \qquad 1\le t<q,
+\]
+where \(\omega_3\) counts distinct prime factors exceeding three
+and congruent to three modulo four. Is it true that, as \(X\to\infty\),
+\begin{equation}\label{openproblem}
+ \mathcal P_v(X):=
+  \sum_{d\in\mathcal D_v(X)}\frac{q-1}{d}
+       \sum_{t=1}^{q-1}M_{d,t}(M_{d,t}-1)
+   =o_v\bigl(X^{24v/5}\log X\bigr)?
+\end{equation}
+\end{problem}
+\where{\src{D}{REPORT}, \S7. \src{D}{DIRECTIONS}, (36) with
+\(U_q=1\), and the question following (41).
+\src{D}{ARITHMETIC}, \S3, definition of \(A_d\).}
+
+For large \(X\), \eqref{Ad} ensures exact equal orders and the
+negative sign. Writing \(25^{s_\ell}=9\bmod\ell\), the last divisibility
+condition is \(s_\ell=t\bmod q\), since \(25^{d/q}\) has order \(q\).
+The inner factor counts \emph{ordered pairs of different primes}
+with this common direction. A singleton contributes zero. Compare the
+diagonal-inclusive \(c(h,g)^2\) in Proposition~\ref{p05}.
+
+\begin{proposition}[P-WD3-27, \proven]\label{p27}
+For any sequence of the original LAST or THIN request tables violating
+(JZ2) at fixed \(v\) with \(X\to\infty\), one has
+\begin{equation}\label{pairlower}
+ \mathcal P_v(X)\ge\frac{2-o_v(1)}{e^{27}J_v^2}
+        X^{24v/5}\log X,\qquad J_v=2+\frac8{5u},\quad u=v/12 .
+\end{equation}
+\end{proposition}
+\begin{proof}
+Use the maximum matching of Section~\ref{sec:wd}. At most \(r/2\)
+requests are missed, each with mass at most \(1/D_*\), and point
+requests have total mass at most \(P_0/X\). The assigned lines
+therefore have total mass at least \(r-P_0/X-r/(2D_*)\).
+The deletions in Proposition~\ref{wd2} cost \(o_v(T_v)\) primes,
+each assigned at most \(k/D_*\) in mass. This loses \(o_v(r)\).
+
+For an assigned prime of order \(d\), any modulus is \(D=dm\),
+with \((d,m)=1\). There are at most \(\varphi(m)\) lifts at that
+modulus, each of mass \(1/(dm)\). The total per prime is bounded by
+\[
+ \min\left\{\frac{k}{D_*},\ \frac{J_v}{d}\sqrt{\frac kV}\right\},
+                 \qquad V=\log X.
+\]
+Indeed for \(m\le z=\sqrt{kV}<X^{2u}\) one has \(m=1\) or \(m\) prime
+above \(X^u\). Each contributes at most \(1/d\), and the prime count
+is at most \(8z/(5uV)\). For \(m>z\) use \(k/(dz)\).
+\where{\src{D}{TABLE}, \S\S1--2, (10)--(11).
+\src{D}{WD3}, (2)--(4) and \S5.}
+
+For every prime \(q'\mid d\) set
+\(R_{q'}=\floor{X^{12v/5}/(q'-1)}\).
+Within the assigned primes of order \(d\), repeatedly remove a prime
+having fewer than \(R_{q'}\) other primes of the same slope modulo
+some \(q'\). Once a residue first causes a removal, at most \(R_{q'}\)
+members remain in it, including the one about to be removed.
+Thus at most \(\sum_{q'\mid d}(q'-1)R_{q'}\le X^{12v/5}/u\)
+primes are removed per \(d\), summing over prime divisors.
+By the Euler product estimate
+\(\sum_{d\in\mathcal D_v(X)}1/d\le e^{27}\), the additional mass loss
+is at most
+\[
+ \frac{J_v e^{27}}u X^{12v/5}\sqrt{k/V}=o_v(r).
+\]
+Let \(W_\circ(d)\) denote the number left in this assigned set.
+The per-prime bound implies
+\[
+ \sum_d\frac{W_\circ(d)}d\ge
+ \frac{(1-o_v(1))r\sqrt V}{J_v\sqrt k}
+ \ge\frac{\sqrt2-o_v(1)}{J_v}X^{12v/5}\sqrt V .
+\]
+For \(q=P^+(d)\), every populated position left has
+\(M_{d,t}>R_q\ge\floor{X^{v/4}}\).
+Cauchy--Schwarz over orders and then over the at most \(q-1\)
+positions gives
+\[
+ \left(\sum_d\frac{W_\circ(d)}d\right)^2
+ \le e^{27}\sum_d\frac{W_\circ(d)^2}d
+ \le e^{27}\left(1+\frac1{\floor{X^{v/4}}}\right)\mathcal P_v(X),
+\]
+using \(M^2\le(1+1/R_q)M(M-1)\) in these positions. This proves
+\eqref{pairlower}.
+\end{proof}
+\where{\src{D}{ARITHMETIC}, proof of (5).
+\src{D}{DIRECTIONS}, P-WD3-26--27, (36)--(37), (39)--(41).
+\src{D}{REPORT}, \S3.5.}
+
+\subsection*{What an answer would settle}
+Proposition~\ref{p27} explains the scale in Problem~\ref{pairproblem}.
+An affirmative answer would establish (JZ2) for the original tables
+unconditionally. A related sufficient estimate in the same source
+keeps only the mass in large classes,
+\[
+ \sum_{d\in\mathcal D_v(X)}\frac1d
+       \sum_{\substack{1\le t<q\\M_{d,t}>R_q}}M_{d,t}
+       =o_v\bigl(X^{12v/5}\sqrt{\log X}\bigr),\qquad q=P^+(d).
+\]
+Indeed every prime counted by \(W_\circ(d)\) belongs to one of
+these classes. This estimate would contradict the lower bound on
+\(\sum_d W_\circ(d)/d\) before the last Cauchy--Schwarz step.
+The two tests place different weights on exceptional concentrations.
+Neither is known.
+\where{\src{D}{DIRECTIONS}, (40)--(41), accompanying proof and
+comments on singletons. \src{D}{TABLE}, (11)--(13).}
+
+The limitation is important. The average in \eqref{S} counts primes
+once, whereas \eqref{openproblem} counts coincidences at one prime
+divisor of the order. The tail \eqref{T} includes unequal orders as
+well, and \eqref{joint} retains a common history across rounds. No
+equivalence of Problem~\ref{pairproblem} with WD3-count or implication
+to \eqref{T}, \eqref{joint} or \eqref{no} is known from these arguments.
+Sun's conjecture and the density-one assertion both remain open.
+\where{\src{D}{REPORT}, \S\S2.3 and 7. \src{D}{DIRECTIONS}, after (41).
+\src{N}{REVIEW}, opening status. \src{W}{REPORT}, \S1.
+\src{G}{REPORT}, \S\S3.1.4 and 6.}
+
+\clearpage
+\phantomsection\label{key}
+\pdfbookmark[1]{Repository sources and references}{sources}
+\markboth{Repository sources and references}{}
+\section*{Repository sources}
+\noindent All source links refer to \href{\repo}{\textsf{Samsen879/a303656}},
+at the input revision\\
+\href{\repo/tree/\revision}{\texttt{\revision}}.
+The source notes use local equation and claim numbers. Prefixes refer
+to the following directories relative to the repository root.
+\begin{center}\small
+\renewcommand{\arraystretch}{1.08}
+\begin{tabularx}{\linewidth}{@{}lY@{}}
+\toprule
+Key & Directory\\
+\midrule
+A & \id{analysis/wave4/}\\
+R & \id{analysis/wave3/}\\
+T & \id{analysis/triage_wave_2026_11_14/source/}\\
+N & \id{analysis/persistent/n-tail-20261213/}\\
+W & \id{analysis/persistent/wall-20261223/}\\
+D & \id{analysis/persistent/wd3-20261227/}\\
+G & \id{analysis/persistent/grh-20261223/}\\
+F & \id{analysis/persistent/lean-20261223/}\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\noindent Unprefixed Lean files are in \id{F/A303656lean/}. The
+following short titles also occur.
+\begin{center}\small
+\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\linewidth}{@{}lY@{}}
+\aTwo & \id{T/full_reports/a303656_lane_a2_report.pdf}\\
+\vRep & \id{T/full_reports/a303656_lane_v_audit_20261112.pdf}\\
+\litRep & \id{T/full_reports/A303656_L_Research_Report_2026-11-14.md}\\
+\wave & \id{R/W/A303656-Wave3.tex}\\
+\crit & \id{A/rounds/R01/S1-A-D-CRIT/report.md}\\
+W2 & \id{analysis/consolidation/W2/STATE_OF_KNOWLEDGE.md}\\
+Pro-43 & \id{analysis/analysis/pro_all43_strict_asymptotic/}\\
+\end{tabularx}
+\end{center}
+\noindent The accompanying \id{ISSUES.md} lists differences between
+versions, open checks and the scope of numerical replays. The project
+status at this revision is \id{UNRESOLVED}.
+\where{\file{STATUS.md}{\textsf{STATUS.md}}, project status.
+\src{A}{DIGEST}, D-CRIT entry. \src{A}{gates/G1-revision/README},
+common review scope. \src{F}{STATUS}, G0--G5.}
+
+\begingroup\small
+\bibliographystyle{plain}
+\bibliography{refs}
+\endgroup
+\end{document}
