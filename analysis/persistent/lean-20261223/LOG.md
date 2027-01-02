@@ -495,3 +495,48 @@
 - 18:54　最终原文、F1–F7 独立导入和全项目重放退出码 0。Export verified: 1432 requested theorem bodies in a closure of 40051 theorems, axioms ['Classical.choice', 'Quot.sound', 'propext']. Lean default kernel accepts the solution leanchecker-paranoid succeeded in 83.3s, sampled peak RSS 459 MiB
 - 18:58　全量复现退出码 0。Build completed successfully (18865 jobs). Matched 400 fibres and 11816 slices. Verified 353 counts, 1904 terms, 960 summands and 120 full profiles. Checked 407 statements and 525 axiom lists (525 fresh). real 12m51.170s
 - 18:58　F1–F7 全部 DONE。F8 PARTIAL，0 sorry，开放输入见 REPORT.md。复核路径和文档后执行提交前 lake build、大小与范围检查、最终提交和仅向 persistent/lean-20261223 的指定推送。
+
+## 2026-12-27 · persistent/lean2-20261227（以下均为 UTC）
+
+- 14:59–15:00　初始 HEAD 5bceb98c256a54b3defd4ad80db7348511ae546a 缺目标提交。按指示 git fetch origin persistent/n-tail-20261213，checkout 2b1cd817 后完整 SHA 为 2b1cd817f893f9400ad3fd704d34d83537c1ccf3，merge-base --is-ancestor 返回 0。新建 persistent/lean2-20261227，配置仓库内作者。首先原样复制 REPORT.md 为 REPORT_R1.md，cmp 通过。
+- 15:00–15:01　无 ~/.elan 和 .lake 缓存。沿用工具链记录，官方 elan-init.sh 安装到 .lake/setup/elan，不改用户配置。官方 GitHub Lean v4.38.0-rc2 发行包下载中。按原清单逐个检出并比对 9 个 Git 提交。cgroup 16 GiB，限单任务 8 GiB。Poppler 25.03.0。
+- 15:01–15:02　官方发行包 zstd -t 通过，elan toolchain link 后 Lean f0762daa887268d43a6198ba4c4eed7f8e3ad59b、Lake 5.0.0-src+f0762da。lake exe cache get 成功编译 cache:exe，但 cache.mathlib.org 的下载报 curl 56 / CONNECT 403。确认拒绝后结束批量下载，不重试该站点，按说明改用 code/build_mathlib.py。
+- 15:03–15:04　源码构建开始。读取上轮状态、报告、工具链、问题记录、F8 入口及 G0 脚本，核对 R1、R2、A2 §§4–6、PS02 correction、V §§2、4、7.1–7.2 和 R2 独立审稿报告的范围。原文预检 python3 -I -B code/check_sources.py 通过（700 段文本，161 段 PDF，407 条主陈述，121 个不同实例）。九份依赖 URL/HEAD 与清单一致，已跟踪文件无差异。G0 前不改任何 Lean 源码或检查脚本。重建期间若跨过每小时的提交点，待 lake build 通过再提交。
+- 16:00　五批 base 与两批 crt 退出码均为 0，采样最高 PSS 2107 MiB，已有 2287 个 Mathlib 子模块。默认 lake build 尚待整库，暂不提交。
+- 17:06　energy 三批和 rest-00 至 rest-04 均通过，累计 15 批，采样最高 PSS 2313 MiB，Mathlib 已有 4279 个子模块编译完成。项目源码和锁文件保持原样。
+- 18:00　累计 19 批通过，已有 5819 个 Mathlib 子模块，采样最高 PSS 3071 MiB，可用磁盘 18 GiB。未触及脚本内任一停止阈值。
+- 19:00　累计 26 批退出码 0，已编译 7988/8801 个 Mathlib 子模块。未产生可通过默认构建的提交，G0 后再首次推送。
+- 19:12–19:49　rest-17 通过，已看到前 28 批均成功。rest-18 启动后终端断开，重连报 502。恢复后仍在原工作区，确认进程已结束，复用 .lake 下的构建文件从中断批次重开。尚未运行项目默认构建。
+- 19:49–19:59　重启后保留 8647 个子模块，rest-18 余 102 个目标、rest-19 余 52 个和 all 均成功。lake build 18865 jobs、compare、compare_model、audit --check、check_sources --core、replay 全部通过。重放 1432 个目标，闭包 40051 条定理，公理仅三项。原始输出数据见 TOOLCHAIN.md。未改动任何上轮代码。G0 DONE。
+- 19:59　提交 b1b21f509。git push origin HEAD:persistent/lean2-20261227 成功。
+- 20:01–20:07　Mathlib 源码没有 Dickman ρ。新增 Dickman.lean 构造连续解，在非负半轴证明唯一、正、递减、积分恒等式和二次衰减。PS02.lean 以实参数写修正 (PS) 的底数 5 版，保留统一常数与起点，证明与 axis 对接及主项上界。PSExample.lean 验证 x=7、y=5 及 ρ(2)。三个文件均通过，默认 lake --wfail build 18871 jobs。外部期刊站点不在当前网络允许列表，原文采用已冻结 correction 和报告，区分二手转录和独立核验。
+- 20:07　code/ps_sample.py 核对 p≤10⁷ 的 664578 个阶及十个截断尾和。仅作 sanity check。新引文键和样本附录扩充 audit.py，原检查不变。
+- 20:08–21:06　PSRange.lean 通过单文件检查。20:09 执行服务再次断开（HTTP 502），上次 audit 和定向构建没有完成结果。会话内保存 G1 剩余证明草稿，按已推送提交和 lock 引用的 Mathlib 源码只读核对定义，预备后续格点计数的草稿。恢复时分支、工作树和构建产物均保留。没有在断开时提交或变更环境。
+- 21:06–21:08　重启 audit --incremental，.lake 中没有上次的结果缓存。G1b,c 的定向构建通过，另检查同一个 y=5 的实际界外样本。先按 G1a 的主入口和文档记录前一子结果，继而纳入 G1b,c。
+- 21:12　G1a 默认 lake --wfail build 18871 jobs。audit --incremental 用时 359 秒，416 条陈述，536 项公理全部重新检查。check_sources --core 通过 714 段文本、166 段 PDF、123 个实例及 323 个隔离声明。
+- 21:12–21:13　G1a 已提交 73de08c50。G1b,c 加入总入口。PSRange 检查分段末端，ExactOrders 给出两个阶区间的估计，PrimeLog、Tilt、Rankin 在任意有限除数集上证明光滑阶界，LemmaEight 将所有 y=n+5 归入显式常数。新实例包括 y=5、p=829,1171 的真实界外划分和 N=45 的质量界。lake --wfail build 18887 jobs，ps_sample --check，audit 430 条陈述和 558 项公理，check_sources --core 734 段文本、182 段 PDF、131 个实例、323 个隔离声明通过。G1 DONE，PS02 未证。
+- 21:13　G1 提交 707371869。git push origin HEAD:persistent/lean2-20261227 成功。转入 G2。
+- 21:14–21:16　G2 由 q×q 的半开方块比较内外圆盘。逐剩余类证明统一误差，精确保留 [X,2X] 两端及原点。用两个固定宽差的指数矩形和有限预周期过渡到完整 W。无条件得到 AC.Limit.first_W。修正 #eval 长数组的默认截断，改用 IO.println，逐项与独立枚举核对。lake --wfail build 18901 jobs，audit 447 条主陈述和 578 项公理，check_sources --core 757 段文本、203 个 PDF 摘录、134 个实例和 323 个隔离声明通过。
+- 21:17　G2 提交 3773e721f。window_sample --check 通过。git push origin HEAD:persistent/lean2-20261227 成功。开始 G3，复查 V audit 第 7–8 页的 (E1)–(E4) 与第二份文献摘录。
+- 21:18–21:21　依 V audit (E1) 写 Chamizo2022，用 7/64 展开四个分支。证明主项改写、(E3)、ε=1/96 时的 uniform 和闭窗口 (E4)，保留 (X+1)/X。特殊点测试最后一次构建时执行服务断开，21:26 在原工作区恢复。
+- 21:26–21:28　重跑 CorrExample，样本与 --check 均通过。四区间核对 21504 组参数及 15851 个窗口差。lake --wfail build 18907 jobs，audit 456 条主陈述、590 项公理，check_sources --core 770 段文本、217 段 PDF、137 个实例和 323 个隔离声明通过。G3a 完成。
+- 21:28–21:35　G3b 证明 r₂ 平方和的初等上界、所有平移的相关上界、外层权重均方和内层全部等平移的贡献趋零。核对 28 的两种表示并实数 17 对。拆开实例的 simp 和 decide，消除空目标和 linter 警告。lake --wfail build 18917 jobs，audit 463 条主陈述、600 项公理，check_sources --core 777 段文本、229 段 PDF、140 个实例和 323 个隔离声明通过。
+- 21:36–21:40　58d641e50 后完成 G3c。T3 用预周期后的碰撞给出有限盒子界。T4 的奇除数部分按 exp(√L₅) 分段，较大项复用 log_weight，得到不含 δ 的趋零上界，保留先固定 Y 再让 X 增大的顺序。实例含模 120 的非单位底数和差 30 时的两段。lake --wfail build 18925 jobs，audit 472 条主陈述、611 项公理，check_sources --core 786 段文本、244 段 PDF、142 个实例、323 个隔离声明通过。
+- 21:41–21:46　G3c 已提交 490a4761e。起草有限模核的逐点下界时终端离线并报 502，保留会话内草稿。恢复后分支及构建目录仍在原位，接续 Lake 检查。
+- 21:46–21:49　G3d 第一部分。证明非空线性纤维的下界、从 Basel 级数筛出有限奇素数乘积的下界，并对公因子 r 和除 r 后的奇偶类精确计数。核对模 12 的三个下界。lake --wfail build 18937 jobs，audit 484 条主陈述、626 项公理，check_sources --core 798 段文本、260 段 PDF、145 个实例和 323 个隔离声明通过。
+- 21:49–21:51　c33e61c49 后完成 G3d 的主项比较。对 d、j 分层求和，得到有限核至少覆盖 Chamizo 主项扣去两个显式误差。以 14、2 两种次序和两个截断检验。lake --wfail build 18943 jobs，audit 491 条主陈述、635 项公理，check_sources --core 805 段文本、267 段 PDF、147 个实例、323 个隔离声明通过。
+- 21:52–21:59　30f31b803 后完成 G3e。无条件证明 main_upper 与 W_lower。由统一相关估计得到 W_upper、Second、I3、V，并另证内矩形主项极限、均方极限和带权替换。内核直接计算 X=64 的全部 65 项，实际异平移误差 13/16。lake --wfail build 18955 jobs，audit 510 条主陈述和 659 项公理，check_sources --core 828 段文本、307 段 PDF、152 个实例、323 个隔离声明通过。G3 DONE，剩余 Chamizo2022。
+- 21:59　G3 提交 0683ac566。git push origin HEAD:persistent/lean2-20261227 成功。
+- 21:59–22:01　G4 证出 AC.Limit.density_zero 与 NoCover、Local.LP 两种版本。I4a 给出固定门槛的数量界。见 DensityExample.lean 的有限实例和真整数前缀。lake --wfail build 18959 jobs，audit 514 条主陈述、666 项公理，check_sources --core 838 段文本、311 段 PDF、155 个实例和 323 个隔离声明通过。三个终定理均只用标准三公理，没有替换 F1–F7 的声明。G4 DONE。
+- 22:01–22:04　G4 提交 8242394cf，git push origin HEAD:persistent/lean2-20261227 成功。中期运行 code/replay.py，1733 个项目证明体、48754 条定理，leanexport 16.1 秒、4197 MiB，leanchecker-paranoid 81.3 秒、1403 MiB，Lean default kernel accepts the solution。开始 G5，目标限于原 (PS) 的有界参数和引理 8 实际使用的弱计数界。
+- 22:04–22:05　G5a 完成修正稿 §2.2 的 bounded-u 步骤。任意固定 U 有常数 2/ρ(U/2)，u≤4 时可取 7。x=e^80、y=e^20 处含素数 7 且满足正确下端。lake --wfail build 18963 jobs，audit 516 条主陈述和 669 项公理，check_sources --core 842 段文本、311 段 PDF、156 个实例和 323 个隔离声明通过。
+- 22:05–22:14　G5b 证明素数幂模数的等差数列上界。自证 Selberg 平方权对角化、计数误差、归一化因子的下界和 ℓ^k≤√x 时的统一常数 264。检验 4j+1、j<13 的完整筛选，并核对 d=15 的误差 2/15。lake --wfail build 18975 jobs，audit 524 条主陈述和 681 项公理，check_sources --core 850 段文本、311 段 PDF、160 个实例、323 个隔离声明通过。
+- 22:15–22:20　da0c85093 后完成 G5c。Lean 无条件证明 weak_count，对所有实数 2≤y≤x，L₅≤12800 x log y/(log x)²。截断改取 ⌊x^(1/4)⌋，小阶部分常数 96，大阶部分 12672。x=17、y=2 的两边各有两个素数。另用 Python 标准库展开三例筛权，检验 78497 个阶与对应素数幂模数的等差数列。lake --wfail build 18981 jobs，audit 533 条主陈述、694 项公理，check_sources --core 865 段文本、311 段 PDF、164 个实例、323 个隔离声明通过。
+- 22:20–22:28　7f1276ee6 后完成 G5d。保留 G1 的原定理类型，抽出 WeakBound 和 H_PS，证明 PS02 → H_PS → A2 及 H_PS_proved。由全区间弱计数直接得到 PrimeTail 38400、无条件 A2、POS ↔ LP 和支撑上的双向绝对连续性。新的 AC.density_zero 只需 Chamizo2022、OldCertificate、TailCondition，另有 NoCover 和 LP 版本。核对三素数的准确倒数和与模 120 上支撑内的零测度事件。补录 V audit 第 62 页书目及公式排版。lake --wfail build 18989 jobs，MathlibSmoke 保留原检查并增 13 个签名，audit 550 条主陈述、715 项公理，check_sources --core 908 段文本、332 段 PDF、168 个实例、323 个隔离声明通过。原 407 项审计记录及 188 个库模块与 2b1cd817 一致。G5 DONE，开始最终复核。
+- 22:28　G5 提交 098a842ec，git push origin HEAD:persistent/lean2-20261227 成功。按此提交的 255 个程序和配置文件，在项目内忽略的目录新建无项目缓存的 Lake 工程，核对 9 个依赖提交。22:29 在主工作区启动六项有限复核、完整公理审计、来源检查和证明体重放。
+- 22:29–22:30　有限复核全部通过。核对远端 main 时发现本地只记到 5bceb98c2。用 GitHub 的只读比较和 git fetch --no-tags --no-recurse-submodules origin main 更新基线信息，远端 main 为 fd6b07b41，已含 2b1cd817。git merge-base --is-ancestor 2b1cd817f893f9400ad3fd704d34d83537c1ccf3 origin/main 返回 0。当前工作分支不变，准备以 main 为 PR 基线。
+- 22:31–22:34　空目录重建全部 252 个项目模块和入口，144.7 秒，采样 PSS 最高 1935 MiB。对照原工程，1008 个 olean、private、server、ilean 文件的 SHA-256 逐个一致。lake --no-cache --rehash --no-build --wfail build 返回 18989 jobs 全部最新。替换 REPORT.md，原报告副本的 Git 对象核对无误。
+- 22:35–22:38　补充逐字签名和文件边界复核。报告的 20 段 Lean 声明与源文件匹配。新增 code/FinalCheck.lean 直接将主入口套在展开的公式上。初次展开 V 与前缀密度时 filter 自动使用合取的 Decidable 实例，与 countOn 对整个谓词使用的 Classical.propDecidable 未按定义相等。对齐既有实例后全部 10 项通过，没有更改任何定义或证明。复核实际导入包含全部 250 个模块，Coordinates 由 Coin 与 Average 间接导入。
+- 22:39　通过完整 lake build 后，展开检查与中文报告主体提交为 c89013655。六项有限核验均成功。主库全量 code/audit.py --check 在 598.167 秒内重算 715 份公理输出，550 条主陈述全部一致。code/check_sources.py --core 匹配 12 份文本的 908 段引文、两份 PDF 的 332 段摘录、168 个实例，323 个 F1–F7 声明在未导入 F8 的环境中检查通过。
+- 22:39–22:41　最终 python3 -I -B code/replay.py 退出码 0。1812 个具名项目证明体，闭包 48896 条定理，导出 445197688 字节，公理只有 propext、Classical.choice、Quot.sound。leanexport 19.8 秒、4214 MiB，leanchecker-paranoid 90.0 秒、1405 MiB。Lean default kernel accepts the solution。主库自 098a842ec 后无变化。
+- 22:42　交付复核通过。变更限于项目目录内的 86 个文件，最大 1573313 字节。原 188 个库模块、407 条审核记录和版本锁未改变。20 段报告签名、10 项展开类型检查、2724 个本地链接和 F1–F7 独立导入复核通过。远端 main 仍为 fd6b07b41，祖先检查返回 0。最后提交后按指定 refspec 推送，申请合入 main，不自行合并。

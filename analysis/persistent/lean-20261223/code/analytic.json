@@ -1,0 +1,208 @@
+{
+  "inputs": [
+    {
+      "title": "G1 · 一致常数的构造",
+      "source": "见 (PS) 修正稿第 78–163 行及上面逐项摘录。令 L=log y。在 L≥exp(10)、y≥x₀ 时，合法范围给出 768A，远端分别给出 3 和 3648 exp(28)。对任何其余 y=n+5，先支付截止到 anchor x₀+5 的全整数倒数和，再把光滑条件放宽到 max n (anchor x₀)+5。由此见 B 不依赖 n 或所选有限素数集。B 的表达式依赖 PS02 的未知常数，不给出其数值证书。",
+      "definitions": [
+        [
+          "PSRange",
+          "shell gap goodPrime"
+        ],
+        [
+          "Tilt",
+          "tilt mass tiltVal tiltLog"
+        ],
+        [
+          "LemmaEight",
+          "largeCharge anchor witnessB"
+        ]
+      ]
+    },
+    {
+      "title": "G2 · 圆盘、指数矩形与完整窗口",
+      "source": "沿用 Weight、Periodic、VMoments 中的原定义。L₃、L₅ 在下列实现中记为 width 3 X、width 5 X。原点的贡献由 move 的非严格分支和 r₂(0)=1 保留。令 a、q 固定，内层平移产生的归一化误差至多 (2 err q X + π)/X，外层贡献上界为外层点数除以内层点数再乘 (2π + err q X/X)。两者都趋于 0。无需额外未证输入。",
+      "definitions": [
+        [
+          "Tiles",
+          "points coset tile tiles"
+        ],
+        [
+          "DiskCount",
+          "err countTo"
+        ],
+        [
+          "Rectangles",
+          "width box frame strip"
+        ],
+        [
+          "WindowLaw",
+          "mean Matches"
+        ],
+        [
+          "ShiftWindow",
+          "move progSum row boxFirst"
+        ],
+        [
+          "WindowFirst",
+          "num block"
+        ]
+      ]
+    },
+    {
+      "title": "G3 · 唯一的平移相关文献输入",
+      "source": "F. Chamizo, *The Additive Problem for the Number of Representations as a Sum of Two Squares*, Mediterr. J. Math. 19 (2022), Article 44, 17 pp., [DOI](https://doi.org/10.1007/s00009-021-01959-3)，Theorem 1.1 和 Lemma 2.3，§2 的计数约定。上面 (E1) 的逐页转录来自 V audit PDF 第 7 页（印刷第 6 页），见 Corr.E3 一节。公式保留全部分支，θ 代 7/64，(3/2+3θ,3/2−θ)=(117/64,89/64)，另三指数 (1+2θ)/4、2θ/3、(1+2θ)/3 分别为 39/128、7/96、13/32。仅取 x≥1 的整数端点，m 是任意正整数，≪_ε 展开为与 x、m 无关的 A。S 从 t=0 计起，即使两个前缀都从 t=1 计，相关差也不变。另核对了 [L 报告附录 C §2](../../triage_wave_2026_11_14/source/full_reports/A303656_L_Research_Report_2026-11-14.md#L657-L677) 的主项。其 §3 的 Corollary 1.5 分段更细，不作为输入。受网络范围限制，未独立打开 Springer 正式版，不能将审查稿的转录称作本次独立抄录。\n\n为便于逐符号核对，下列公式按 V audit 第 7 页 (E1) 的版面重排。上面的 PDF 文本层摘录保留原来的拼写及行号。取 $m=2^k m_0$、$m_0$ 为奇数、$r_2(0)=1$，令\n\n$$\nS(x,m)=\\sum_{0\\le t\\le x}r_2(t)r_2(t+m),\\qquad E(x,m)=S(x,m)-8\\left|2^{k+1}-3\\right|\\sigma(m_0)\\frac{x}{m}.\n$$\n\n$$\nm^{-\\varepsilon}|E(x,m)|\\ll_{\\varepsilon}\n\\begin{cases}\nx^{2/3} & m^{3/2+3\\theta}\\le x,\\\\\nm^{(1+2\\theta)/4} x^{1/2} & m^{3/2-\\theta}\\le x<m^{3/2+3\\theta},\\\\\nm^{2\\theta/3} x^{2/3} & m\\le x<m^{3/2-\\theta},\\\\\nm^{(1+2\\theta)/3} x^{1/3} & x<m.\n\\end{cases}\n$$\n\n式中 $\\ll_\\varepsilon$ 按绝对值解释。每个 $\\varepsilon>0$ 只取一个常数，四支共用。$x,m$ 在 Lean 中均为正整数。第 4 支在闭窗口的证明中不会调用。",
+      "definitions": [
+        [
+          "Chamizo",
+          "S sigma coeff E branches Chamizo2022 kappa oddDiv oddMass"
+        ],
+        [
+          "CorrRange",
+          "uniform corr scale rem"
+        ]
+      ]
+    },
+    {
+      "title": "G3 · 等平移的计数和外层均方",
+      "source": "V 的 (D1) 与 (D6) 只用上界。等范数方程用整数计数证明，不需要 Borwein–Choi。V 的 (D7)、(D8) 用正差决定两个低指数。D 是本实现的通用上界常数。没有假设非平凡碰撞仅有平移 28。",
+      "definitions": [
+        [
+          "ProductPairs",
+          "chart half cover"
+        ],
+        [
+          "NormPairs",
+          "mat twins"
+        ],
+        [
+          "CorrDiagonal",
+          "D value moment"
+        ],
+        [
+          "ShiftTies",
+          "pairBox ties unequal reconstruct tieMass"
+        ]
+      ]
+    },
+    {
+      "title": "G3c · V 的除数尾",
+      "source": "V audit PDF 第 12–13 页 T2–T4。仅取奇除数，用 exp(√k) 分界并对较大除数用已证的对数矩界。没有增加假设。",
+      "definitions": [
+        [
+          "ShiftCongruence",
+          "gap"
+        ],
+        [
+          "DivisorHorizon",
+          "budget largeErr"
+        ],
+        [
+          "CorrTail",
+          "tailDiv tailMass middle leftover"
+        ]
+      ]
+    },
+    {
+      "title": "G3d · 有限核的公因子分组",
+      "source": "V audit PDF 第 14–15 页 L3–L5。沿用 Quad.kernel 和范数差的有限线性化。这里只取证明二阶矩上界需要的正项。",
+      "definitions": [
+        [
+          "OddBasel",
+          "primitiveFactor sifted"
+        ],
+        [
+          "PrimitiveClass",
+          "tag both cell"
+        ],
+        [
+          "LayerPrice",
+          "avoid portion price allowed"
+        ]
+      ]
+    },
+    {
+      "title": "G3d · 截断主项",
+      "source": "V audit PDF 第 15 页 L4–L5。先固定奇除数界 Y 和二进截断 a，再对模数 2^a Y! 应用 kernel_box。",
+      "definitions": [
+        [
+          "PriceSum",
+          "smallDiv headMass layerIndex"
+        ],
+        [
+          "KernelComparison",
+          "modulus loss finiteMain"
+        ]
+      ]
+    },
+    {
+      "title": "G3e · 主项与均方极限",
+      "source": "V audit §4、§7。C 仍取项目定义的 f∞ 平方积分。mainAvg 对零差赋零，实际等平移相关另计。",
+      "definitions": [
+        [
+          "MainAverage",
+          "mainAvg"
+        ],
+        [
+          "BoxLimit",
+          "inner"
+        ]
+      ]
+    },
+    {
+      "title": "G5 · 素数幂模数的等差数列",
+      "source": "为核对引理 8 弱计数界中的素数条件，只需在模数 ℓ^k≤√x 时筛 1+ℓ^k j。采用 Selberg 上界筛的标准平方权恒等式。相关资料见锁定版 Mathlib/NumberTheory/SelbergSieve.lean 第 13–34 行及该文件列出的 Heath-Brown, Lectures on sieves。下列权的二次型主项为 ∑ μ²(r)φ(r)/r²≤G，G=∑1/r。每个内积的误差至多 z²。任取 squarefree 水平时先得 |S|G²≤NG+z⁴。对选定的 levels 另证 G≥1 和 log(z+1)≤8G，最后支付小素数与截断余项。没有假设 Brun–Titchmarsh 或任何筛余项。",
+      "definitions": [
+        [
+          "SieveDiagonal",
+          "weight"
+        ],
+        [
+          "SieveProgression",
+          "progression"
+        ],
+        [
+          "SieveQuadratic",
+          "row normalizer"
+        ],
+        [
+          "SieveMass",
+          "units levels"
+        ],
+        [
+          "SievePrimes",
+          "depth"
+        ]
+      ]
+    },
+    {
+      "title": "G5 · 用有限对数和得到弱计数界",
+      "source": "沿用修正稿第 29 行的两部分。令 d(p)=ordₚ5。除 p=5 外，d(p)∣p−1。在 y≤√x 的分支，对每个 ℓ≤y 截断至 height x ℓ，余项由 3 倍已计次数覆盖。log_moment 的系数 3168=3·264·2·2。log d(p)>log x/4 的部分给出 12672，小阶部分由 log²x≤16√x 和 log y≥1/2 得到 96。两项合并取 12800。y>√x 时用 π(x)≤8x/log x 即够。该界只代替引理 8 使用的弱推论。正式的 (PS) 记号和下端不变。",
+      "definitions": [
+        [
+          "PowerLevels",
+          "height occurrences"
+        ],
+        [
+          "OrderMoment",
+          "orderCut"
+        ]
+      ]
+    },
+    {
+      "title": "G5 · H_PS 与最终结论的前提",
+      "source": "修正稿 (PS) 的原文见 H_PS_of_PS02 一项。(PS) 经 Dickman.decay 和以 Chebyshev.pi_le_log4_mul_div 证明的 pi_upper 得到 psMain_upper，再由 weak_of_bound 保留原起点和隐常数，得到下面的 WeakBound。H_PS 的全称参数仍在修正范围内。primeTail_of_weak 证明这一弱命题已经足够。另一路由 weak_count 对实数 2≤y≤x 取绝对系数 12800=50·256，既能证明 H_PS，也能直接给出各段统一估计，得 B=38400。以上步骤全由 Lean 证明。主入口 AC.density_zero 仍需 Chamizo2022、OldCertificate 和 TailCondition。G4 的 AC.Limit.density_zero 保留 PS02 参数以供比对。",
+      "definitions": [
+        [
+          "WeakPS",
+          "WeakBound H_PS"
+        ]
+      ]
+    }
+  ],
+  "samples": [
+    "ps-output.md",
+    "window-output.md",
+    "chamizo-output.md",
+    "sieve-output.md"
+  ]
+}

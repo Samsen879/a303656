@@ -17,6 +17,8 @@ args = parser.parse_args()
 if args.check and args.incremental:
     parser.error("--check always re-runs all Lean directives")
 refs = {
+    "PS": "analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md",
+    "VR": "analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md",
     "D": "analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md",
     "T": "analysis/persistent/n-tail-20261213/TARGET.md",
     "E": "analysis/persistent/n-tail-20261213/ENERGY.md",
@@ -266,6 +268,19 @@ for row in entries:
     if row["goal"] == "F8" and not obligations_shown:
         append_obligations()
         obligations_shown = True
+    if row["name"] == "Dickman.renewal":
+        statement.extend([
+            "## 第二轮 · G1 的已发表输入与定义",
+            "以上 407 项保留第一轮的陈述和当时的进度说明。第二轮仍使用 F8 作为隔离分组。"
+            "本轮状态与现有输入见 [STATUS.md](STATUS.md) 和 [REPORT.md](REPORT.md)。",
+            definitions("Dickman", "slope step approx rho"),
+            definitions("PS02", "psPrimes psMain PSBound PS02"),
+            "固定底数 5。π(x) 取 Nat.primeCounting ⌊x⌋₊。ρ 在非负半轴用连续初值及延迟微分方程唯一刻画，"
+            "负半轴为实现方便延为 1，PS02 中 u/2 ≥ 1/2。x、y 取实数。"
+            "A 与 x₀ 展开原文的 ≪，在整个规定范围内统一。y≥2 保证 log y 正，对足够大的 x 自动成立。"
+            "p 不整除 5 和光滑阶直接在有限素数集上筛选。若阶为 1，素因子集为空。"
+            "引文逐字取自仓库修正稿 (PS)，印刷页号据该稿及 R2，未宣称独立下载原版。"
+        ])
     name = "AC." + row["name"]
     file, line, src = locate(name)
     heading = f'## {row["goal"]} · `{name}`'
@@ -285,7 +300,13 @@ for row in entries:
         example_file, example_line, _ = locate(e)
         audit.extend([f"[`{e}`]({example_file}#L{example_line})",
                       f"```text\n{types[e]}\n#print axioms {e}\n{proofs[e]}\n```"])
-for extra in ["fibrekit-output.md", "model-output.md"]:
+# Additional F8 declarations and reproducible numerical diagnostics.
+analytic = json.loads((here / "code/analytic.json").read_text(encoding="utf-8"))
+for item in analytic["inputs"]:
+    statement.extend(["### " + item["title"], item["source"]])
+    for module, identifiers in item["definitions"]:
+        statement.append(definitions(module, identifiers))
+for extra in ["fibrekit-output.md", "model-output.md", *analytic["samples"]]:
     audit.append((here / "code" / extra).read_text().strip())
 for doc, paragraphs in [("STATEMENTS.md", statement), ("AUDIT.md", audit)]:
     expected = "\n\n".join(paragraphs) + "\n"

@@ -5456,5 +5456,1934 @@
       "Small.mask_test"
     ],
     "test": "真实周期函数 f₁₂₀ 在模 24 的每个剩余类上满足一阶矩公式。在模 120 的 50 类，按 X 归一的和趋于 π·7/1800。二阶矩趋于 π²·107/96，和模 1 比较的均方差趋于 π²·11/96。该检验未假定 W 的极限。另用模 7、49、147 核验引理 8 到相对二阶矩的有限步骤。"
+  },
+  {
+    "goal": "F8",
+    "name": "Dickman.renewal",
+    "refs": [
+      "PS:117-126"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L28–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。从积分迭代构造而非假设 Dickman ρ。证明递推稳定、连续、初值、延迟微分方程、积分恒等式，以及非负半轴上满足初值和微分方程的连续解唯一。",
+    "examples": [
+      "Small.dickman_two"
+    ],
+    "test": "ρ(2)=1−log 2>0，直接积分，代 u=4 验证衰减不等式为严格不等式。"
+  },
+  {
+    "goal": "F8",
+    "name": "Dickman.unique",
+    "refs": [
+      "PS:117-126"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L28–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。从积分迭代构造而非假设 Dickman ρ。证明递推稳定、连续、初值、延迟微分方程、积分恒等式，以及非负半轴上满足初值和微分方程的连续解唯一。",
+    "examples": [
+      "Small.dickman_two"
+    ],
+    "test": "ρ(2)=1−log 2>0，直接积分，代 u=4 验证衰减不等式为严格不等式。"
+  },
+  {
+    "goal": "F8",
+    "name": "Dickman.pos",
+    "refs": [
+      "PS:52-57",
+      "PS:126-126"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L28–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。用单位区间的积分公式先证明非负性、正性和单调性。只迭代两次得到 u²ρ(u/2)≤16，已足够作分段求和，不依赖阶乘衰减的外部引用。",
+    "examples": [
+      "Small.dickman_two"
+    ],
+    "test": "取 u=4，ρ(2)=1−log 2，验证取值严格正且 16ρ(2)<16。"
+  },
+  {
+    "goal": "F8",
+    "name": "Dickman.decreasing",
+    "refs": [
+      "PS:52-57",
+      "PS:126-126"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L28–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。用单位区间的积分公式先证明非负性、正性和单调性。只迭代两次得到 u²ρ(u/2)≤16，已足够作分段求和，不依赖阶乘衰减的外部引用。",
+    "examples": [
+      "Small.dickman_two"
+    ],
+    "test": "取 u=4，ρ(2)=1−log 2，验证取值严格正且 16ρ(2)<16。"
+  },
+  {
+    "goal": "F8",
+    "name": "Dickman.decay",
+    "refs": [
+      "PS:52-57",
+      "PS:126-126"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L28–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。用单位区间的积分公式先证明非负性、正性和单调性。只迭代两次得到 u²ρ(u/2)≤16，已足够作分段求和，不依赖阶乘衰减的外部引用。",
+    "examples": [
+      "Small.dickman_two"
+    ],
+    "test": "取 u=4，ρ(2)=1−log 2，验证取值严格正且 16ρ(2)<16。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.axis_prime",
+    "refs": [
+      "PS:7-27"
+    ],
+    "comparison": "原文对固定底数的计数取 b=5。对 p∤5，项目中的最终周期严格等于 ZMod p 上的乘法阶。把 y=n+5 代入计数定义得到与原引理逐素数相同的光滑条件。",
+    "examples": [
+      "Small.ps_seven",
+      "Small.orders7"
+    ],
+    "test": "x=7、y=5 时，7 被计入，5 被排除，阶 6 是 5-smooth。原范围和 A=2 的单点估计均在 Lean 检查。此例不证明统一常数的存在。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.mem_ps",
+    "refs": [
+      "PS:7-27"
+    ],
+    "comparison": "原文对固定底数的计数取 b=5。对 p∤5，项目中的最终周期严格等于 ZMod p 上的乘法阶。把 y=n+5 代入计数定义得到与原引理逐素数相同的光滑条件。",
+    "examples": [
+      "Small.ps_seven",
+      "Small.orders7"
+    ],
+    "test": "x=7、y=5 时，7 被计入，5 被排除，阶 6 是 5-smooth。原范围和 A=2 的单点估计均在 Lean 检查。此例不证明统一常数的存在。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.pi_upper",
+    "refs": [
+      "PS:11-24",
+      "PS:117-126"
+    ],
+    "comparison": "由 Mathlib 的 Chebyshev.pi_le_log4_mul_div 和 Dickman 衰减给出 π(x)≤8x/log x 及原主项 ≤256x log y/(log x)²。此处还未用 PS02。",
+    "examples": [
+      "Small.ps_seven"
+    ],
+    "test": "x=7、y=5 时直接检查下端、非空计数、A=2 的局部上界和主项的上界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.psMain_upper",
+    "refs": [
+      "PS:11-24",
+      "PS:117-126"
+    ],
+    "comparison": "由 Mathlib 的 Chebyshev.pi_le_log4_mul_div 和 Dickman 衰减给出 π(x)≤8x/log x 及原主项 ≤256x log y/(log x)²。此处还未用 PS02。",
+    "examples": [
+      "Small.ps_seven"
+    ],
+    "test": "x=7、y=5 时直接检查下端、非空计数、A=2 的局部上界和主项的上界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.ps_range",
+    "refs": [
+      "PS:102-126"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L14–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。L=log y，L≥exp(10)。单位 log 区间的末端可能比 log X₀ 大 1，也证明了这个放大后的范围。用 ρ 的二次衰减代替因子更小的阶乘衰减，每段对上界的贡献由 768A·(L/(L+k)−L/(L+k+1)) 控制。上端求和 ≤768A，不要求换序或极限。",
+    "examples": [
+      "Small.band7",
+      "Small.ps_seven"
+    ],
+    "test": "用 L=exp 10、z=L+1 检验范围；另用 y=5、p=7 检验首段归类和 A=2 下单段的实际不等式。后者不要求大参数，未把它用于统一范围。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.ps_near",
+    "refs": [
+      "PS:102-126"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L14–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。L=log y，L≥exp(10)。单位 log 区间的末端可能比 log X₀ 大 1，也证明了这个放大后的范围。用 ρ 的二次衰减代替因子更小的阶乘衰减，每段对上界的贡献由 768A·(L/(L+k)−L/(L+k+1)) 控制。上端求和 ≤768A，不要求换序或极限。",
+    "examples": [
+      "Small.band7",
+      "Small.ps_seven"
+    ],
+    "test": "用 L=exp 10、z=L+1 检验范围；另用 y=5、p=7 检验首段归类和 A=2 下单段的实际不等式。后者不要求大参数，未把它用于统一范围。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.prime_count_product",
+    "refs": [
+      "PS:88-100"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L4–13（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。有限素数集上由 ∑log p≤t log 5 得个数≤3t。p≤t² 时注入 j=(p−1)/t∈[1,t]，其余直接用个数界，总和≤(4+log t)/t。t=1 也覆盖。",
+    "examples": [
+      "Small.exact31",
+      "Small.orders7"
+    ],
+    "test": "p=31 的阶为 3，检验大于 t² 的分支。p=7 的阶为 6，落在较小分支。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.exact_reciprocals",
+    "refs": [
+      "PS:88-100"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L4–13（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。有限素数集上由 ∑log p≤t log 5 得个数≤3t。p≤t² 时注入 j=(p−1)/t∈[1,t]，其余直接用个数界，总和≤(4+log t)/t。t=1 也覆盖。",
+    "examples": [
+      "Small.exact31",
+      "Small.orders7"
+    ],
+    "test": "p=31 的阶为 3，检验大于 t² 的分支。p=7 的阶为 6，落在较小分支。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.far_low",
+    "refs": [
+      "PS:128-136"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L33–43（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。所有小阶素数均整除 ∏_{j≤T}(5ʲ−1)，T=⌊√X₀⌋。用乘积≤5^(T²) 和 log p≥log 2 得常数 3。较原文的 1/log X₀ 弱，足够一致有界。",
+    "examples": [
+      "Small.far31",
+      "Small.far5"
+    ],
+    "test": "z=log 3、p=31，严格大于 exp(2z)=9，阶刚好等于 exp z，实际参与小阶和。同取 y=5 再验证 829、1171 都超过实际截断，阶 9 和 45 分处两侧。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.prime_log",
+    "refs": [
+      "PS:144-154"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L51–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。用 Legendre 阶乘赋值和 y!≤yʸ 得 ∑_{p≤y} log p/p≤2log y。用有限除数和、剥去一个素因子后的单射和对数矩控制，代替 Euler 乘积微分。ε=1/(2L)，对任意有限子集不漏素数幂。",
+    "examples": [
+      "Small.order257",
+      "Small.far257",
+      "Small.tilt45"
+    ],
+    "test": "256=2⁸，y=5 时有实际光滑阶 256，验证 p=257 的大阶段和其阈值。对 N=45 的全部除数，验证两个素因子均 ≤5、加权质量严格超过 1 以及三项估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.tilt_log_le",
+    "refs": [
+      "PS:144-154"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L51–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。用 Legendre 阶乘赋值和 y!≤yʸ 得 ∑_{p≤y} log p/p≤2log y。用有限除数和、剥去一个素因子后的单射和对数矩控制，代替 Euler 乘积微分。ε=1/(2L)，对任意有限子集不漏素数幂。",
+    "examples": [
+      "Small.order257",
+      "Small.far257",
+      "Small.tilt45"
+    ],
+    "test": "256=2⁸，y=5 时有实际光滑阶 256，验证 p=257 的大阶段和其阈值。对 N=45 的全部除数，验证两个素因子均 ≤5、加权质量严格超过 1 以及三项估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.mass_bound",
+    "refs": [
+      "PS:144-154"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L51–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。用 Legendre 阶乘赋值和 y!≤yʸ 得 ∑_{p≤y} log p/p≤2log y。用有限除数和、剥去一个素因子后的单射和对数矩控制，代替 Euler 乘积微分。ε=1/(2L)，对任意有限子集不漏素数幂。",
+    "examples": [
+      "Small.order257",
+      "Small.far257",
+      "Small.tilt45"
+    ],
+    "test": "256=2⁸，y=5 时有实际光滑阶 256，验证 p=257 的大阶段和其阈值。对 N=45 的全部除数，验证两个素因子均 ≤5、加权质量严格超过 1 以及三项估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.smooth_rankin",
+    "refs": [
+      "PS:138-163"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L44–78（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。有限阶集合嵌入其乘积的除数集，保留所有重数。t>exp(4L log L) 时 exp(log t/(2L))≥L²。取原文一半的指数，只得到常数量级，仍得统一常数 3648 exp(28)。",
+    "examples": [
+      "Small.far257",
+      "Small.far5"
+    ],
+    "test": "取 p=257，乘法阶为 256。验证 log 5 的界以及大阶阈值的严格不等式，代入非空单元素集合。同取 y=5 再验证 829、1171 都超过实际截断，阶 9 和 45 分处两侧。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.far_high",
+    "refs": [
+      "PS:138-163"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L44–78（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。有限阶集合嵌入其乘积的除数集，保留所有重数。t>exp(4L log L) 时 exp(log t/(2L))≥L²。取原文一半的指数，只得到常数量级，仍得统一常数 3648 exp(28)。",
+    "examples": [
+      "Small.far257",
+      "Small.far5"
+    ],
+    "test": "取 p=257，乘法阶为 256。验证 log 5 的界以及大阶阈值的严格不等式，代入非空单元素集合。同取 y=5 再验证 829、1171 都超过实际截断，阶 9 和 45 分处两侧。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.primeTail_of_bound",
+    "refs": [
+      "PS:78-86",
+      "PS:102-117",
+      "PS:154-163"
+    ],
+    "comparison": "[原文 PDF 第 8 页 L56–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。对底数 5 和整数 y=n+5 证明所有有限子和统一有界。B 由 witnessB 给出。小 y 升至统一锚点，漏出的前缀以全部整数的调和和支付，覆盖了 PS 的未知起点 x₀。",
+    "examples": [
+      "Small.small_B",
+      "Small.ps_seven",
+      "Small.far31",
+      "Small.far257",
+      "Small.far5"
+    ],
+    "test": "A=2、x₀=7、y=5 时核对 {7,31,257} 全部成员及 B 的有限结论。另检验 PS 单点和两个非空阶分支。统一 PS02 仍为显式前提。同取 y=5 再验证 829、1171 都超过实际截断，阶 9 和 45 分处两侧。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.primeTail_of_PS02",
+    "refs": [
+      "PS:78-86",
+      "PS:102-117",
+      "PS:154-163"
+    ],
+    "comparison": "[原文 PDF 第 8 页 L56–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。对底数 5 和整数 y=n+5 证明所有有限子和统一有界。B 由 witnessB 给出。小 y 升至统一锚点，漏出的前缀以全部整数的调和和支付，覆盖了 PS 的未知起点 x₀。",
+    "examples": [
+      "Small.small_B",
+      "Small.ps_seven",
+      "Small.far31",
+      "Small.far257",
+      "Small.far5"
+    ],
+    "test": "A=2、x₀=7、y=5 时核对 {7,31,257} 全部成员及 B 的有限结论。另检验 PS 单点和两个非空阶分支。统一 PS02 仍为显式前提。同取 y=5 再验证 829、1171 都超过实际截断，阶 9 和 45 分处两侧。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.A2_of_PS02",
+    "refs": [
+      "A2:9-10",
+      "PS:7-27"
+    ],
+    "comparison": "[原文 PDF 第 12 页 L36–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12) 与 [原文 PDF 第 13 页 L31–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。在 PS02 条件下调用原有底数 5 的引理 8 接口。零集等式为 Haar 几乎处处等式，两方向都保留原 LP 的全称量词。未给出 LP 的无条件证明。",
+    "examples": [
+      "Small.ps_seven",
+      "Small.small_B",
+      "Small.frozen147",
+      "Small.profinite120"
+    ],
+    "test": "上游计数以 x=7、y=5 对照，尾和用实际 {7,31,257}，条件二阶矩取模 147，模 120 取实际投影和柱集质量。不能由有限例子断言统一的 PS02 假设。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.POS_iff_LP_of_PS02",
+    "refs": [
+      "A2:9-10",
+      "PS:7-27"
+    ],
+    "comparison": "[原文 PDF 第 12 页 L36–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12) 与 [原文 PDF 第 13 页 L31–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。在 PS02 条件下调用原有底数 5 的引理 8 接口。零集等式为 Haar 几乎处处等式，两方向都保留原 LP 的全称量词。未给出 LP 的无条件证明。",
+    "examples": [
+      "Small.ps_seven",
+      "Small.small_B",
+      "Small.frozen147",
+      "Small.profinite120"
+    ],
+    "test": "上游计数以 x=7、y=5 对照，尾和用实际 {7,31,257}，条件二阶矩取模 147，模 120 取实际投影和柱集质量。不能由有限例子断言统一的 PS02 假设。"
+  },
+  {
+    "goal": "F8",
+    "name": "Disk.tiles_volume",
+    "refs": [
+      "VR:28-28"
+    ],
+    "comparison": "[原文 PDF 第 18 页 L47–57（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)。按每个坐标的模 q 剩余类铺半开正方形。用 Complex.volume_preserving_equiv_real_prod 和圆盘面积，内球半径 max(0,√Y−2q)，外闭球半径 √Y+2q。对每个 Y≤2X，将格点数乘 q² 后的绝对误差 ≤π(4q√(2X)+4q²)。",
+    "examples": [
+      "Small.disk9"
+    ],
+    "test": "半径 3 的闭圆盘有 29 点，其中 (0,0) mod 3 的类恰有 5 点，包含四个边界点。"
+  },
+  {
+    "goal": "F8",
+    "name": "Disk.coset_error",
+    "refs": [
+      "VR:28-28"
+    ],
+    "comparison": "[原文 PDF 第 18 页 L47–57（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)。按每个坐标的模 q 剩余类铺半开正方形。用 Complex.volume_preserving_equiv_real_prod 和圆盘面积，内球半径 max(0,√Y−2q)，外闭球半径 √Y+2q。对每个 Y≤2X，将格点数乘 q² 后的绝对误差 ≤π(4q√(2X)+4q²)。",
+    "examples": [
+      "Small.disk9"
+    ],
+    "test": "半径 3 的闭圆盘有 29 点，其中 (0,0) mod 3 的类恰有 5 点，包含四个边界点。"
+  },
+  {
+    "goal": "F8",
+    "name": "Disk.prefix_cosets",
+    "refs": [
+      "VR:28-28"
+    ],
+    "comparison": "[原文 PDF 第 18 页 L45–57（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)。等式 (19) 的带常数版。先按 m 分组再按两个坐标分组，允许的格点类数严格等于 qβ_q(a)。整数 Y≥0，包含 m=0，误差与剩余类无关。",
+    "examples": [
+      "Small.disk9"
+    ],
+    "test": "q=3，a=1，Y=5 时 r₂(1)+r₂(4)=8。另检验 Y=0 的零剩余类值为 1。"
+  },
+  {
+    "goal": "F8",
+    "name": "Disk.prefix_bound",
+    "refs": [
+      "VR:28-28"
+    ],
+    "comparison": "[原文 PDF 第 18 页 L45–57（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)。等式 (19) 的带常数版。先按 m 分组再按两个坐标分组，允许的格点类数严格等于 qβ_q(a)。整数 Y≥0，包含 m=0，误差与剩余类无关。",
+    "examples": [
+      "Small.disk9"
+    ],
+    "test": "q=3，a=1，Y=5 时 r₂(1)+r₂(4)=8。另检验 Y=0 的零剩余类值为 1。"
+  },
+  {
+    "goal": "F8",
+    "name": "Window.domain_bounds",
+    "refs": [
+      "VR:29-29"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L23–37（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19) 与 [原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。内矩形的两边分别选为 max(0,⌊log_b(2X)⌋−2)，b=3、5。外矩形各延长 3，所有 n∈[X,2X] 的 domain 夹在其间。内层平移 2s≤X。外层点数至多 9(L₅+3)，内层至少 L₅²。",
+    "examples": [
+      "Small.rect125"
+    ],
+    "test": "X=125，内层 3 个点，外层多 21 个点，对闭窗口中的每一个 n 检查两侧包含。"
+  },
+  {
+    "goal": "F8",
+    "name": "Window.strip_ratio",
+    "refs": [
+      "VR:29-29"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L23–37（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19) 与 [原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。内矩形的两边分别选为 max(0,⌊log_b(2X)⌋−2)，b=3、5。外矩形各延长 3，所有 n∈[X,2X] 的 domain 夹在其间。内层平移 2s≤X。外层点数至多 9(L₅+3)，内层至少 L₅²。",
+    "examples": [
+      "Small.rect125"
+    ],
+    "test": "X=125，内层 3 个点，外层多 21 个点，对闭窗口中的每一个 n 检查两侧包含。"
+  },
+  {
+    "goal": "F8",
+    "name": "Window.short_shift",
+    "refs": [
+      "VR:29-29"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L23–37（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19) 与 [原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。内矩形的两边分别选为 max(0,⌊log_b(2X)⌋−2)，b=3、5。外矩形各延长 3，所有 n∈[X,2X] 的 domain 夹在其间。内层平移 2s≤X。外层点数至多 9(L₅+3)，内层至少 L₅²。",
+    "examples": [
+      "Small.rect125"
+    ],
+    "test": "X=125，内层 3 个点，外层多 21 个点，对闭窗口中的每一个 n 检查两侧包含。"
+  },
+  {
+    "goal": "F8",
+    "name": "Window.powers",
+    "refs": [
+      "VR:27-28"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L4–16（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。对固定 q，先去掉每个底数的有限前段，再在两个完整轴周期上作有限平均。同一底数的各个素幂分量用同一指数。这里只证极限，无需原文给的速率。",
+    "examples": [
+      "Small.rect125",
+      "Small.profinite120"
+    ],
+    "test": "取 q=3，3⁰=1 但 powerAt 3 3 0=0。检验真实前段和周期项有别。模 120 用原有的联合局部平均。"
+  },
+  {
+    "goal": "F8",
+    "name": "Window.shifts",
+    "refs": [
+      "VR:27-28"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L4–16（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。对固定 q，先去掉每个底数的有限前段，再在两个完整轴周期上作有限平均。同一底数的各个素幂分量用同一指数。这里只证极限，无需原文给的速率。",
+    "examples": [
+      "Small.rect125",
+      "Small.profinite120"
+    ],
+    "test": "取 q=3，3⁰=1 但 powerAt 3 3 0=0。检验真实前段和周期项有别。模 120 用原有的联合局部平均。"
+  },
+  {
+    "goal": "F8",
+    "name": "Window.first_box",
+    "refs": [
+      "VR:27-28"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L4–16（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。对固定 q，先去掉每个底数的有限前段，再在两个完整轴周期上作有限平均。同一底数的各个素幂分量用同一指数。这里只证极限，无需原文给的速率。",
+    "examples": [
+      "Small.rect125",
+      "Small.profinite120"
+    ],
+    "test": "取 q=3，3⁰=1 但 powerAt 3 3 0=0。检验真实前段和周期项有别。模 120 用原有的联合局部平均。"
+  },
+  {
+    "goal": "F8",
+    "name": "Window.kernel_box",
+    "refs": [
+      "VR:27-28"
+    ],
+    "comparison": "[原文 PDF 第 17 页 L58–65（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17) 与 [原文 PDF 第 18 页 L9–15（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)。对两个指数对的乘积经验分布使用相同极限定理，并结合 V (16)。只在固定 q 下使用。",
+    "examples": [
+      "Small.profinite120",
+      "Small.window120"
+    ],
+    "test": "模 120 代入已有局部二阶矩和混合矩实例，所用指数在各个素幂分量中保持一致。"
+  },
+  {
+    "goal": "F8",
+    "name": "Window.prog_prefix",
+    "refs": [
+      "V:17-20",
+      "VR:28-28"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L4–19（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。对每个 s<X 取两个前缀 2X−s 和 X−s−1，主项长度为 X+1。分母保留 X，余下的单项至多 π。对所有内层平移统一成立。",
+    "examples": [
+      "Small.disk9",
+      "Small.first_three"
+    ],
+    "test": "同时检查两个前缀所用的格点定义，平移 4 在 n=3 时为 0，在 n=4 时计原点。X=2 时三类合起来计入三个 n。"
+  },
+  {
+    "goal": "F8",
+    "name": "Window.prog_error",
+    "refs": [
+      "V:17-20",
+      "VR:28-28"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L4–19（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。对每个 s<X 取两个前缀 2X−s 和 X−s−1，主项长度为 X+1。分母保留 X，余下的单项至多 π。对所有内层平移统一成立。",
+    "examples": [
+      "Small.disk9",
+      "Small.first_three"
+    ],
+    "test": "同时检查两个前缀所用的格点定义，平移 4 在 n=3 时为 0，在 n=4 时计原点。X=2 时三类合起来计入三个 n。"
+  },
+  {
+    "goal": "F8",
+    "name": "Window.boxFirst_limit",
+    "refs": [
+      "V:17-20",
+      "VR:28-28"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L4–19（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。对每个 s<X 取两个前缀 2X−s 和 X−s−1，主项长度为 X+1。分母保留 X，余下的单项至多 π。对所有内层平移统一成立。",
+    "examples": [
+      "Small.disk9",
+      "Small.first_three"
+    ],
+    "test": "同时检查两个前缀所用的格点定义，平移 4 在 n=3 时为 0，在 n=4 时计原点。X=2 时三类合起来计入三个 n。"
+  },
+  {
+    "goal": "F8",
+    "name": "Window.block_bounds",
+    "refs": [
+      "V:17-20",
+      "VR:28-29"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。对原 W 从逐点夹逼开始，再按非负权在剩余类上求和。外层平移即使大于 X，仍可由半径 √(2X) 的圆盘估计总贡献，故 G2 不调用平移相关或二阶矩。结论就是原定义 First，未改变 a、q 的量词。",
+    "examples": [
+      "Small.rect125",
+      "Small.first_three"
+    ],
+    "test": "q=3 时无条件给出整个 FirstAt W 3。X=2 的三类经验值为 2、5/4、1/2，既保留闭区间右端，也保留值为 1 的原点项。另在非空内矩形验证分母夹逼。"
+  },
+  {
+    "goal": "F8",
+    "name": "Window.first_sandwich",
+    "refs": [
+      "V:17-20",
+      "VR:28-29"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。对原 W 从逐点夹逼开始，再按非负权在剩余类上求和。外层平移即使大于 X，仍可由半径 √(2X) 的圆盘估计总贡献，故 G2 不调用平移相关或二阶矩。结论就是原定义 First，未改变 a、q 的量词。",
+    "examples": [
+      "Small.rect125",
+      "Small.first_three"
+    ],
+    "test": "q=3 时无条件给出整个 FirstAt W 3。X=2 的三类经验值为 2、5/4、1/2，既保留闭区间右端，也保留值为 1 的原点项。另在非空内矩形验证分母夹逼。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.first_W",
+    "refs": [
+      "V:17-20",
+      "VR:28-29"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。对原 W 从逐点夹逼开始，再按非负权在剩余类上求和。外层平移即使大于 X，仍可由半径 √(2X) 的圆盘估计总贡献，故 G2 不调用平移相关或二阶矩。结论就是原定义 First，未改变 a、q 的量词。",
+    "examples": [
+      "Small.rect125",
+      "Small.first_three"
+    ],
+    "test": "q=3 时无条件给出整个 FirstAt W 3。X=2 的三类经验值为 2、5/4、1/2，既保留闭区间右端，也保留值为 1 的原点项。另在非空内矩形验证分母夹逼。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.coeff_eq",
+    "refs": [
+      "VR:23-23"
+    ],
+    "comparison": "[原文 PDF 第 7 页 L13–23（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7) 及 [原文 PDF 第 7 页 L56–69（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7)。逐项把 σ(u)/u 换为正除数倒数和，u 为 m 的奇部。保留绝对值，分别检查 v₂=0 与 v₂≥1，得到主项 8κ₂(m)Σ_{d|m,2∤d}1/d。",
+    "examples": [
+      "Small.parity_factor"
+    ],
+    "test": "平移 1、2、4、8 的主系数为 8、4、10、13，奇平移 3 为 32/3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.kappa_bounds",
+    "refs": [
+      "VR:23-23"
+    ],
+    "comparison": "[原文 PDF 第 7 页 L13–23（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7) 及 [原文 PDF 第 7 页 L56–69（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7)。逐项把 σ(u)/u 换为正除数倒数和，u 为 m 的奇部。保留绝对值，分别检查 v₂=0 与 v₂≥1，得到主项 8κ₂(m)Σ_{d|m,2∤d}1/d。",
+    "examples": [
+      "Small.parity_factor"
+    ],
+    "test": "平移 1、2、4、8 的主系数为 8、4、10、13，奇平移 3 为 32/3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.branches_le",
+    "refs": [
+      "VR:23-23"
+    ],
+    "comparison": "[原文 PDF 第 7 页 L13–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7) 与 [原文 PDF 第 8 页 L4–15（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8)。使用 Theorem 1.1 可代入的 θ=7/64，保留四个区间和 m^{−ε}。第二支的 39/128 乘以 64/89 得 39/178。若 m≤x，由此上界 x^{71/96} 控制前三支。最后取 ε=1/96 得 x^{3/4}。",
+    "examples": [
+      "Small.correlation_one",
+      "Small.parity_factor"
+    ],
+    "test": "x=m=1，S=20，E=12，验证第一支边界及 A=16、ε=1/96 的单点不等式。附录另检验四个区间，均不把有限样本当作一致假设的证明。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.E3",
+    "refs": [
+      "VR:23-23"
+    ],
+    "comparison": "[原文 PDF 第 7 页 L13–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7) 与 [原文 PDF 第 8 页 L4–15（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8)。使用 Theorem 1.1 可代入的 θ=7/64，保留四个区间和 m^{−ε}。第二支的 39/128 乘以 64/89 得 39/178。若 m≤x，由此上界 x^{71/96} 控制前三支。最后取 ε=1/96 得 x^{3/4}。 书目见 [原文 PDF 第 62 页 L7–10（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=62)。",
+    "examples": [
+      "Small.correlation_one",
+      "Small.parity_factor"
+    ],
+    "test": "x=m=1，S=20，E=12，验证第一支边界及 A=16、ε=1/96 的单点不等式。附录另检验四个区间，均不把有限样本当作一致假设的证明。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.specialize",
+    "refs": [
+      "VR:23-23"
+    ],
+    "comparison": "[原文 PDF 第 7 页 L13–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7) 与 [原文 PDF 第 8 页 L4–15（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8)。使用 Theorem 1.1 可代入的 θ=7/64，保留四个区间和 m^{−ε}。第二支的 39/128 乘以 64/89 得 39/178。若 m≤x，由此上界 x^{71/96} 控制前三支。最后取 ε=1/96 得 x^{3/4}。",
+    "examples": [
+      "Small.correlation_one",
+      "Small.parity_factor"
+    ],
+    "test": "x=m=1，S=20，E=12，验证第一支边界及 A=16、ε=1/96 的单点不等式。附录另检验四个区间，均不把有限样本当作一致假设的证明。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.corr_prefix",
+    "refs": [
+      "VR:23-23",
+      "V:17-20"
+    ],
+    "comparison": "[原文 PDF 第 8 页 L19–47（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8)。对 0<t<s、2s≤X 的闭区间取 2X−s 和 X−s−1，均大于等于正差 m=s−t。按自然数距离统一两种排列。整项保留 (X+1)/X，不需另外估计主系数的最大值。余项为 2A(2X)^{3/4}/X。",
+    "examples": [
+      "Small.endpoints8"
+    ],
+    "test": "X=8，s=4，t=2。前缀为 S(3,2)=20、S(12,2)=52，两端误差为 8 和 4。两种次序的实际均值都是 4，减去含端点因子的主项为 −1/2。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.corr_identity",
+    "refs": [
+      "VR:23-23",
+      "V:17-20"
+    ],
+    "comparison": "[原文 PDF 第 8 页 L19–47（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8)。对 0<t<s、2s≤X 的闭区间取 2X−s 和 X−s−1，均大于等于正差 m=s−t。按自然数距离统一两种排列。整项保留 (X+1)/X，不需另外估计主系数的最大值。余项为 2A(2X)^{3/4}/X。",
+    "examples": [
+      "Small.endpoints8"
+    ],
+    "test": "X=8，s=4，t=2。前缀为 S(3,2)=20、S(12,2)=52，两端误差为 8 和 4。两种次序的实际均值都是 4，减去含端点因子的主项为 −1/2。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.corr_error_dist",
+    "refs": [
+      "VR:23-23",
+      "V:17-20"
+    ],
+    "comparison": "[原文 PDF 第 8 页 L19–47（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8)。对 0<t<s、2s≤X 的闭区间取 2X−s 和 X−s−1，均大于等于正差 m=s−t。按自然数距离统一两种排列。整项保留 (X+1)/X，不需另外估计主系数的最大值。余项为 2A(2X)^{3/4}/X。",
+    "examples": [
+      "Small.endpoints8"
+    ],
+    "test": "X=8，s=4，t=2。前缀为 S(3,2)=20、S(12,2)=52，两端误差为 8 和 4。两种次序的实际均值都是 4，减去含端点因子的主项为 −1/2。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.rem_limit",
+    "refs": [
+      "VR:23-23",
+      "V:17-20"
+    ],
+    "comparison": "[原文 PDF 第 8 页 L19–47（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8)。对 0<t<s、2s≤X 的闭区间取 2X−s 和 X−s−1，均大于等于正差 m=s−t。按自然数距离统一两种排列。整项保留 (X+1)/X，不需另外估计主系数的最大值。余项为 2A(2X)^{3/4}/X。",
+    "examples": [
+      "Small.endpoints8"
+    ],
+    "test": "X=8，s=4，t=2。前缀为 S(3,2)=20、S(12,2)=52，两端误差为 8 和 4。两种次序的实际均值都是 4，减去含端点因子的主项为 −1/2。"
+  },
+  {
+    "goal": "F8",
+    "name": "EqualNorm.cover_bound",
+    "refs": [
+      "VR:24-24"
+    ],
+    "comparison": "[原文 PDF 第 8 页 L50–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8) 与 [原文 PDF 第 10 页 L16–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=10)。只证需要的上界 1280Y(1+log(2Y))，含 m=0，未证主系数 4。两组等范数格点取差和与绝对值，得到 UA=VB、四个坐标 ≤2⌊√Y⌋。若 U≥V、U>0，写 U=du、V=dv 且 (u,v)=1，则 B=eu、A=ev。d,e≤H/u，求和得调和因子。单列 U=V=0，符号至多 16 种。",
+    "examples": [
+      "Small.twins5"
+    ],
+    "test": "Y=5 时等范数有序对恰 113 个，含 (0,0) 的自配对。另核验 X=2、平移 2 的闭窗口平方均值 33/2。"
+  },
+  {
+    "goal": "F8",
+    "name": "EqualNorm.diagonal",
+    "refs": [
+      "VR:24-24"
+    ],
+    "comparison": "[原文 PDF 第 8 页 L50–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8) 与 [原文 PDF 第 10 页 L16–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=10)。只证需要的上界 1280Y(1+log(2Y))，含 m=0，未证主系数 4。两组等范数格点取差和与绝对值，得到 UA=VB、四个坐标 ≤2⌊√Y⌋。若 U≥V、U>0，写 U=du、V=dv 且 (u,v)=1，则 B=eu、A=ev。d,e≤H/u，求和得调和因子。单列 U=V=0，符号至多 16 种。",
+    "examples": [
+      "Small.twins5"
+    ],
+    "test": "Y=5 时等范数有序对恰 113 个，含 (0,0) 的自配对。另核验 X=2、平移 2 的闭窗口平方均值 33/2。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.corr_le",
+    "refs": [
+      "VR:29-29"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L23–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。对任意两个非负平移用 2ab≤a²+b² 归约到上个估计。非正残差恰分开 0 和负值。将外层点对全部展开，上界为 1296D/L₅，已控制权重的均方。",
+    "examples": [
+      "Small.strip64",
+      "Small.twins5"
+    ],
+    "test": "X=64，(4,0) 在外层，n=82 恰好计入原点。外层的均方严格正，且服从本文估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.strip_limit",
+    "refs": [
+      "VR:29-29"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L23–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。对任意两个非负平移用 2ab≤a²+b² 归约到上个估计。非正残差恰分开 0 和负值。将外层点对全部展开，上界为 1296D/L₅，已控制权重的均方。",
+    "examples": [
+      "Small.strip64",
+      "Small.twins5"
+    ],
+    "test": "X=64，(4,0) 在外层，n=82 恰好计入原点。外层的均方严格正，且服从本文估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.reconstruct_eq",
+    "refs": [
+      "VR:24-24"
+    ],
+    "comparison": "[原文 PDF 第 10 页 L31–52（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=10) 与 [原文 PDF 第 17 页 L43–48（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)。包括所有数值相等而指数不相等的平移。用 3、5 处的赋值重建低指数，在原矩形的三个像上计数，得 ≤3M，亦适用于空矩形。乘以均方界后按 M² 归一，≤3D/L₅。",
+    "examples": [
+      "Small.tie28",
+      "Small.twins5"
+    ],
+    "test": "3¹+5²=3³+5⁰=28，两种次序均被计入。X=1563 的 5×3 矩形有 15 对相同指数，实际数值相等共 17 对。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.tie_count",
+    "refs": [
+      "VR:24-24"
+    ],
+    "comparison": "[原文 PDF 第 10 页 L31–52（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=10) 与 [原文 PDF 第 17 页 L43–48（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)。包括所有数值相等而指数不相等的平移。用 3、5 处的赋值重建低指数，在原矩形的三个像上计数，得 ≤3M，亦适用于空矩形。乘以均方界后按 M² 归一，≤3D/L₅。",
+    "examples": [
+      "Small.tie28",
+      "Small.twins5"
+    ],
+    "test": "3¹+5²=3³+5⁰=28，两种次序均被计入。X=1563 的 5×3 矩形有 15 对相同指数，实际数值相等共 17 对。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.tieMass_limit",
+    "refs": [
+      "VR:24-24"
+    ],
+    "comparison": "[原文 PDF 第 10 页 L31–52（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=10) 与 [原文 PDF 第 17 页 L43–48（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)。包括所有数值相等而指数不相等的平移。用 3、5 处的赋值重建低指数，在原矩形的三个像上计数，得 ≤3M，亦适用于空矩形。乘以均方界后按 M² 归一，≤3D/L₅。",
+    "examples": [
+      "Small.tie28",
+      "Small.twins5"
+    ],
+    "test": "3¹+5²=3³+5⁰=28，两种次序均被计入。X=1563 的 5×3 矩形有 15 对相同指数，实际数值相等共 17 对。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.period_of_pow_eq",
+    "refs": [
+      "VR:25-26"
+    ],
+    "comparison": "[原文 PDF 第 12 页 L61–71（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 和 [原文 PDF 第 13 页 L4–10（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=13)。矩形内对有序对平均。对碰撞等式两边同乘 5^D，再用 period_iff 和加法消去。每个纤维按 j ÷ axis D 5 注入一段整数，保留 t=0 和所有含 5 的模数。",
+    "examples": [
+      "Small.row120"
+    ],
+    "test": "D=120 的周期为 2，前九项中 4 个命中，j=0 不命中。在 X=7813 的矩形上代入得上界 3/4。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.row_card",
+    "refs": [
+      "VR:25-26"
+    ],
+    "comparison": "[原文 PDF 第 12 页 L61–71（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 和 [原文 PDF 第 13 页 L4–10（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=13)。矩形内对有序对平均。对碰撞等式两边同乘 5^D，再用 period_iff 和加法消去。每个纤维按 j ÷ axis D 5 注入一段整数，保留 t=0 和所有含 5 的模数。",
+    "examples": [
+      "Small.row120"
+    ],
+    "test": "D=120 的周期为 2，前九项中 4 个命中，j=0 不命中。在 X=7813 的矩形上代入得上界 3/4。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.congruence_mean",
+    "refs": [
+      "VR:25-26"
+    ],
+    "comparison": "[原文 PDF 第 12 页 L61–71（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 和 [原文 PDF 第 13 页 L4–10（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=13)。矩形内对有序对平均。对碰撞等式两边同乘 5^D，再用 period_iff 和加法消去。每个纤维按 j ÷ axis D 5 注入一段整数，保留 t=0 和所有含 5 的模数。",
+    "examples": [
+      "Small.row120"
+    ],
+    "test": "D=120 的周期为 2，前九项中 4 个命中，j=0 不命中。在 X=7813 的矩形上代入得上界 3/4。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.prime_budget",
+    "refs": [
+      "VR:25-26"
+    ],
+    "comparison": "[原文 PDF 第 12 页 L4–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 以及 [原文 PDF 第 13 页 L29–45（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=13)。形式化复用已有的对数矩上界，令 k=L₅。对 m≤2X 有 Σ_{p|m}(log p)/p ≤ b=2 log k+4 log 5，前半用 prime_log，后半用 log m/k。对 D>exp(√k)，用 log D≥√k 和 log_weight 得右端 2(10+8b)b/√k→0。m=0 的正除数表按 Mathlib 约定为空。",
+    "examples": [
+      "Small.split30"
+    ],
+    "test": "X=7813、k=4，exp(2) 严格介于 5 和 15 之间。以 15|30 检验大除数界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.large_divisors",
+    "refs": [
+      "VR:25-26"
+    ],
+    "comparison": "[原文 PDF 第 12 页 L4–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 以及 [原文 PDF 第 13 页 L29–45（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=13)。形式化复用已有的对数矩上界，令 k=L₅。对 m≤2X 有 Σ_{p|m}(log p)/p ≤ b=2 log k+4 log 5，前半用 prime_log，后半用 log m/k。对 D>exp(√k)，用 log D≥√k 和 log_weight 得右端 2(10+8b)b/√k→0。m=0 的正除数表按 Mathlib 约定为空。",
+    "examples": [
+      "Small.split30"
+    ],
+    "test": "X=7813、k=4，exp(2) 严格介于 5 和 15 之间。以 15|30 检验大除数界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.largeErr_limit",
+    "refs": [
+      "VR:25-26"
+    ],
+    "comparison": "[原文 PDF 第 12 页 L4–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 以及 [原文 PDF 第 13 页 L29–45（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=13)。形式化复用已有的对数矩上界，令 k=L₅。对 m≤2X 有 Σ_{p|m}(log p)/p ≤ b=2 log k+4 log 5，前半用 prime_log，后半用 log m/k。对 D>exp(√k)，用 log D≥√k 和 log_weight 得右端 2(10+8b)b/√k→0。m=0 的正除数表按 Mathlib 约定为空。",
+    "examples": [
+      "Small.split30"
+    ],
+    "test": "X=7813、k=4，exp(2) 严格介于 5 和 15 之间。以 15|30 检验大除数界。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.middle_bound",
+    "refs": [
+      "VR:25-26"
+    ],
+    "comparison": "[原文 PDF 第 13 页 L12–45（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=13)。仅需正奇除数，按正文排除零差，其 tailMass 取零。截断点 exp(√k) 以下的余项为 (1+√k)/k，不用依赖 δ 的除数估计。固定 Y 后先令 X 增大，所得上界只剩 ∑_{d>Y} term5 d，再用已有 summable5。结论给出按此顺序选 Y 与 X 的 ε 形式。",
+    "examples": [
+      "Small.split30",
+      "Small.row120"
+    ],
+    "test": "X=7813 内平移 32 与 2 的差为 30。Y=2 的尾恰为 3/5，3 和 5 在中段，15 在大段，整个矩形的尾均值严格为正且满足估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.tail_bound",
+    "refs": [
+      "VR:25-26"
+    ],
+    "comparison": "[原文 PDF 第 13 页 L12–45（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=13)。仅需正奇除数，按正文排除零差，其 tailMass 取零。截断点 exp(√k) 以下的余项为 (1+√k)/k，不用依赖 δ 的除数估计。固定 Y 后先令 X 增大，所得上界只剩 ∑_{d>Y} term5 d，再用已有 summable5。结论给出按此顺序选 Y 与 X 的 ε 形式。",
+    "examples": [
+      "Small.split30",
+      "Small.row120"
+    ],
+    "test": "X=7813 内平移 32 与 2 的差为 30。Y=2 的尾恰为 3/5，3 和 5 在中段，15 在大段，整个矩形的尾均值严格为正且满足估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.tail_small",
+    "refs": [
+      "VR:25-26"
+    ],
+    "comparison": "[原文 PDF 第 13 页 L12–45（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=13)。仅需正奇除数，按正文排除零差，其 tailMass 取零。截断点 exp(√k) 以下的余项为 (1+√k)/k，不用依赖 δ 的除数估计。固定 Y 后先令 X 增大，所得上界只剩 ∑_{d>Y} term5 d，再用已有 summable5。结论给出按此顺序选 Y 与 X 的 ε 形式。",
+    "examples": [
+      "Small.split30",
+      "Small.row120"
+    ],
+    "test": "X=7813 内平移 32 与 2 的差为 30。Y=2 的尾恰为 3/5，3 和 5 在中段，15 在大段，整个矩形的尾均值严格为正且满足估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.linear_lower",
+    "refs": [
+      "VR:27-27"
+    ],
+    "comparison": "[原文 PDF 第 14 页 L20–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=14) 及 [原文 PDF 第 14 页 L53–65（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=14)。采用既有 kernel_identity 的平移线性化。若 r 为向量与模数的公因子且 2r|q，线性像含 2r，且都被 2r 整除。用商坐标注入 [0,q/(2r))，从均匀纤维得到 q·entry≥2r。只需证明下界。",
+    "examples": [
+      "Small.primitive12"
+    ],
+    "test": "模 12 向量 (2,0) 的 content 等于 2，差 4 的纤维给出 12·entry≥4。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.entry_lower",
+    "refs": [
+      "VR:27-27"
+    ],
+    "comparison": "[原文 PDF 第 14 页 L20–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=14) 及 [原文 PDF 第 14 页 L53–65（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=14)。采用既有 kernel_identity 的平移线性化。若 r 为向量与模数的公因子且 2r|q，线性像含 2r，且都被 2r 整除。用商坐标注入 [0,q/(2r))，从均匀纤维得到 q·entry≥2r。只需证明下界。",
+    "examples": [
+      "Small.primitive12"
+    ],
+    "test": "模 12 向量 (2,0) 的 content 等于 2，差 4 的纤维给出 12·entry≥4。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.sifted_sum",
+    "refs": [
+      "VR:27-27"
+    ],
+    "comparison": "[原文 PDF 第 15 页 L14–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15) 和 [原文 PDF 第 15 页 L46–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。对有限素数集 s 从 Basel 级数中逐个减去倍数，得到恰好 π²/6 乘有限积。额外筛掉 2 后保留 n=1 的一项，得到 8≤π²∏(1−p⁻²)。使用 Mathlib 的 hasSum_zeta_two。",
+    "examples": [
+      "Small.sieve23"
+    ],
+    "test": "去掉 2 和 3 的倍数后和为 π²/9，5 的项为 1/25，9 的项为 0。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.primitive_lower",
+    "refs": [
+      "VR:27-27"
+    ],
+    "comparison": "[原文 PDF 第 15 页 L14–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15) 和 [原文 PDF 第 15 页 L46–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。对有限素数集 s 从 Basel 级数中逐个减去倍数，得到恰好 π²/6 乘有限积。额外筛掉 2 后保留 n=1 的一项，得到 8≤π²∏(1−p⁻²)。使用 Mathlib 的 hasSum_zeta_two。",
+    "examples": [
+      "Small.sieve23"
+    ],
+    "test": "去掉 2 和 3 的倍数后和为 π²/9，5 的项为 1/25，9 的项为 0。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.cell_avg",
+    "refs": [
+      "VR:27-27"
+    ],
+    "comparison": "[原文 PDF 第 15 页 L4–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。在 2r|q 时指定两坐标除 r 后的奇偶性。对 p|(q/r) 逐个排除两坐标都被 rp 整除的情形，精确均值为 ∏(1−p⁻²)/(2r)²，积只取奇素数。非全偶类恰有 content=r，按 content 和奇偶性分组互不重计。每个允许类乘 π² 后至少贡献 4/r。",
+    "examples": [
+      "Small.primitive12",
+      "Small.prices12"
+    ],
+    "test": "模 12，r=2 时奇偶类含向量 (2,0)，密度 1/18，每类下界 2。差 4 时两组相加。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.cell_content",
+    "refs": [
+      "VR:27-27"
+    ],
+    "comparison": "[原文 PDF 第 15 页 L4–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。在 2r|q 时指定两坐标除 r 后的奇偶性。对 p|(q/r) 逐个排除两坐标都被 rp 整除的情形，精确均值为 ∏(1−p⁻²)/(2r)²，积只取奇素数。非全偶类恰有 content=r，按 content 和奇偶性分组互不重计。每个允许类乘 π² 后至少贡献 4/r。",
+    "examples": [
+      "Small.primitive12",
+      "Small.prices12"
+    ],
+    "test": "模 12，r=2 时奇偶类含向量 (2,0)，密度 1/18，每类下界 2。差 4 时两组相加。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.cell_value",
+    "refs": [
+      "VR:27-27"
+    ],
+    "comparison": "[原文 PDF 第 15 页 L4–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。在 2r|q 时指定两坐标除 r 后的奇偶性。对 p|(q/r) 逐个排除两坐标都被 rp 整除的情形，精确均值为 ∏(1−p⁻²)/(2r)²，积只取奇素数。非全偶类恰有 content=r，按 content 和奇偶性分组互不重计。每个允许类乘 π² 后至少贡献 4/r。",
+    "examples": [
+      "Small.primitive12",
+      "Small.prices12"
+    ],
+    "test": "模 12，r=2 时奇偶类含向量 (2,0)，密度 1/18，每类下界 2。差 4 时两组相加。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.price_lower",
+    "refs": [
+      "VR:27-27"
+    ],
+    "comparison": "[原文 PDF 第 15 页 L4–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。在 2r|q 时指定两坐标除 r 后的奇偶性。对 p|(q/r) 逐个排除两坐标都被 rp 整除的情形，精确均值为 ∏(1−p⁻²)/(2r)²，积只取奇素数。非全偶类恰有 content=r，按 content 和奇偶性分组互不重计。每个允许类乘 π² 后至少贡献 4/r。",
+    "examples": [
+      "Small.primitive12",
+      "Small.prices12"
+    ],
+    "test": "模 12，r=2 时奇偶类含向量 (2,0)，密度 1/18，每类下界 2。差 4 时两组相加。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.sum_price",
+    "refs": [
+      "VR:27-27"
+    ],
+    "comparison": "[原文 PDF 第 15 页 L4–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。在 2r|q 时指定两坐标除 r 后的奇偶性。对 p|(q/r) 逐个排除两坐标都被 rp 整除的情形，精确均值为 ∏(1−p⁻²)/(2r)²，积只取奇素数。非全偶类恰有 content=r，按 content 和奇偶性分组互不重计。每个允许类乘 π² 后至少贡献 4/r。",
+    "examples": [
+      "Small.primitive12",
+      "Small.prices12"
+    ],
+    "test": "模 12，r=2 时奇偶类含向量 (2,0)，密度 1/18，每类下界 2。差 4 时两组相加。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.price_odd",
+    "refs": [
+      "VR:27-27"
+    ],
+    "comparison": "[原文 PDF 第 15 页 L29–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。奇 r|m 时，m 奇取一奇一偶两类，m 偶取两奇一类。偶 r 且 2r|m 时三个非全偶类都允许。分别给出 8/r、4/r、12/r，不要求有限核精确等于极限核。",
+    "examples": [
+      "Small.prices12"
+    ],
+    "test": "模 12，差 3 在 r=3 的下界是 8/3，差 4 在 r=1、2 的下界分别是 4 和 6。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.price_first",
+    "refs": [
+      "VR:27-27"
+    ],
+    "comparison": "[原文 PDF 第 15 页 L29–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。奇 r|m 时，m 奇取一奇一偶两类，m 偶取两奇一类。偶 r 且 2r|m 时三个非全偶类都允许。分别给出 8/r、4/r、12/r，不要求有限核精确等于极限核。",
+    "examples": [
+      "Small.prices12"
+    ],
+    "test": "模 12，差 3 在 r=3 的下界是 8/3，差 4 在 r=1、2 的下界分别是 4 和 6。"
+  },
+  {
+    "goal": "F8",
+    "name": "Quad.price_later",
+    "refs": [
+      "VR:27-27"
+    ],
+    "comparison": "[原文 PDF 第 15 页 L29–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。奇 r|m 时，m 奇取一奇一偶两类，m 偶取两奇一类。偶 r 且 2r|m 时三个非全偶类都允许。分别给出 8/r、4/r、12/r，不要求有限核精确等于极限核。",
+    "examples": [
+      "Small.prices12"
+    ],
+    "test": "模 12，差 3 在 r=3 的下界是 8/3，差 4 在 r=1、2 的下界分别是 4 和 6。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.even_sum",
+    "refs": [
+      "VR:27-27"
+    ],
+    "comparison": "[原文 PDF 第 15 页 L14–45（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。对奇 d|m，按 r=2^j d 分层。若 m 偶，取 k=min(a,v₂(m))，累加得到 (16−24/2^k)/d；奇数直接取 8/d。用 v₂ 恢复 j，注入后求和。有限层统一取下界 (8κ₂−24/2^a)/d。此处只需单向下界，常数 24 允许比文中双向收敛估计多损失末层。",
+    "examples": [
+      "Small.diff12",
+      "Small.compare12"
+    ],
+    "test": "差 12、a=4、d=3 时，各层价格之和至少 17/6。保留奇除数 1、3 后，模 96 的 π²K 至少 34/3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.price_sum",
+    "refs": [
+      "VR:27-27"
+    ],
+    "comparison": "[原文 PDF 第 15 页 L14–45（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。对奇 d|m，按 r=2^j d 分层。若 m 偶，取 k=min(a,v₂(m))，累加得到 (16−24/2^k)/d；奇数直接取 8/d。用 v₂ 恢复 j，注入后求和。有限层统一取下界 (8κ₂−24/2^a)/d。此处只需单向下界，常数 24 允许比文中双向收敛估计多损失末层。",
+    "examples": [
+      "Small.diff12",
+      "Small.compare12"
+    ],
+    "test": "差 12、a=4、d=3 时，各层价格之和至少 17/6。保留奇除数 1、3 后，模 96 的 π²K 至少 34/3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.kernel_head",
+    "refs": [
+      "VR:27-27"
+    ],
+    "comparison": "[原文 PDF 第 15 页 L14–45（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。对奇 d|m，按 r=2^j d 分层。若 m 偶，取 k=min(a,v₂(m))，累加得到 (16−24/2^k)/d；奇数直接取 8/d。用 v₂ 恢复 j，注入后求和。有限层统一取下界 (8κ₂−24/2^a)/d。此处只需单向下界，常数 24 允许比文中双向收敛估计多损失末层。",
+    "examples": [
+      "Small.diff12",
+      "Small.compare12"
+    ],
+    "test": "差 12、a=4、d=3 时，各层价格之和至少 17/6。保留奇除数 1、3 后，模 96 的 π²K 至少 34/3。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.loss_limit",
+    "refs": [
+      "VR:27-28"
+    ],
+    "comparison": "[原文 PDF 第 15 页 L43–65（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。选定 Y,a 并固定 q=2^a Y!。在整个有序指数对上保留联合律。对 m>0 有 coeff m≤π²Kq +16 tailMass Y m +24(1+log Y)/2^a。此界连同 kernel_box 足以求上极限，反向由混合矩得到，无需将各素数处的期望分解。",
+    "examples": [
+      "Small.diff12",
+      "Small.compare12"
+    ],
+    "test": "14 和 2 是实际平移。两种次序的差都取 12，κ₂=5/4，相关系数 40/3。用 Y=1,a=4 时还有 1/3 的奇除数尾和 3/2 的二进损失。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.compare_coeff",
+    "refs": [
+      "VR:27-28"
+    ],
+    "comparison": "[原文 PDF 第 15 页 L43–65（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。选定 Y,a 并固定 q=2^a Y!。在整个有序指数对上保留联合律。对 m>0 有 coeff m≤π²Kq +16 tailMass Y m +24(1+log Y)/2^a。此界连同 kernel_box 足以求上极限，反向由混合矩得到，无需将各素数处的期望分解。",
+    "examples": [
+      "Small.diff12",
+      "Small.compare12"
+    ],
+    "test": "14 和 2 是实际平移。两种次序的差都取 12，κ₂=5/4，相关系数 40/3。用 Y=1,a=4 时还有 1/3 的奇除数尾和 3/2 的二进损失。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.compare_gap",
+    "refs": [
+      "VR:27-28"
+    ],
+    "comparison": "[原文 PDF 第 15 页 L43–65（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。选定 Y,a 并固定 q=2^a Y!。在整个有序指数对上保留联合律。对 m>0 有 coeff m≤π²Kq +16 tailMass Y m +24(1+log Y)/2^a。此界连同 kernel_box 足以求上极限，反向由混合矩得到，无需将各素数处的期望分解。",
+    "examples": [
+      "Small.diff12",
+      "Small.compare12"
+    ],
+    "test": "14 和 2 是实际平移。两种次序的差都取 12，κ₂=5/4，相关系数 40/3。用 Y=1,a=4 时还有 1/3 的奇除数尾和 3/2 的二进损失。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.finiteMain_limit",
+    "refs": [
+      "VR:27-28"
+    ],
+    "comparison": "[原文 PDF 第 15 页 L43–65（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。选定 Y,a 并固定 q=2^a Y!。在整个有序指数对上保留联合律。对 m>0 有 coeff m≤π²Kq +16 tailMass Y m +24(1+log Y)/2^a。此界连同 kernel_box 足以求上极限，反向由混合矩得到，无需将各素数处的期望分解。",
+    "examples": [
+      "Small.diff12",
+      "Small.compare12"
+    ],
+    "test": "14 和 2 是实际平移。两种次序的差都取 12，κ₂=5/4，相关系数 40/3。用 Y=1,a=4 时还有 1/3 的奇除数尾和 3/2 的二进损失。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.main_bound",
+    "refs": [
+      "VR:26-28"
+    ],
+    "comparison": "[原文 PDF 第 17 页 L50–67（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17) 和 [原文 PDF 第 18 页 L4–24（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)。对零差显式置 coeff 0=0，先选 Y 使经验尾足够小，再选 a 使 loss 足够小，固定模数后让 X→∞。有限投影的二阶矩均不超过 C。此上界无条件。",
+    "examples": [
+      "Small.finite64",
+      "Small.mean64"
+    ],
+    "test": "X=64 时只有两种内平移，平均系数恰为 2。Y=1 时奇除数尾为零，a=5 的有限核均值至少 5/4。另核验 q=120 的实际收敛常数。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.second_le_C",
+    "refs": [
+      "VR:26-28"
+    ],
+    "comparison": "[原文 PDF 第 17 页 L50–67（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17) 和 [原文 PDF 第 18 页 L4–24（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)。对零差显式置 coeff 0=0，先选 Y 使经验尾足够小，再选 a 使 loss 足够小，固定模数后让 X→∞。有限投影的二阶矩均不超过 C。此上界无条件。",
+    "examples": [
+      "Small.finite64",
+      "Small.mean64"
+    ],
+    "test": "X=64 时只有两种内平移，平均系数恰为 2。Y=1 时奇除数尾为零，a=5 的有限核均值至少 5/4。另核验 q=120 的实际收敛常数。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.main_upper",
+    "refs": [
+      "VR:26-28"
+    ],
+    "comparison": "[原文 PDF 第 17 页 L50–67（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17) 和 [原文 PDF 第 18 页 L4–24（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)。对零差显式置 coeff 0=0，先选 Y 使经验尾足够小，再选 a 使 loss 足够小，固定模数后让 X→∞。有限投影的二阶矩均不超过 C。此上界无条件。",
+    "examples": [
+      "Small.finite64",
+      "Small.mean64"
+    ],
+    "test": "X=64 时只有两种内平移，平均系数恰为 2。Y=1 时奇除数尾为零，a=5 的有限核均值至少 5/4。另核验 q=120 的实际收敛常数。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.avg_error",
+    "refs": [
+      "VR:23-24"
+    ],
+    "comparison": "[原文 PDF 第 17 页 L35–55（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)。把闭窗口长度修正 scale=(X+1)/X 保留在主项上。全部不等平移平均误差由 rem 控制，等平移用 tieMass。前者只用 uniform A，它在 Corr.specialize 中从 Chamizo2022 推出。",
+    "examples": [
+      "Small.avg64",
+      "Small.mean64",
+      "Small.corr64_off"
+    ],
+    "test": "X=64 的 65 项逐项用有序带符号整数对计数，异平移均值为 13/4，主项修正后为 65/16，误差恰为 13/16。等平移均值贡献 15，原矩形均方 133/8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.moment_error",
+    "refs": [
+      "VR:23-24"
+    ],
+    "comparison": "[原文 PDF 第 17 页 L35–55（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)。把闭窗口长度修正 scale=(X+1)/X 保留在主项上。全部不等平移平均误差由 rem 控制，等平移用 tieMass。前者只用 uniform A，它在 Corr.specialize 中从 Chamizo2022 推出。",
+    "examples": [
+      "Small.avg64",
+      "Small.mean64",
+      "Small.corr64_off"
+    ],
+    "test": "X=64 的 65 项逐项用有序带符号整数对计数，异平移均值为 13/4，主项修正后为 65/16，误差恰为 13/16。等平移均值贡献 15，原矩形均方 133/8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.box_upper",
+    "refs": [
+      "VR:23-24"
+    ],
+    "comparison": "[原文 PDF 第 17 页 L35–55（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)。把闭窗口长度修正 scale=(X+1)/X 保留在主项上。全部不等平移平均误差由 rem 控制，等平移用 tieMass。前者只用 uniform A，它在 Corr.specialize 中从 Chamizo2022 推出。",
+    "examples": [
+      "Small.avg64",
+      "Small.mean64",
+      "Small.corr64_off"
+    ],
+    "test": "X=64 的 65 项逐项用有序带符号整数对计数，异平移均值为 13/4，主项修正后为 65/16，误差恰为 13/16。等平移均值贡献 15，原矩形均方 133/8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.weighted_bound",
+    "refs": [
+      "VR:29-29"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L23–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。逐点使用 W 的实际分母、W 非负与两块之和上界。平方时以 t=√L₅ 分配交叉项，边界项 ≤1296D(1+√L₅)/L₅。故任意 b>C 都是充分大窗口的严格上界。",
+    "examples": [
+      "Small.avg64",
+      "Small.strip64"
+    ],
+    "test": "X=64 时取 t=1，以 133/8 和严格为正的外层均方控制 W²。外层含恰好贡献 r₂(0) 的点。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.W_upper",
+    "refs": [
+      "VR:29-29"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L23–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。逐点使用 W 的实际分母、W 非负与两块之和上界。平方时以 t=√L₅ 分配交叉项，边界项 ≤1296D(1+√L₅)/L₅。故任意 b>C 都是充分大窗口的严格上界。",
+    "examples": [
+      "Small.avg64",
+      "Small.strip64"
+    ],
+    "test": "X=64 时取 t=1，以 133/8 和严格为正的外层均方控制 W²。外层含恰好贡献 r₂(0) 的点。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.mixed_lower",
+    "refs": [
+      "VR:28-28"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L4–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。由一阶矩、周期平方均值和平方非负先在固定模数上给出下界，再用 j! 上的二阶矩趋于 C。无外部前提。",
+    "examples": [
+      "Small.mixed2"
+    ],
+    "test": "W² 在 [2,4] 除以 2 的实测均值为 93/8。模 120 混合矩极限是 π²·107/96，故 energy 1>0 且 W² 的窗口均值最终严格超过 π²。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.W_lower",
+    "refs": [
+      "VR:28-28"
+    ],
+    "comparison": "[原文 PDF 第 19 页 L4–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。由一阶矩、周期平方均值和平方非负先在固定模数上给出下界，再用 j! 上的二阶矩趋于 C。无外部前提。",
+    "examples": [
+      "Small.mixed2"
+    ],
+    "test": "W² 在 [2,4] 除以 2 的实测均值为 93/8。模 120 混合矩极限是 π²·107/96，故 energy 1>0 且 W² 的窗口均值最终严格超过 π²。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.second_of_uniform",
+    "refs": [
+      "V:17-21",
+      "VR:23-29"
+    ],
+    "comparison": "[原文 PDF 第 17 页 L26–33（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)、[原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19) 和 [原文 PDF 第 30 页 L30–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。合并上下极限，得到项目原有的 Second，再用 I3_iff_second 与 V_by_moments。First 无条件，统一误差由 Chamizo2022 专门化，未使用 PS02、LP 或任何数值证书。",
+    "examples": [
+      "Small.avg64",
+      "Small.mixed2",
+      "Small.window120",
+      "Small.endpoints8"
+    ],
+    "test": "分别在闭窗口实际代入误差界、验证混合矩下界、以非恒定的模 120 profile 检验有限层误差极限，并用 X=8 交叉检查两个前缀。实例只验证相应有限假设，不把全称相关定理当作已证。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.second_of_Chamizo",
+    "refs": [
+      "V:17-21",
+      "VR:23-29"
+    ],
+    "comparison": "[原文 PDF 第 17 页 L26–33（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)、[原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19) 和 [原文 PDF 第 30 页 L30–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。合并上下极限，得到项目原有的 Second，再用 I3_iff_second 与 V_by_moments。First 无条件，统一误差由 Chamizo2022 专门化，未使用 PS02、LP 或任何数值证书。",
+    "examples": [
+      "Small.avg64",
+      "Small.mixed2",
+      "Small.window120",
+      "Small.endpoints8"
+    ],
+    "test": "分别在闭窗口实际代入误差界、验证混合矩下界、以非恒定的模 120 profile 检验有限层误差极限，并用 X=8 交叉检查两个前缀。实例只验证相应有限假设，不把全称相关定理当作已证。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.I3_of_Chamizo",
+    "refs": [
+      "V:17-21",
+      "VR:23-29"
+    ],
+    "comparison": "[原文 PDF 第 17 页 L26–33（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)、[原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19) 和 [原文 PDF 第 30 页 L30–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。合并上下极限，得到项目原有的 Second，再用 I3_iff_second 与 V_by_moments。First 无条件，统一误差由 Chamizo2022 专门化，未使用 PS02、LP 或任何数值证书。",
+    "examples": [
+      "Small.avg64",
+      "Small.mixed2",
+      "Small.window120",
+      "Small.endpoints8"
+    ],
+    "test": "分别在闭窗口实际代入误差界、验证混合矩下界、以非恒定的模 120 profile 检验有限层误差极限，并用 X=8 交叉检查两个前缀。实例只验证相应有限假设，不把全称相关定理当作已证。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.V_of_Chamizo",
+    "refs": [
+      "V:17-21",
+      "VR:23-29"
+    ],
+    "comparison": "[原文 PDF 第 17 页 L26–33（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)、[原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19) 和 [原文 PDF 第 30 页 L30–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。合并上下极限，得到项目原有的 Second，再用 I3_iff_second 与 V_by_moments。First 无条件，统一误差由 Chamizo2022 专门化，未使用 PS02、LP 或任何数值证书。",
+    "examples": [
+      "Small.avg64",
+      "Small.mixed2",
+      "Small.window120",
+      "Small.endpoints8"
+    ],
+    "test": "分别在闭窗口实际代入误差界、验证混合矩下界、以非恒定的模 120 profile 检验有限层误差极限，并用 X=8 交叉检查两个前缀。实例只验证相应有限假设，不把全称相关定理当作已证。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.inner_mixed",
+    "refs": [
+      "VR:28-29"
+    ],
+    "comparison": "[原文 PDF 第 17 页 L50–55（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)、[原文 PDF 第 18 页 L4–11（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 和 [原文 PDF 第 19 页 L23–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。V14 给出 (14) 右侧主项的极限，V15 给出内矩形均方极限。V21 以 W 与内矩形直接比较，得到均方差趋零，对应 (21) 和前面矩形替换的合并定性结论。没有声称 (21) 的定量速率。",
+    "examples": [
+      "Small.mean64",
+      "Small.avg64",
+      "Small.mixed2"
+    ],
+    "test": "分别核对 X=64 内层各项、完整 W 的带权比较和非零混合矩，保留分母 X。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.inner_lower",
+    "refs": [
+      "VR:28-29"
+    ],
+    "comparison": "[原文 PDF 第 17 页 L50–55（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)、[原文 PDF 第 18 页 L4–11（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 和 [原文 PDF 第 19 页 L23–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。V14 给出 (14) 右侧主项的极限，V15 给出内矩形均方极限。V21 以 W 与内矩形直接比较，得到均方差趋零，对应 (21) 和前面矩形替换的合并定性结论。没有声称 (21) 的定量速率。",
+    "examples": [
+      "Small.mean64",
+      "Small.avg64",
+      "Small.mixed2"
+    ],
+    "test": "分别核对 X=64 内层各项、完整 W 的带权比较和非零混合矩，保留分母 X。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.V14",
+    "refs": [
+      "VR:28-29"
+    ],
+    "comparison": "[原文 PDF 第 17 页 L50–55（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)、[原文 PDF 第 18 页 L4–11（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 和 [原文 PDF 第 19 页 L23–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。V14 给出 (14) 右侧主项的极限，V15 给出内矩形均方极限。V21 以 W 与内矩形直接比较，得到均方差趋零，对应 (21) 和前面矩形替换的合并定性结论。没有声称 (21) 的定量速率。",
+    "examples": [
+      "Small.mean64",
+      "Small.avg64",
+      "Small.mixed2"
+    ],
+    "test": "分别核对 X=64 内层各项、完整 W 的带权比较和非零混合矩，保留分母 X。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.V15",
+    "refs": [
+      "VR:28-29"
+    ],
+    "comparison": "[原文 PDF 第 17 页 L50–55（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)、[原文 PDF 第 18 页 L4–11（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 和 [原文 PDF 第 19 页 L23–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。V14 给出 (14) 右侧主项的极限，V15 给出内矩形均方极限。V21 以 W 与内矩形直接比较，得到均方差趋零，对应 (21) 和前面矩形替换的合并定性结论。没有声称 (21) 的定量速率。",
+    "examples": [
+      "Small.mean64",
+      "Small.avg64",
+      "Small.mixed2"
+    ],
+    "test": "分别核对 X=64 内层各项、完整 W 的带权比较和非零混合矩，保留分母 X。"
+  },
+  {
+    "goal": "F8",
+    "name": "Corr.V21",
+    "refs": [
+      "VR:28-29"
+    ],
+    "comparison": "[原文 PDF 第 17 页 L50–55（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)、[原文 PDF 第 18 页 L4–11（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 和 [原文 PDF 第 19 页 L23–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。V14 给出 (14) 右侧主项的极限，V15 给出内矩形均方极限。V21 以 W 与内矩形直接比较，得到均方差趋零，对应 (21) 和前面矩形替换的合并定性结论。没有声称 (21) 的定量速率。",
+    "examples": [
+      "Small.mean64",
+      "Small.avg64",
+      "Small.mixed2"
+    ],
+    "test": "分别核对 X=64 内层各项、完整 W 的带权比较和非零混合矩，保留分母 X。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.I4a_of_Chamizo",
+    "refs": [
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 30 页 L36–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。用 I3_of_Chamizo 与已有 I4a_difference。τ 和 q 均为固定参数，收敛时不移动门槛。",
+    "examples": [
+      "Small.threshold120",
+      "Small.mask_test",
+      "Small.mixed2"
+    ],
+    "test": "q=120、τ=7π/15 时小值集合的实测度为 1/30，second=107π²/96。另有非恒定的无条件有限型掩码例子和实际 W 的混合矩验证。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.density_zero_of_LP",
+    "refs": [
+      "A2:9-10",
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 30 页 L53–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。由 PS02 得到 POS↔LP，由 Chamizo2022 得到 V。按原项目 DensityZero 定义对 [1,N] 除以 N。",
+    "examples": [
+      "Small.finite_inputs",
+      "Small.profinite120",
+      "Small.sparse_window"
+    ],
+    "test": "联检两个有限解析样本与模 120 上的所有正值。实际初始段 [1,32] 例外率为零。另以非空稀疏集验证由窗口到前缀的转移。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.density_zero_of_NoCover",
+    "refs": [
+      "A2:9-10",
+      "V:17-21",
+      "P:46-54"
+    ],
+    "comparison": "[原文 PDF 第 30 页 L53–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。从 (N) 到 LP 仅用原已证正向蕴含，再应用上式。不使用单覆盖类的逆命题。",
+    "examples": [
+      "Small.finite_inputs",
+      "Small.restricted_tail",
+      "Small.panelQ",
+      "Small.rate32"
+    ],
+    "test": "原非空两素数面板的全部 parity 和 targets 通过 Avoids。另核对模 120 的 LP 截面和 [16,32] 中每个实际整数的表示。"
+  },
+  {
+    "goal": "F8",
+    "name": "Limit.density_zero",
+    "refs": [
+      "A2:9-10",
+      "V:17-21",
+      "D:458-460",
+      "T:46-54"
+    ],
+    "comparison": "[原文 PDF 第 30 页 L53–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。用 tail_implies_N 将 OldCertificate 和 TailCondition 转成 NoCover。除两项已声明的解析文献输入和这两项既有条件外无其他前提。没有在 Lean 中验算 10⁷ 数值证书。",
+    "examples": [
+      "Small.finite_inputs",
+      "Small.restricted_tail",
+      "Small.avg64",
+      "Small.sparse_window"
+    ],
+    "test": "PS 的 x=7、y=5，相关和的 x=m=1 和 X=64，原有面板阈值 7，实际 W 的初始段 [1,32]。有限例子不声称任何全称未证输入成立。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.ps_bounded",
+    "refs": [
+      "PS:54-57",
+      "PS:7-27"
+    ],
+    "comparison": "在 1<y≤x、log x / log y≤U 上，ρ 的正性及单调性给出 2/ρ(U/2) 的显式统一常数。U=4 时由 ρ(2)=1−log 2 取 7。无需根号条件，包含修正稿所需的整个有界参数区间。没有将固定 U 的常数用于无界 u。",
+    "examples": [
+      "Small.ps_endpoint",
+      "Small.ps_seven"
+    ],
+    "test": "x=exp(80)、y=exp(20) 有 u=4，满足原下端且 7 在计数集合中。另以 x=7、y=5 检验计数和常数 2。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.ps_four",
+    "refs": [
+      "PS:54-57",
+      "PS:7-27"
+    ],
+    "comparison": "在 1<y≤x、log x / log y≤U 上，ρ 的正性及单调性给出 2/ρ(U/2) 的显式统一常数。U=4 时由 ρ(2)=1−log 2 取 7。无需根号条件，包含修正稿所需的整个有界参数区间。没有将固定 U 的常数用于无界 u。",
+    "examples": [
+      "Small.ps_endpoint",
+      "Small.ps_seven"
+    ],
+    "test": "x=exp(80)、y=exp(20) 有 u=4，满足原下端且 7 在计数集合中。另以 x=7、y=5 检验计数和常数 2。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.Sieve.ramanujan_inner",
+    "refs": [
+      "PS:29-29"
+    ],
+    "comparison": "G5 的初等辅助步骤。使用 Selberg 上界筛的平方权，参照锁定的 Mathlib.NumberTheory.SelbergSieve 中的 lambdaSquared_mainSum_eq_diag_quad_form。对密度 1/d 从头用 Möbius 反演及 φ 的求和公式对角化。这里和以下筛法常数均由 Lean 直接证明，修正稿第 29 行给出所需应用，并无这些常数。",
+    "examples": [
+      "Small.diagonal35"
+    ],
+    "test": "r=3 时，s=5 和 s=3 的未归一化二次型分别为 0 和 2。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.Sieve.weight_main",
+    "refs": [
+      "PS:29-29"
+    ],
+    "comparison": "G5 的初等辅助步骤。使用 Selberg 上界筛的平方权，参照锁定的 Mathlib.NumberTheory.SelbergSieve 中的 lambdaSquared_mainSum_eq_diag_quad_form。对密度 1/d 从头用 Möbius 反演及 φ 的求和公式对角化。这里和以下筛法常数均由 Lean 直接证明，修正稿第 29 行给出所需应用，并无这些常数。",
+    "examples": [
+      "Small.diagonal35"
+    ],
+    "test": "r=3 时，s=5 和 s=3 的未归一化二次型分别为 0 和 2。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.Sieve.discrepancy",
+    "refs": [
+      "PS:29-29"
+    ],
+    "comparison": "h 与 d 互素时，d∣1+hj 的计数和 N/d 相差至多 1。这里只计 j=0,…,N−1，包含零点。",
+    "examples": [
+      "Small.discrepancy15"
+    ],
+    "test": "h=4、d=15、N=13，恰有 j=11，绝对误差 2/15。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.Sieve.square_sum",
+    "refs": [
+      "PS:29-29"
+    ],
+    "comparison": "对 squarefree r≤z 且 p∤r 求和。用逐项绝对值和约数个数给出 z⁴ 的余项。去掉 p 的倍数，再以平方倒数和估计非 squarefree 项，得到 G≥log(z+1)/8。",
+    "examples": [
+      "Small.sieve13"
+    ],
+    "test": "p=2、z=6 留下 1、3、5，G=23/15。j<13 时，4j+1 是大于 6 的素数当且仅当 j=3、4、7、9、10。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.Sieve.sift_bound",
+    "refs": [
+      "PS:29-29"
+    ],
+    "comparison": "对 squarefree r≤z 且 p∤r 求和。用逐项绝对值和约数个数给出 z⁴ 的余项。去掉 p 的倍数，再以平方倒数和估计非 squarefree 项，得到 G≥log(z+1)/8。",
+    "examples": [
+      "Small.sieve13"
+    ],
+    "test": "p=2、z=6 留下 1、3、5，G=23/15。j<13 时，4j+1 是大于 6 的素数当且仅当 j=3、4、7、9、10。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.Sieve.levels_bound",
+    "refs": [
+      "PS:29-29"
+    ],
+    "comparison": "对 squarefree r≤z 且 p∤r 求和。用逐项绝对值和约数个数给出 z⁴ 的余项。去掉 p 的倍数，再以平方倒数和估计非 squarefree 项，得到 G≥log(z+1)/8。",
+    "examples": [
+      "Small.sieve13"
+    ],
+    "test": "p=2、z=6 留下 1、3、5，G=23/15。j<13 时，4j+1 是大于 6 的素数当且仅当 j=3、4、7、9、10。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.Sieve.sift_primes",
+    "refs": [
+      "PS:29-29"
+    ],
+    "comparison": "用于 p−1 的光滑因子计数。取 z=⌊x^(1/16)⌋，得到 Brun–Titchmarsh 上界所需的素数幂特例。对 1<x、ℓ 素、ℓ^k≤√x 的整段使用同一常数 264，也可对任意子集使用。",
+    "examples": [
+      "Small.bt4",
+      "Small.sieve13"
+    ],
+    "test": "x=49、ℓ^k=4，逐项检查完整集合 5、13、17、29、37、41，包括筛选时另计的小素数 5。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.Sieve.prime_progression",
+    "refs": [
+      "PS:29-29"
+    ],
+    "comparison": "用于 p−1 的光滑因子计数。取 z=⌊x^(1/16)⌋，得到 Brun–Titchmarsh 上界所需的素数幂特例。对 1<x、ℓ 素、ℓ^k≤√x 的整段使用同一常数 264，也可对任意子集使用。",
+    "examples": [
+      "Small.bt4",
+      "Small.sieve13"
+    ],
+    "test": "x=49、ℓ^k=4，逐项检查完整集合 5、13、17、29、37、41，包括筛选时另计的小素数 5。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.Sieve.valuation_cap",
+    "refs": [
+      "PS:29-29"
+    ],
+    "comparison": "d∣p−1，ℓ≤√x 为素数，K=⌊log_ℓ⌊√x⌋⌋。由 ℓ^(2(K+1))>x 得 vℓ(d)≤3 min(vℓ(d),K)。因此只需对 ℓ,…,ℓ^K 的等差数列求和，逐项套用 264 界，再用有限几何和 ≤2/ℓ。",
+    "examples": [
+      "Small.power17"
+    ],
+    "test": "x=p=17，d=16，ℓ=2 时 v₂(d)=4，K=2，只保留 2、4 两个幂。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.Sieve.valuation_charge",
+    "refs": [
+      "PS:29-29"
+    ],
+    "comparison": "d∣p−1，ℓ≤√x 为素数，K=⌊log_ℓ⌊√x⌋⌋。由 ℓ^(2(K+1))>x 得 vℓ(d)≤3 min(vℓ(d),K)。因此只需对 ℓ,…,ℓ^K 的等差数列求和，逐项套用 264 界，再用有限几何和 ≤2/ℓ。",
+    "examples": [
+      "Small.power17"
+    ],
+    "test": "x=p=17，d=16，ℓ=2 时 v₂(d)=4，K=2，只保留 2、4 两个幂。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.Sieve.total_occurrences",
+    "refs": [
+      "PS:29-29"
+    ],
+    "comparison": "d∣p−1，ℓ≤√x 为素数，K=⌊log_ℓ⌊√x⌋⌋。由 ℓ^(2(K+1))>x 得 vℓ(d)≤3 min(vℓ(d),K)。因此只需对 ℓ,…,ℓ^K 的等差数列求和，逐项套用 264 界，再用有限几何和 ≤2/ℓ。",
+    "examples": [
+      "Small.power17"
+    ],
+    "test": "x=p=17，d=16，ℓ=2 时 v₂(d)=4，K=2，只保留 2、4 两个幂。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.Sieve.smooth_log",
+    "refs": [
+      "PS:29-29",
+      "PS:11-24"
+    ],
+    "comparison": "对任意整值选择 d(p)∣p−1，利用乘积的对数展开、截断后的估计、∑_{ℓ≤y} log ℓ/ℓ≤2 log y 逐项求和。对 y≤√x 的光滑 d(p) 得 ∑ log d(p)≤3168 x log y/log x。此处是 (PS) 弱推论所需的初等步骤，无需假设原文中更强的渐近式。",
+    "examples": [
+      "Small.log17",
+      "Small.power17"
+    ],
+    "test": "x=17、y=2，集合内四个阶的对数和为 7 log 2。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.Sieve.log_moment",
+    "refs": [
+      "PS:29-29",
+      "PS:11-24"
+    ],
+    "comparison": "对任意整值选择 d(p)∣p−1，利用乘积的对数展开、截断后的估计、∑_{ℓ≤y} log ℓ/ℓ≤2 log y 逐项求和。对 y≤√x 的光滑 d(p) 得 ∑ log d(p)≤3168 x log y/log x。此处是 (PS) 弱推论所需的初等步骤，无需假设原文中更强的渐近式。",
+    "examples": [
+      "Small.log17",
+      "Small.power17"
+    ],
+    "test": "x=17、y=2，集合内四个阶的对数和为 7 log 2。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.small_orders",
+    "refs": [
+      "PS:29-29",
+      "PS:88-100"
+    ],
+    "comparison": "底数 5，截断在 ⌊x^(1/4)⌋。小阶的素数乘积整除 ∏(5^t−1)，个数≤3√x。大阶贡献至少 log x/4。分别给出 96 和 12672 的计数常数。",
+    "examples": [
+      "Small.cut17"
+    ],
+    "test": "⌊17^(1/4)⌋=2，p=2、3 的阶在下段，p=13、17 在上段。两个非空分支分别应用估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.small_charge",
+    "refs": [
+      "PS:29-29",
+      "PS:88-100"
+    ],
+    "comparison": "底数 5，截断在 ⌊x^(1/4)⌋。小阶的素数乘积整除 ∏(5^t−1)，个数≤3√x。大阶贡献至少 log x/4。分别给出 96 和 12672 的计数常数。",
+    "examples": [
+      "Small.cut17"
+    ],
+    "test": "⌊17^(1/4)⌋=2，p=2、3 的阶在下段，p=13、17 在上段。两个非空分支分别应用估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.large_charge",
+    "refs": [
+      "PS:29-29",
+      "PS:88-100"
+    ],
+    "comparison": "底数 5，截断在 ⌊x^(1/4)⌋。小阶的素数乘积整除 ∏(5^t−1)，个数≤3√x。大阶贡献至少 log x/4。分别给出 96 和 12672 的计数常数。",
+    "examples": [
+      "Small.cut17"
+    ],
+    "test": "⌊17^(1/4)⌋=2，p=2、3 的阶在下段，p=13、17 在上段。两个非空分支分别应用估计。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.weak_count",
+    "refs": [
+      "PS:7-29",
+      "PS:78-86"
+    ],
+    "comparison": "对 2≤y≤x 的全部实参数无条件证明 L₅(x,y)≤12800 x log y/(log x)²。y≤√x 时使用上述两段并以 ⌊y⌋ 计素数，y>√x 时直接用 Chebyshev 上界。只声称所需的弱界，未得到完整 Dickman 因子。",
+    "examples": [
+      "Small.ps17",
+      "Small.log17",
+      "Small.cut17"
+    ],
+    "test": "逐一验证 17 以内素数的阶并核对整集 {2,3,13,17} 及计数上界。这里 y=2 低于 (PS) 的原下端。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.weak_of_bound",
+    "refs": [
+      "PS:7-27"
+    ],
+    "comparison": "[原文 PDF 第 8 页 L56–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。在修正范围内保持 A 和 x₀，使用已证 psMain_upper。ρ 的二次衰减来自延迟方程，π(x)≤8x/log x 来自 Mathlib 的 Chebyshev 界。推出 H_PS 无额外输入。",
+    "examples": [
+      "Small.ps_seven",
+      "Small.weak_instance"
+    ],
+    "test": "在原范围内 x=7、y=5，核对含 ρ 与弱上界两侧，并另给出实际满足 WeakBound 的整组参数。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.H_PS_of_PS02",
+    "refs": [
+      "PS:7-27"
+    ],
+    "comparison": "[原文 PDF 第 8 页 L56–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。在修正范围内保持 A 和 x₀，使用已证 psMain_upper。ρ 的二次衰减来自延迟方程，π(x)≤8x/log x 来自 Mathlib 的 Chebyshev 界。推出 H_PS 无额外输入。",
+    "examples": [
+      "Small.ps_seven",
+      "Small.weak_instance"
+    ],
+    "test": "在原范围内 x=7、y=5，核对含 ρ 与弱上界两侧，并另给出实际满足 WeakBound 的整组参数。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.weak_near",
+    "refs": [
+      "PS:78-86",
+      "PS:102-126",
+      "PS:154-163",
+      "A2:9-10"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L14–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。将 (PS) 用到的一步单独抽出。只在修正范围内假设 WeakBound，保留 G1 的合法截断、Rankin 远端及小参数锚点。原有 PS02 版本由 weak_of_bound 得到，陈述不变。",
+    "examples": [
+      "Small.weak_instance",
+      "Small.band7",
+      "Small.far257",
+      "Small.support120"
+    ],
+    "test": "以真实 WeakBound 50 2 生成 PrimeTail (witnessB 50 2) 和 A2。另有合法外壳端点、远端及模 120 的例子。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.primeTail_of_weak",
+    "refs": [
+      "PS:78-86",
+      "PS:102-126",
+      "PS:154-163",
+      "A2:9-10"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L14–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。将 (PS) 用到的一步单独抽出。只在修正范围内假设 WeakBound，保留 G1 的合法截断、Rankin 远端及小参数锚点。原有 PS02 版本由 weak_of_bound 得到，陈述不变。",
+    "examples": [
+      "Small.weak_instance",
+      "Small.band7",
+      "Small.far257",
+      "Small.support120"
+    ],
+    "test": "以真实 WeakBound 50 2 生成 PrimeTail (witnessB 50 2) 和 A2。另有合法外壳端点、远端及模 120 的例子。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.primeTail_of_H_PS",
+    "refs": [
+      "PS:78-86",
+      "PS:102-126",
+      "PS:154-163",
+      "A2:9-10"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L14–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。将 (PS) 用到的一步单独抽出。只在修正范围内假设 WeakBound，保留 G1 的合法截断、Rankin 远端及小参数锚点。原有 PS02 版本由 weak_of_bound 得到，陈述不变。",
+    "examples": [
+      "Small.weak_instance",
+      "Small.band7",
+      "Small.far257",
+      "Small.support120"
+    ],
+    "test": "以真实 WeakBound 50 2 生成 PrimeTail (witnessB 50 2) 和 A2。另有合法外壳端点、远端及模 120 的例子。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.A2_of_H_PS",
+    "refs": [
+      "PS:78-86",
+      "PS:102-126",
+      "PS:154-163",
+      "A2:9-10"
+    ],
+    "comparison": "[原文 PDF 第 9 页 L14–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。将 (PS) 用到的一步单独抽出。只在修正范围内假设 WeakBound，保留 G1 的合法截断、Rankin 远端及小参数锚点。原有 PS02 版本由 weak_of_bound 得到，陈述不变。",
+    "examples": [
+      "Small.weak_instance",
+      "Small.band7",
+      "Small.far257",
+      "Small.support120"
+    ],
+    "test": "以真实 WeakBound 50 2 生成 PrimeTail (witnessB 50 2) 和 A2。另有合法外壳端点、远端及模 120 的例子。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.weak_bound",
+    "refs": [
+      "PS:7-29",
+      "PS:78-86"
+    ],
+    "comparison": "已证的全参数弱界给出 A=50、x₀=2。它只证明 H_PS。当 u 不受限时，这个上界没有给出完整 (PS) 的 Dickman 衰减。",
+    "examples": [
+      "Small.weak_instance",
+      "Small.log17"
+    ],
+    "test": "检查 x=7、y=5 及下端之外的 x=17、y=2。WeakBound 50 2 对正确的整个范围成立。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.H_PS_proved",
+    "refs": [
+      "PS:7-29",
+      "PS:78-86"
+    ],
+    "comparison": "已证的全参数弱界给出 A=50、x₀=2。它只证明 H_PS。当 u 不受限时，这个上界没有给出完整 (PS) 的 Dickman 衰减。",
+    "examples": [
+      "Small.weak_instance",
+      "Small.log17"
+    ],
+    "test": "检查 x=7、y=5 及下端之外的 x=17、y=2。WeakBound 50 2 对正确的整个范围成立。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.all_bands",
+    "refs": [
+      "PS:78-86",
+      "PS:119-126"
+    ],
+    "comparison": "[原文 PDF 第 8 页 L56–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。在 G5 独立证明的全参数界下，无须 X₀ 截断。对 y=n+5、L=log y，按 k=⌊log p−L⌋ 分组，每组至多 38400·(L/(L+k)−L/(L+k+1))。有限和望远镜给出原版 PrimeTail 38400。",
+    "examples": [
+      "Small.checked_tail",
+      "Small.cut17"
+    ],
+    "test": "p=7 落在第 0 段。对 y=5 的集合 {7,31,257}，倒数和精确为 9983/55769，直接套用无条件引理 8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.primeTail",
+    "refs": [
+      "PS:78-86",
+      "PS:119-126"
+    ],
+    "comparison": "[原文 PDF 第 8 页 L56–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。在 G5 独立证明的全参数界下，无须 X₀ 截断。对 y=n+5、L=log y，按 k=⌊log p−L⌋ 分组，每组至多 38400·(L/(L+k)−L/(L+k+1))。有限和望远镜给出原版 PrimeTail 38400。",
+    "examples": [
+      "Small.checked_tail",
+      "Small.cut17"
+    ],
+    "test": "p=7 落在第 0 段。对 y=5 的集合 {7,31,257}，倒数和精确为 9983/55769，直接套用无条件引理 8。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.A2_unconditional",
+    "refs": [
+      "A2:9-10",
+      "PS:78-86"
+    ],
+    "comparison": "[原文 PDF 第 12 页 L36–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12) 和 [原文 PDF 第 13 页 L31–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。沿原 T9 至 A2 的命题，不改收敛代表、零集或 Haar 测度。去掉光滑阶输入后得到无条件 A2、POS↔LP 和支撑集上两个方向的绝对连续性。没有断言 POS 或 LP。",
+    "examples": [
+      "Small.support120",
+      "Small.weak_instance",
+      "Small.checked_tail"
+    ],
+    "test": "模 120 的类 50 的 Haar 质量为 1/120，输出质量为 7/1800。类与支撑交集的 Haar 质量为正，此交集里的极限零点测度为 0。还检查该模数全部局部值为正。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.POS_iff_LP_unconditional",
+    "refs": [
+      "A2:9-10",
+      "PS:78-86"
+    ],
+    "comparison": "[原文 PDF 第 12 页 L36–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12) 和 [原文 PDF 第 13 页 L31–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。沿原 T9 至 A2 的命题，不改收敛代表、零集或 Haar 测度。去掉光滑阶输入后得到无条件 A2、POS↔LP 和支撑集上两个方向的绝对连续性。没有断言 POS 或 LP。",
+    "examples": [
+      "Small.support120",
+      "Small.weak_instance",
+      "Small.checked_tail"
+    ],
+    "test": "模 120 的类 50 的 Haar 质量为 1/120，输出质量为 7/1800。类与支撑交集的 Haar 质量为正，此交集里的极限零点测度为 0。还检查该模数全部局部值为正。"
+  },
+  {
+    "goal": "F8",
+    "name": "Tail.support_equiv",
+    "refs": [
+      "A2:9-10",
+      "PS:78-86"
+    ],
+    "comparison": "[原文 PDF 第 12 页 L36–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12) 和 [原文 PDF 第 13 页 L31–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。沿原 T9 至 A2 的命题，不改收敛代表、零集或 Haar 测度。去掉光滑阶输入后得到无条件 A2、POS↔LP 和支撑集上两个方向的绝对连续性。没有断言 POS 或 LP。",
+    "examples": [
+      "Small.support120",
+      "Small.weak_instance",
+      "Small.checked_tail"
+    ],
+    "test": "模 120 的类 50 的 Haar 质量为 1/120，输出质量为 7/1800。类与支撑交集的 Haar 质量为正，此交集里的极限零点测度为 0。还检查该模数全部局部值为正。"
+  },
+  {
+    "goal": "F8",
+    "name": "density_zero_of_uniform",
+    "refs": [
+      "A2:9-10",
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 7 页 L13–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7) 和 [原文 PDF 第 30 页 L53–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。第一式可直接用 1≤m≤x 的 x^(3/4) 误差，第二式由 Chamizo2022 导出这个界。只另需 Local.LP，不再使用 PS02。",
+    "examples": [
+      "Small.almost_inputs",
+      "Small.support120",
+      "Small.mixed2",
+      "Small.sparse_window"
+    ],
+    "test": "相关和 x=m=1 的原界和 x^(3/4) 界、模 120 的局部值、真实窗口及非空稀疏集。"
+  },
+  {
+    "goal": "F8",
+    "name": "density_zero_of_LP",
+    "refs": [
+      "A2:9-10",
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 7 页 L13–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7) 和 [原文 PDF 第 30 页 L53–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。第一式可直接用 1≤m≤x 的 x^(3/4) 误差，第二式由 Chamizo2022 导出这个界。只另需 Local.LP，不再使用 PS02。",
+    "examples": [
+      "Small.almost_inputs",
+      "Small.support120",
+      "Small.mixed2",
+      "Small.sparse_window"
+    ],
+    "test": "相关和 x=m=1 的原界和 x^(3/4) 界、模 120 的局部值、真实窗口及非空稀疏集。"
+  },
+  {
+    "goal": "F8",
+    "name": "density_zero_of_NoCover",
+    "refs": [
+      "P:46-54",
+      "A2:9-10",
+      "V:17-21"
+    ],
+    "comparison": "[原文 PDF 第 30 页 L53–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。调用已有 N_implies_LP，给出只要 Chamizo2022 与 NoCover 的版本。",
+    "examples": [
+      "Small.almost_inputs",
+      "Small.panelQ",
+      "Small.rate32"
+    ],
+    "test": "两个素数的有限面板对全部参数满足 Avoids。独立验证 2 到 32 每个整数都有所需表示。"
+  },
+  {
+    "goal": "F8",
+    "name": "density_zero",
+    "refs": [
+      "A2:9-10",
+      "V:17-21",
+      "D:458-460",
+      "T:46-54"
+    ],
+    "comparison": "[原文 PDF 第 30 页 L53–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。最少文献输入版本。仅 Chamizo2022、OldCertificate、TailCondition 三项。使用原 tail_implies_N。没有将 0.892035 当成 0.798137，也没有假设 LP 已知。",
+    "examples": [
+      "Small.almost_inputs",
+      "Small.restricted_tail",
+      "Small.avg64",
+      "Small.sparse_window"
+    ],
+    "test": "用两素数面板检查旧项与尾项，模 120 检查 LP 的有限截面，X=64 检查真实平移，X=16 检查零例外窗口。有限例子不验证三个全称输入。"
   }
 ]

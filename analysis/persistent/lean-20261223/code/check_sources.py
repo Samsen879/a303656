@@ -143,7 +143,9 @@ def check_core():
     core = sorted({"AC." + n for row in rows if row["goal"] != "F8"
                    for n in [row["name"], *row["examples"]]})
     excluded = ["AC.Limit.A2", "AC.Limit.V", "AC.Tail.PrimeTail",
-                "AC.Limit.First", "AC.Limit.Second"]
+                "AC.Limit.First", "AC.Limit.Second",
+                "AC.Tail.PSBound", "AC.Tail.PS02", "AC.Tail.WeakBound", "AC.Tail.H_PS",
+                "AC.Corr.Chamizo2022", "AC.Corr.uniform"]
     excluded += ["AC." + row["name"] for row in rows if row["goal"] == "F8"]
     require(all(re.fullmatch(r"AC\.[\w.']+", n) for n in [*core, *excluded]),
             "Invalid declaration name")

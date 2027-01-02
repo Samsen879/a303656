@@ -1,3 +1,18 @@
+G0–G5 DONE。A2 和 First 无条件成立。Second、I3、V 仅需 Chamizo2022。1812 个项目证明体已通过 Lean 默认内核重放。
+
+|目标|状态|主定理或检查|剩余前提|
+|---|---|---|---|
+|G0|DONE|[锁定版本重建和五项复核](TOOLCHAIN.md)，1432 个原证明体|无|
+|G1|DONE|[AC.Tail.primeTail_of_bound、A2_of_PS02、POS_iff_LP_of_PS02](A303656lean/LemmaEight.lean)|按指定路线使用 [PS02](A303656lean/PS02.lean)。G5 已去掉这项前提|
+|G2|DONE|[AC.Limit.first_W](A303656lean/WindowFirst.lean)、[AC.Disk.prefix_bound](A303656lean/DiskCount.lean)|无|
+|G3|DONE|[AC.Limit.second_of_Chamizo、I3_of_Chamizo、V_of_Chamizo](A303656lean/WindowSecond.lean)、[AC.Corr.V14、V15、V21](A303656lean/BoxLimit.lean)|[AC.Corr.Chamizo2022](A303656lean/Chamizo.lean)，V audit 第 7 页 (E1)|
+|G4|DONE|[AC.density_zero、density_zero_of_NoCover、density_zero_of_LP](A303656lean/AlmostAll.lean)。[AC.Limit.I4a_of_Chamizo 和保留 PS02 的版本](A303656lean/DensityZero.lean)|最简主入口需 Chamizo2022 加 OldCertificate ∧ TailCondition，或改用 NoCover 或 Local.LP。I4a 仅需 Chamizo2022|
+|G5|DONE|[weak_count](A303656lean/OrderMoment.lean)、[AC.Tail.H_PS_proved、primeTail、A2_unconditional、POS_iff_LP_unconditional、support_equiv](A303656lean/UnconditionalA2.lean)|无。证明了实际所需的 H_PS 和 PrimeTail 38400。未证明完整 PS02，最终入口也无此参数|
+
+本轮不核算数值证书，不证明 TailCondition 或 NoCover。文献输入的转录、差异和小例子见 [STATEMENTS.md](STATEMENTS.md)、[AUDIT.md](AUDIT.md)。以下表格只记录上轮结束时的情况。
+
+## 上轮结果（详见 [原报告](REPORT_R1.md)）
+
 F1–F7 DONE。F8 已把 A2 和 V 分别归约到引理 8 的底数 5 版本、W 的一阶与二阶矩。完整 Mathlib 导入通过。
 
 |目标|状态|主定理|

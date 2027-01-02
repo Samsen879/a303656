@@ -19064,3 +19064,9646 @@ $V=\varnothing$ 费用为零。并入旧面板不会改变任何一项。截断�
 </details>
 
 实例见 `AC.Small.window120`、`AC.Small.sample_tail`、`AC.Small.frozen147`、`AC.Small.mask_test`。
+
+## 第二轮 · G1 的已发表输入与定义
+
+以上 407 项保留第一轮的陈述和当时的进度说明。第二轮仍使用 F8 作为隔离分组。本轮状态与现有输入见 [STATUS.md](STATUS.md) 和 [REPORT.md](REPORT.md)。
+
+`A303656lean/Dickman.lean` [L20](A303656lean/Dickman.lean#L20)、[L22](A303656lean/Dickman.lean#L22)、[L24](A303656lean/Dickman.lean#L24)、[L60](A303656lean/Dickman.lean#L60)
+
+```lean
+def slope (f : ℝ → ℝ) (t : ℝ) := f (t-1) / max 1 t
+
+def step (f : ℝ → ℝ) (x : ℝ) := 1 - ∫ t in (1:ℝ)..max 1 x, slope f t
+
+def approx : ℕ → ℝ → ℝ
+  | 0 => fun _ => 1
+  | n+1 => step (approx n)
+
+def rho (x : ℝ) := approx ⌈x⌉₊ x
+```
+
+`A303656lean/PS02.lean` [L20](A303656lean/PS02.lean#L20)、[L23](A303656lean/PS02.lean#L23)、[L31](A303656lean/PS02.lean#L31)、[L37](A303656lean/PS02.lean#L37)
+
+```lean
+def psPrimes (x y : ℝ) := (Nat.primesLE ⌊x⌋₊).filter fun p =>
+  ¬ p ∣ 5 ∧ ∀ l ∈ (orderOf (5 : ZMod p)).primeFactors, (l:ℝ) ≤ y
+
+def psMain (x y : ℝ) : ℝ :=
+  let u := log x / log y
+  (u * Dickman.rho (u/2) / log (2*u)) * Nat.primeCounting ⌊x⌋₊
+
+def PSBound (A x₀ : ℝ) : Prop :=
+  ∀ x ≥ x₀, ∀ y ≥ (2:ℝ), exp (√(log x * log (log x))) ≤ y → y ≤ x →
+    ((psPrimes x y).card : ℝ) ≤ A * psMain x y
+
+def PS02 : Prop := ∃ A > 0, ∃ x₀ : ℝ, PSBound A x₀
+```
+
+固定底数 5。π(x) 取 Nat.primeCounting ⌊x⌋₊。ρ 在非负半轴用连续初值及延迟微分方程唯一刻画，负半轴为实现方便延为 1，PS02 中 u/2 ≥ 1/2。x、y 取实数。A 与 x₀ 展开原文的 ≪，在整个规定范围内统一。y≥2 保证 log y 正，对足够大的 x 自动成立。p 不整除 5 和光滑阶直接在有限素数集上筛选。若阶为 1，素因子集为空。引文逐字取自仓库修正稿 (PS)，印刷页号据该稿及 R2，未宣称独立下载原版。
+
+## F8 · `AC.Dickman.renewal`
+
+[`A303656lean/Dickman.lean` L94](A303656lean/Dickman.lean#L94)
+
+```lean
+theorem renewal {x : ℝ} (hx : 1 ≤ x) :
+    x * rho x = ∫ t in x-1..x, rho t
+```
+
+```text
+@AC.Dickman.renewal : ∀ {x : ℝ}, 1 ≤ x → x * AC.Dickman.rho x = ∫ (t : ℝ) in x - 1..x, AC.Dickman.rho t
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L117–126](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L117-L126)
+
+~~~~text
+因此 (PS)、\(\pi(x)\ll x/\log x\) 与 partial summation 给出
+
+\[
+ \sum_{\substack{y<p\le X_0\\P^+(\operatorname{ord}_p b)\le y}}\frac1p
+ \ll_b1+\int_y^{X_0}\rho\!\left(\frac{\log t}{2L}\right)\frac{dt}{tL}
+ \le O_b(1)+2\int_{1/2}^{\infty}\rho(v)\,dv
+ \ll_b1.
+\]
+
+最后的积分有限，例如 \(n\rho(n)\le\rho(n-1)\) 递推给出 factorial decay。
+~~~~
+
+[原文 PDF 第 9 页 L28–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。从积分迭代构造而非假设 Dickman ρ。证明递推稳定、连续、初值、延迟微分方程、积分恒等式，以及非负半轴上满足初值和微分方程的连续解唯一。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L28–32 原文摘录</summary>
+
+~~~~text
+28 |                                        ≤ Cb       1+2           ϱ(v) dv       < ∞.
+29 |                                                           1/2
+30 |                                                           Ru
+31 | 所用 Dickman integrability 可从单调性和 uϱ(u) =                    u−1 ϱ(v) dv ≤ ϱ(u − 1) 推出 ϱ(k) ≤ 1/k!。至
+32 | 此仍只使用了 finite‑range theorem。
+~~~~
+
+</details>
+
+实例见 `AC.Small.dickman_two`。
+
+## F8 · `AC.Dickman.unique`
+
+[`A303656lean/Dickman.lean` L195](A303656lean/Dickman.lean#L195)
+
+```lean
+theorem unique {f : ℝ → ℝ} (hc : ContinuousOn f (Set.Ici 0))
+    (h₀ : ∀ x ∈ Set.Icc (0:ℝ) 1, f x = 1)
+    (hd : ∀ x > 1, HasDerivAt f (-(f (x-1) / x)) x) :
+    Set.EqOn f rho (Set.Ici 0)
+```
+
+```text
+@AC.Dickman.unique : ∀ {f : ℝ → ℝ},
+  ContinuousOn f (Set.Ici 0) →
+    (∀ x ∈ Set.Icc 0 1, f x = 1) → (∀ x > 1, HasDerivAt f (-(f (x - 1) / x)) x) → Set.EqOn f AC.Dickman.rho (Set.Ici 0)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L117–126](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L117-L126)
+
+~~~~text
+因此 (PS)、\(\pi(x)\ll x/\log x\) 与 partial summation 给出
+
+\[
+ \sum_{\substack{y<p\le X_0\\P^+(\operatorname{ord}_p b)\le y}}\frac1p
+ \ll_b1+\int_y^{X_0}\rho\!\left(\frac{\log t}{2L}\right)\frac{dt}{tL}
+ \le O_b(1)+2\int_{1/2}^{\infty}\rho(v)\,dv
+ \ll_b1.
+\]
+
+最后的积分有限，例如 \(n\rho(n)\le\rho(n-1)\) 递推给出 factorial decay。
+~~~~
+
+[原文 PDF 第 9 页 L28–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。从积分迭代构造而非假设 Dickman ρ。证明递推稳定、连续、初值、延迟微分方程、积分恒等式，以及非负半轴上满足初值和微分方程的连续解唯一。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L28–32 原文摘录</summary>
+
+~~~~text
+28 |                                        ≤ Cb       1+2           ϱ(v) dv       < ∞.
+29 |                                                           1/2
+30 |                                                           Ru
+31 | 所用 Dickman integrability 可从单调性和 uϱ(u) =                    u−1 ϱ(v) dv ≤ ϱ(u − 1) 推出 ϱ(k) ≤ 1/k!。至
+32 | 此仍只使用了 finite‑range theorem。
+~~~~
+
+</details>
+
+实例见 `AC.Small.dickman_two`。
+
+## F8 · `AC.Dickman.pos`
+
+[`A303656lean/Dickman.lean` L140](A303656lean/Dickman.lean#L140)
+
+```lean
+theorem pos (x : ℝ) : 0 < rho x
+```
+
+```text
+AC.Dickman.pos : ∀ (x : ℝ), 0 < AC.Dickman.rho x
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L52–57](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L52-L57)
+
+~~~~text
+其中使用 \((v-1)\rho(v-1)\le\rho(v-2)\)。区间 \(1\le u\le2\) 直接用 \(\pi(x,y)\le\pi(x)\)；不把大参数 asymptotic 声称为 bounded \(u\) 的一致渐近式。
+
+### 2.2 Theorem 3 的内部参数
+
+先对 \(1\le u\le4\) 使用 trivial bound：连续正函数
+\(u\rho(u/2)/\log(2u)\) 在此 compact interval 上有正下界。
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L126–126](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L126-L126)
+
+~~~~text
+最后的积分有限，例如 \(n\rho(n)\le\rho(n-1)\) 递推给出 factorial decay。
+~~~~
+
+[原文 PDF 第 9 页 L28–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。用单位区间的积分公式先证明非负性、正性和单调性。只迭代两次得到 u²ρ(u/2)≤16，已足够作分段求和，不依赖阶乘衰减的外部引用。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L28–32 原文摘录</summary>
+
+~~~~text
+28 |                                        ≤ Cb       1+2           ϱ(v) dv       < ∞.
+29 |                                                           1/2
+30 |                                                           Ru
+31 | 所用 Dickman integrability 可从单调性和 uϱ(u) =                    u−1 ϱ(v) dv ≤ ϱ(u − 1) 推出 ϱ(k) ≤ 1/k!。至
+32 | 此仍只使用了 finite‑range theorem。
+~~~~
+
+</details>
+
+实例见 `AC.Small.dickman_two`。
+
+## F8 · `AC.Dickman.decreasing`
+
+[`A303656lean/Dickman.lean` L159](A303656lean/Dickman.lean#L159)
+
+```lean
+theorem decreasing : Antitone rho
+```
+
+```text
+AC.Dickman.decreasing : Antitone AC.Dickman.rho
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L52–57](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L52-L57)
+
+~~~~text
+其中使用 \((v-1)\rho(v-1)\le\rho(v-2)\)。区间 \(1\le u\le2\) 直接用 \(\pi(x,y)\le\pi(x)\)；不把大参数 asymptotic 声称为 bounded \(u\) 的一致渐近式。
+
+### 2.2 Theorem 3 的内部参数
+
+先对 \(1\le u\le4\) 使用 trivial bound：连续正函数
+\(u\rho(u/2)/\log(2u)\) 在此 compact interval 上有正下界。
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L126–126](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L126-L126)
+
+~~~~text
+最后的积分有限，例如 \(n\rho(n)\le\rho(n-1)\) 递推给出 factorial decay。
+~~~~
+
+[原文 PDF 第 9 页 L28–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。用单位区间的积分公式先证明非负性、正性和单调性。只迭代两次得到 u²ρ(u/2)≤16，已足够作分段求和，不依赖阶乘衰减的外部引用。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L28–32 原文摘录</summary>
+
+~~~~text
+28 |                                        ≤ Cb       1+2           ϱ(v) dv       < ∞.
+29 |                                                           1/2
+30 |                                                           Ru
+31 | 所用 Dickman integrability 可从单调性和 uϱ(u) =                    u−1 ϱ(v) dv ≤ ϱ(u − 1) 推出 ϱ(k) ≤ 1/k!。至
+32 | 此仍只使用了 finite‑range theorem。
+~~~~
+
+</details>
+
+实例见 `AC.Small.dickman_two`。
+
+## F8 · `AC.Dickman.decay`
+
+[`A303656lean/Dickman.lean` L183](A303656lean/Dickman.lean#L183)
+
+```lean
+theorem decay {u : ℝ} (h : 1 ≤ u) : u^2 * rho (u/2) ≤ 16
+```
+
+```text
+@AC.Dickman.decay : ∀ {u : ℝ}, 1 ≤ u → u ^ 2 * AC.Dickman.rho (u / 2) ≤ 16
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L52–57](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L52-L57)
+
+~~~~text
+其中使用 \((v-1)\rho(v-1)\le\rho(v-2)\)。区间 \(1\le u\le2\) 直接用 \(\pi(x,y)\le\pi(x)\)；不把大参数 asymptotic 声称为 bounded \(u\) 的一致渐近式。
+
+### 2.2 Theorem 3 的内部参数
+
+先对 \(1\le u\le4\) 使用 trivial bound：连续正函数
+\(u\rho(u/2)/\log(2u)\) 在此 compact interval 上有正下界。
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L126–126](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L126-L126)
+
+~~~~text
+最后的积分有限，例如 \(n\rho(n)\le\rho(n-1)\) 递推给出 factorial decay。
+~~~~
+
+[原文 PDF 第 9 页 L28–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。用单位区间的积分公式先证明非负性、正性和单调性。只迭代两次得到 u²ρ(u/2)≤16，已足够作分段求和，不依赖阶乘衰减的外部引用。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L28–32 原文摘录</summary>
+
+~~~~text
+28 |                                        ≤ Cb       1+2           ϱ(v) dv       < ∞.
+29 |                                                           1/2
+30 |                                                           Ru
+31 | 所用 Dickman integrability 可从单调性和 uϱ(u) =                    u−1 ϱ(v) dv ≤ ϱ(u − 1) 推出 ϱ(k) ≤ 1/k!。至
+32 | 此仍只使用了 finite‑range theorem。
+~~~~
+
+</details>
+
+实例见 `AC.Small.dickman_two`。
+
+## F8 · `AC.Tail.axis_prime`
+
+[`A303656lean/PS02.lean` L39](A303656lean/PS02.lean#L39)
+
+```lean
+theorem axis_prime {p : ℕ} (hp : p.Prime) (h : ¬p ∣ 5) :
+    axis p 5 = orderOf (5 : ZMod p)
+```
+
+```text
+@AC.Tail.axis_prime : ∀ {p : ℕ}, Nat.Prime p → ¬p ∣ 5 → AC.Local.axis p 5 = orderOf 5
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L7–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L27)
+
+~~~~text
+Primary source 为 Carl Pomerance–Igor E. Shparlinski, *Smooth Orders and Cryptographic Applications*, ANTS-V, LNCS 2369 (2002), 338–348：<https://math.dartmouth.edu/~carlp/PDF/paper128.pdf>。Theorem 3 在 printed p. 344；fixed integer base 扩展在 printed p. 346。原 PDF 已重读，并已用页面截图核对根号跨度。
+
+## 一、可替换原引用的最小段落
+
+固定整数 \(b\ge2\)，令
+
+\[
+ L_b(x,y)=\#\{p\le x:p\nmid b,\ P^+(\operatorname{ord}_p b)\le y\},
+ \qquad u=\frac{\log x}{\log y}.
+\]
+
+Pomerance–Shparlinski Theorem 3（原文先写 \(b=2\)，printed p. 346 明确允许 fixed integer base）给出
+
+\[
+ L_b(x,y)\ll_b \frac{u\rho(u/2)}{\log(2u)}\pi(x),
+ \qquad \exp\!\sqrt{\log x\,\log\log x}\le y\le x.
+ \tag{PS}
+\]
+
+这里根号覆盖整个 \(\log x\,\log\log x\)。若本文仅在较窄的
+\(y\ge\exp(\sqrt{\log x}\,\log\log x)\) 范围使用它，则这个使用仍然有效，但必须称为原定理的 corollary，不能把较窄范围误写成原文范围。所有 \(\ll_b\) 常数只依赖固定的 \(b\)。
+~~~~
+
+原文对固定底数的计数取 b=5。对 p∤5，项目中的最终周期严格等于 ZMod p 上的乘法阶。把 y=n+5 代入计数定义得到与原引理逐素数相同的光滑条件。
+
+实例见 `AC.Small.ps_seven`、`AC.Small.orders7`。
+
+## F8 · `AC.Tail.mem_ps`
+
+[`A303656lean/PS02.lean` L46](A303656lean/PS02.lean#L46)
+
+```lean
+theorem mem_ps {x : ℝ} {p n : ℕ} (hx : 0 ≤ x) :
+    p ∈ psPrimes x (↑(n+5:ℕ)) ↔
+    p.Prime ∧ (p:ℝ) ≤ x ∧ ¬p ∣ 5 ∧ Smooth n (axis p 5)
+```
+
+```text
+@AC.Tail.mem_ps : ∀ {x : ℝ} {p n : ℕ},
+  0 ≤ x → (p ∈ AC.Tail.psPrimes x ↑(n + 5) ↔ Nat.Prime p ∧ ↑p ≤ x ∧ ¬p ∣ 5 ∧ AC.Tail.Smooth n (AC.Local.axis p 5))
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L7–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L27)
+
+~~~~text
+Primary source 为 Carl Pomerance–Igor E. Shparlinski, *Smooth Orders and Cryptographic Applications*, ANTS-V, LNCS 2369 (2002), 338–348：<https://math.dartmouth.edu/~carlp/PDF/paper128.pdf>。Theorem 3 在 printed p. 344；fixed integer base 扩展在 printed p. 346。原 PDF 已重读，并已用页面截图核对根号跨度。
+
+## 一、可替换原引用的最小段落
+
+固定整数 \(b\ge2\)，令
+
+\[
+ L_b(x,y)=\#\{p\le x:p\nmid b,\ P^+(\operatorname{ord}_p b)\le y\},
+ \qquad u=\frac{\log x}{\log y}.
+\]
+
+Pomerance–Shparlinski Theorem 3（原文先写 \(b=2\)，printed p. 346 明确允许 fixed integer base）给出
+
+\[
+ L_b(x,y)\ll_b \frac{u\rho(u/2)}{\log(2u)}\pi(x),
+ \qquad \exp\!\sqrt{\log x\,\log\log x}\le y\le x.
+ \tag{PS}
+\]
+
+这里根号覆盖整个 \(\log x\,\log\log x\)。若本文仅在较窄的
+\(y\ge\exp(\sqrt{\log x}\,\log\log x)\) 范围使用它，则这个使用仍然有效，但必须称为原定理的 corollary，不能把较窄范围误写成原文范围。所有 \(\ll_b\) 常数只依赖固定的 \(b\)。
+~~~~
+
+原文对固定底数的计数取 b=5。对 p∤5，项目中的最终周期严格等于 ZMod p 上的乘法阶。把 y=n+5 代入计数定义得到与原引理逐素数相同的光滑条件。
+
+实例见 `AC.Small.ps_seven`、`AC.Small.orders7`。
+
+## F8 · `AC.Tail.pi_upper`
+
+[`A303656lean/PS02.lean` L60](A303656lean/PS02.lean#L60)
+
+```lean
+theorem pi_upper {x : ℝ} (hx : 1 < x) :
+    (Nat.primeCounting ⌊x⌋₊ : ℝ) ≤ 8*x/log x
+```
+
+```text
+@AC.Tail.pi_upper : ∀ {x : ℝ}, 1 < x → ↑⌊x⌋₊.primeCounting ≤ 8 * x / Real.log x
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L11–24](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L11-L24)
+
+~~~~text
+固定整数 \(b\ge2\)，令
+
+\[
+ L_b(x,y)=\#\{p\le x:p\nmid b,\ P^+(\operatorname{ord}_p b)\le y\},
+ \qquad u=\frac{\log x}{\log y}.
+\]
+
+Pomerance–Shparlinski Theorem 3（原文先写 \(b=2\)，printed p. 346 明确允许 fixed integer base）给出
+
+\[
+ L_b(x,y)\ll_b \frac{u\rho(u/2)}{\log(2u)}\pi(x),
+ \qquad \exp\!\sqrt{\log x\,\log\log x}\le y\le x.
+ \tag{PS}
+\]
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L117–126](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L117-L126)
+
+~~~~text
+因此 (PS)、\(\pi(x)\ll x/\log x\) 与 partial summation 给出
+
+\[
+ \sum_{\substack{y<p\le X_0\\P^+(\operatorname{ord}_p b)\le y}}\frac1p
+ \ll_b1+\int_y^{X_0}\rho\!\left(\frac{\log t}{2L}\right)\frac{dt}{tL}
+ \le O_b(1)+2\int_{1/2}^{\infty}\rho(v)\,dv
+ \ll_b1.
+\]
+
+最后的积分有限，例如 \(n\rho(n)\le\rho(n-1)\) 递推给出 factorial decay。
+~~~~
+
+由 Mathlib 的 Chebyshev.pi_le_log4_mul_div 和 Dickman 衰减给出 π(x)≤8x/log x 及原主项 ≤256x log y/(log x)²。此处还未用 PS02。
+
+实例见 `AC.Small.ps_seven`。
+
+## F8 · `AC.Tail.psMain_upper`
+
+[`A303656lean/PS02.lean` L75](A303656lean/PS02.lean#L75)
+
+```lean
+theorem psMain_upper {x y : ℝ} (hy : 1 < y) (hxy : y ≤ x) :
+    psMain x y ≤ 256 * x * log y / (log x)^2
+```
+
+```text
+@AC.Tail.psMain_upper : ∀ {x y : ℝ}, 1 < y → y ≤ x → AC.Tail.psMain x y ≤ 256 * x * Real.log y / Real.log x ^ 2
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L11–24](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L11-L24)
+
+~~~~text
+固定整数 \(b\ge2\)，令
+
+\[
+ L_b(x,y)=\#\{p\le x:p\nmid b,\ P^+(\operatorname{ord}_p b)\le y\},
+ \qquad u=\frac{\log x}{\log y}.
+\]
+
+Pomerance–Shparlinski Theorem 3（原文先写 \(b=2\)，printed p. 346 明确允许 fixed integer base）给出
+
+\[
+ L_b(x,y)\ll_b \frac{u\rho(u/2)}{\log(2u)}\pi(x),
+ \qquad \exp\!\sqrt{\log x\,\log\log x}\le y\le x.
+ \tag{PS}
+\]
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L117–126](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L117-L126)
+
+~~~~text
+因此 (PS)、\(\pi(x)\ll x/\log x\) 与 partial summation 给出
+
+\[
+ \sum_{\substack{y<p\le X_0\\P^+(\operatorname{ord}_p b)\le y}}\frac1p
+ \ll_b1+\int_y^{X_0}\rho\!\left(\frac{\log t}{2L}\right)\frac{dt}{tL}
+ \le O_b(1)+2\int_{1/2}^{\infty}\rho(v)\,dv
+ \ll_b1.
+\]
+
+最后的积分有限，例如 \(n\rho(n)\le\rho(n-1)\) 递推给出 factorial decay。
+~~~~
+
+由 Mathlib 的 Chebyshev.pi_le_log4_mul_div 和 Dickman 衰减给出 π(x)≤8x/log x 及原主项 ≤256x log y/(log x)²。此处还未用 PS02。
+
+实例见 `AC.Small.ps_seven`。
+
+## F8 · `AC.Tail.ps_range`
+
+[`A303656lean/PSRange.lean` L34](A303656lean/PSRange.lean#L34)
+
+```lean
+theorem ps_range {L z : ℝ} (hL : exp 10 ≤ L) (hl : L ≤ z)
+    (hu : z ≤ 8 * L * log L + 1) :
+    exp (√(log (exp z) * log (log (exp z)))) ≤ exp L
+```
+
+```text
+@AC.Tail.ps_range : ∀ {L z : ℝ},
+  Real.exp 10 ≤ L →
+    L ≤ z →
+      z ≤ 8 * L * Real.log L + 1 → Real.exp √(Real.log (Real.exp z) * Real.log (Real.log (Real.exp z))) ≤ Real.exp L
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L102–126](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L102-L126)
+
+~~~~text
+### 3.2 PS 的实际合法截断
+
+对充分大的 \(y\)，令 \(L=\log y\) 和
+
+\[
+ X_0=y^{8\log\log y}=\exp(8L\log L).
+\]
+
+PS 的实际 range 在整个 \(y\le x\le X_0\) 成立，因为
+
+\[
+ \log X_0\log\log X_0
+ =8L\log L\cdot\log(8L\log L)=o(L^2).
+\]
+
+因此 (PS)、\(\pi(x)\ll x/\log x\) 与 partial summation 给出
+
+\[
+ \sum_{\substack{y<p\le X_0\\P^+(\operatorname{ord}_p b)\le y}}\frac1p
+ \ll_b1+\int_y^{X_0}\rho\!\left(\frac{\log t}{2L}\right)\frac{dt}{tL}
+ \le O_b(1)+2\int_{1/2}^{\infty}\rho(v)\,dv
+ \ll_b1.
+\]
+
+最后的积分有限，例如 \(n\rho(n)\le\rho(n-1)\) 递推给出 factorial decay。
+~~~~
+
+[原文 PDF 第 9 页 L14–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。L=log y，L≥exp(10)。单位 log 区间的末端可能比 log X₀ 大 1，也证明了这个放大后的范围。用 ρ 的二次衰减代替因子更小的阶乘衰减，每段对上界的贡献由 768A·(L/(L+k)−L/(L+k+1)) 控制。上端求和 ≤768A，不要求换序或极限。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L14–32 原文摘录</summary>
+
+~~~~text
+14 | 第二步：文献范围内的区间。 对充分大的 y，取
+15 |                                    X0 = y 8 log log y .
+16 |  p                                 p
+17 | 有 log X0 log log X0 = o(log y)。 函数 log t log log t 最终单调，故 (7) 对所有 y ≤ t ≤ X0 同
+18 | 时成立。由 (8)、 π(t)
+19 |  t/ log t 与 partial summation，
+20 |                           X              Z X0
+21 |                                 1               ϱ(log t/(2 log y))
+22 |
+23 | b 1 +                           dt
+24 |                                 p         y             t log y
+25 |                          y<p≤X0
+26 |                       P + (ordp b)≤y
+27 |                                                           Z ∞             !
+28 |                                        ≤ Cb       1+2           ϱ(v) dv       < ∞.
+29 |                                                           1/2
+30 |                                                           Ru
+31 | 所用 Dickman integrability 可从单调性和 uϱ(u) =                    u−1 ϱ(v) dv ≤ ϱ(u − 1) 推出 ϱ(k) ≤ 1/k!。至
+32 | 此仍只使用了 finite‑range theorem。
+~~~~
+
+</details>
+
+实例见 `AC.Small.band7`、`AC.Small.ps_seven`。
+
+## F8 · `AC.Tail.ps_near`
+
+[`A303656lean/PSRange.lean` L172](A303656lean/PSRange.lean#L172)
+
+```lean
+theorem ps_near {A x₀ L : ℝ} {n : ℕ} (ha : 0 < A) (hps : PSBound A x₀)
+    (hL : exp 10 ≤ L) (hn : exp L = ↑(n+5:ℕ)) (hx : x₀ ≤ exp L)
+    (s : Finset ℕ) (hs : ∀ p ∈ s, goodPrime n p ∧ log p ≤ 8*L*log L) :
+    ∑ p ∈ s, 1/(p:ℝ) ≤ 768 * A
+```
+
+```text
+@AC.Tail.ps_near : ∀ {A x₀ L : ℝ} {n : ℕ},
+  0 < A →
+    AC.Tail.PSBound A x₀ →
+      Real.exp 10 ≤ L →
+        Real.exp L = ↑(n + 5) →
+          x₀ ≤ Real.exp L →
+            ∀ (s : Finset ℕ),
+              (∀ p ∈ s, AC.Tail.goodPrime n p ∧ Real.log ↑p ≤ 8 * L * Real.log L) → ∑ p ∈ s, 1 / ↑p ≤ 768 * A
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L102–126](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L102-L126)
+
+~~~~text
+### 3.2 PS 的实际合法截断
+
+对充分大的 \(y\)，令 \(L=\log y\) 和
+
+\[
+ X_0=y^{8\log\log y}=\exp(8L\log L).
+\]
+
+PS 的实际 range 在整个 \(y\le x\le X_0\) 成立，因为
+
+\[
+ \log X_0\log\log X_0
+ =8L\log L\cdot\log(8L\log L)=o(L^2).
+\]
+
+因此 (PS)、\(\pi(x)\ll x/\log x\) 与 partial summation 给出
+
+\[
+ \sum_{\substack{y<p\le X_0\\P^+(\operatorname{ord}_p b)\le y}}\frac1p
+ \ll_b1+\int_y^{X_0}\rho\!\left(\frac{\log t}{2L}\right)\frac{dt}{tL}
+ \le O_b(1)+2\int_{1/2}^{\infty}\rho(v)\,dv
+ \ll_b1.
+\]
+
+最后的积分有限，例如 \(n\rho(n)\le\rho(n-1)\) 递推给出 factorial decay。
+~~~~
+
+[原文 PDF 第 9 页 L14–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。L=log y，L≥exp(10)。单位 log 区间的末端可能比 log X₀ 大 1，也证明了这个放大后的范围。用 ρ 的二次衰减代替因子更小的阶乘衰减，每段对上界的贡献由 768A·(L/(L+k)−L/(L+k+1)) 控制。上端求和 ≤768A，不要求换序或极限。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L14–32 原文摘录</summary>
+
+~~~~text
+14 | 第二步：文献范围内的区间。 对充分大的 y，取
+15 |                                    X0 = y 8 log log y .
+16 |  p                                 p
+17 | 有 log X0 log log X0 = o(log y)。 函数 log t log log t 最终单调，故 (7) 对所有 y ≤ t ≤ X0 同
+18 | 时成立。由 (8)、 π(t)
+19 |  t/ log t 与 partial summation，
+20 |                           X              Z X0
+21 |                                 1               ϱ(log t/(2 log y))
+22 |
+23 | b 1 +                           dt
+24 |                                 p         y             t log y
+25 |                          y<p≤X0
+26 |                       P + (ordp b)≤y
+27 |                                                           Z ∞             !
+28 |                                        ≤ Cb       1+2           ϱ(v) dv       < ∞.
+29 |                                                           1/2
+30 |                                                           Ru
+31 | 所用 Dickman integrability 可从单调性和 uϱ(u) =                    u−1 ϱ(v) dv ≤ ϱ(u − 1) 推出 ϱ(k) ≤ 1/k!。至
+32 | 此仍只使用了 finite‑range theorem。
+~~~~
+
+</details>
+
+实例见 `AC.Small.band7`、`AC.Small.ps_seven`。
+
+## F8 · `AC.Tail.prime_count_product`
+
+[`A303656lean/ExactOrders.lean` L15](A303656lean/ExactOrders.lean#L15)
+
+```lean
+theorem prime_count_product {N u : ℕ} (hn : 0 < N) (hu : N ≤ 5^u)
+    (s : Finset ℕ) (hs : ∀ p ∈ s, Nat.Prime p ∧ p ∣ N) :
+    (s.card:ℝ) ≤ 3*u
+```
+
+```text
+@AC.Tail.prime_count_product : ∀ {N u : ℕ},
+  0 < N → N ≤ 5 ^ u → ∀ (s : Finset ℕ), (∀ p ∈ s, Nat.Prime p ∧ p ∣ N) → ↑s.card ≤ 3 * ↑u
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L88–100](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L88-L100)
+
+~~~~text
+### 3.1 Exact-order harmonic estimate
+
+固定 \(t\ge2\)，把 order 恰为 \(t\) 的 primes 排为 \(p_1<\cdots<p_J\)。因为 \(p_j\equiv1\pmod t\)，所以 \(p_j\ge jt+1\)；又因 \(\prod_jp_j\mid b^t-1\)，所以
+\(J\log(t+1)\le t\log b\)。因此
+
+\[
+ \sum_{\operatorname{ord}_p b=t}\frac1p
+ \le\frac{1+\log(\max(1,J))}{t}
+ \ll_b\frac{\log(2t)}t.
+ \tag{E}
+\]
+
+\(t=1\) 只涉及 \(b-1\) 的有限 prime factors，可另吸收。
+~~~~
+
+[原文 PDF 第 9 页 L4–13（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。有限素数集上由 ∑log p≤t log 5 得个数≤3t。p≤t² 时注入 j=(p−1)/t∈[1,t]，其余直接用个数界，总和≤(4+log t)/t。t=1 也覆盖。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L4–13 原文摘录</summary>
+
+~~~~text
+ 4 | 证明的第一步：exact order。 对 t ≥ 2，将 ordp (b) = t 的 primes 排为 p1 < · · · < pJ 。 因 pj ≡ 1
+ 5 | (mod t)，有 pj ≥ jt + 1；又这些 distinct primes 的积整除 bt − 1，所以 J log(t + 1) ≤ t log b。
+ 6 | 于是
+ 7 |                             X 1       HJ    log(2t)
+ 8 |                                     ≤
+ 9 | b         .                        (10)
+10 |                                  p     t       t
+11 |                                   ordp b=t
+12 |
+13 | t = 1 的 primes 均整除 b − 1，吸收入 fixed‑base constant。
+~~~~
+
+</details>
+
+实例见 `AC.Small.exact31`、`AC.Small.orders7`。
+
+## F8 · `AC.Tail.exact_reciprocals`
+
+[`A303656lean/ExactOrders.lean` L95](A303656lean/ExactOrders.lean#L95)
+
+```lean
+theorem exact_reciprocals {n t : ℕ} (ht : 0 < t) (s : Finset ℕ)
+    (hs : ∀ p ∈ s, goodPrime n p ∧ axis p 5 = t) :
+    ∑ p ∈ s, 1/(p:ℝ) ≤ (4 + log t) / t
+```
+
+```text
+@AC.Tail.exact_reciprocals : ∀ {n t : ℕ},
+  0 < t →
+    ∀ (s : Finset ℕ),
+      (∀ p ∈ s, AC.Tail.goodPrime n p ∧ AC.Local.axis p 5 = t) → ∑ p ∈ s, 1 / ↑p ≤ (4 + Real.log ↑t) / ↑t
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L88–100](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L88-L100)
+
+~~~~text
+### 3.1 Exact-order harmonic estimate
+
+固定 \(t\ge2\)，把 order 恰为 \(t\) 的 primes 排为 \(p_1<\cdots<p_J\)。因为 \(p_j\equiv1\pmod t\)，所以 \(p_j\ge jt+1\)；又因 \(\prod_jp_j\mid b^t-1\)，所以
+\(J\log(t+1)\le t\log b\)。因此
+
+\[
+ \sum_{\operatorname{ord}_p b=t}\frac1p
+ \le\frac{1+\log(\max(1,J))}{t}
+ \ll_b\frac{\log(2t)}t.
+ \tag{E}
+\]
+
+\(t=1\) 只涉及 \(b-1\) 的有限 prime factors，可另吸收。
+~~~~
+
+[原文 PDF 第 9 页 L4–13（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。有限素数集上由 ∑log p≤t log 5 得个数≤3t。p≤t² 时注入 j=(p−1)/t∈[1,t]，其余直接用个数界，总和≤(4+log t)/t。t=1 也覆盖。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L4–13 原文摘录</summary>
+
+~~~~text
+ 4 | 证明的第一步：exact order。 对 t ≥ 2，将 ordp (b) = t 的 primes 排为 p1 < · · · < pJ 。 因 pj ≡ 1
+ 5 | (mod t)，有 pj ≥ jt + 1；又这些 distinct primes 的积整除 bt − 1，所以 J log(t + 1) ≤ t log b。
+ 6 | 于是
+ 7 |                             X 1       HJ    log(2t)
+ 8 |                                     ≤
+ 9 | b         .                        (10)
+10 |                                  p     t       t
+11 |                                   ordp b=t
+12 |
+13 | t = 1 的 primes 均整除 b − 1，吸收入 fixed‑base constant。
+~~~~
+
+</details>
+
+实例见 `AC.Small.exact31`、`AC.Small.orders7`。
+
+## F8 · `AC.Tail.far_low`
+
+[`A303656lean/ExactOrders.lean` L117](A303656lean/ExactOrders.lean#L117)
+
+```lean
+theorem far_low {n : ℕ} {z : ℝ} (s : Finset ℕ)
+    (hs : ∀ p ∈ s, goodPrime n p ∧ exp (2*z) < p ∧ (axis p 5:ℝ) ≤ exp z) :
+    ∑ p ∈ s, 1/(p:ℝ) ≤ 3
+```
+
+```text
+@AC.Tail.far_low : ∀ {n : ℕ} {z : ℝ} (s : Finset ℕ),
+  (∀ p ∈ s, AC.Tail.goodPrime n p ∧ Real.exp (2 * z) < ↑p ∧ ↑(AC.Local.axis p 5) ≤ Real.exp z) → ∑ p ∈ s, 1 / ↑p ≤ 3
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L128–136](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L128-L136)
+
+~~~~text
+### 3.3 \(p>X_0\) 的两段
+
+若 \(\operatorname{ord}_p b=t\le\sqrt{X_0}\)，则 prime-product bound 给出这些 \(p>X_0\) 的个数至多 \(t\log b/\log X_0\)。不使用 smoothness 即得
+
+\[
+ \sum_{\substack{p>X_0\\\operatorname{ord}_p b\le\sqrt{X_0}}}\frac1p
+ \le\frac{\log b}{X_0\log X_0}\sum_{t\le\sqrt{X_0}}t
+ \ll_b\frac1{\log X_0}.
+\]
+~~~~
+
+[原文 PDF 第 9 页 L33–43（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。所有小阶素数均整除 ∏_{j≤T}(5ʲ−1)，T=⌊√X₀⌋。用乘积≤5^(T²) 和 log p≥log 2 得常数 3。较原文的 1/log X₀ 弱，足够一致有界。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L33–43 原文摘录</summary>
+
+~~~~text
+33 |                                          √
+34 | 第三步：p > X0 且 order 不大。 若 t = ordp (b) ≤ X0 ，所有这样的 p 均整除 bt − 1，且各
+35 | p > X0 。 因此对每个 t，数量至多 t log b/ log X0 ，故
+36 |                     X    1       log b  X         1
+37 |                            ≤               t
+38 | b        .
+39 |                          p    X0 log X0 √       log X0
+40 |                           p>X√0                           t≤ X0
+41 |                        ordp b≤ X0
+42 |
+43 | 这一步不需要 smoothness。
+~~~~
+
+</details>
+
+实例见 `AC.Small.far31`、`AC.Small.far5`。
+
+## F8 · `AC.Tail.prime_log`
+
+[`A303656lean/PrimeLog.lean` L30](A303656lean/PrimeLog.lean#L30)
+
+```lean
+theorem prime_log {y : ℕ} (hy : 0 < y) (s : Finset ℕ)
+    (hs : ∀ p ∈ s, p.Prime ∧ p ≤ y) : ∑ p ∈ s, log p / p ≤ 2 * log y
+```
+
+```text
+@AC.Tail.prime_log : ∀ {y : ℕ},
+  0 < y → ∀ (s : Finset ℕ), (∀ p ∈ s, Nat.Prime p ∧ p ≤ y) → ∑ p ∈ s, Real.log ↑p / ↑p ≤ 2 * Real.log ↑y
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L144–154](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L144-L154)
+
+~~~~text
+取 \(\varepsilon=1/L,\sigma=1-\varepsilon\ge1/2\)，并令
+\(Z_y(s)=\prod_{\ell\le y}(1-\ell^{-s})^{-1}\)。对 \(\sigma\le s\le1\)，
+
+\[
+ -\frac{d}{ds}\log Z_y(s)
+ =\sum_{\ell\le y}\frac{\log\ell}{\ell^s-1}
+ \ll\sum_{\ell\le y}\frac{\log\ell}{\ell}
+ \ll L,
+\]
+
+因为 \(\ell^{1-s}\le e\) 且 \(1-\ell^{-s}\ge1-2^{-1/2}\)。用 \(Z_y(1)\ll L\)，在长度 \(1/L\) 的区间积分可得 \(Z_y(\sigma)\ll L\)，进而 \(-Z_y'(\sigma)\ll L^2\)。Rankin 因而给出
+~~~~
+
+[原文 PDF 第 9 页 L51–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。用 Legendre 阶乘赋值和 y!≤yʸ 得 ∑_{p≤y} log p/p≤2log y。用有限除数和、剥去一个素因子后的单射和对数矩控制，代替 Euler 乘积微分。ε=1/(2L)，对任意有限子集不漏素数幂。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L51–66 原文摘录</summary>
+
+~~~~text
+51 | 令 ε = 1/ log y、σ = 1 − ε，并取 y 大到 σ ≥ 1/2。 对 finite Euler product Zy (s) = ℓ≤y (1 −
+52 | ℓ−s )−1 ，有
+53 |                   d             X log ℓ
+54 |                 − log Zy (s) =
+55 |  log y (1 − 1/ log y ≤ s ≤ 1).
+56 |                   ds                 ℓs − 1
+57 |                                 ℓ≤y
+58 |                                                                             P
+59 | 这个估计的常数是 absolute：ℓ1−s ≤ e， (1 − ℓ−s )−1 ≤ (1 − 2−1/2 )−1 ，再用 ℓ≤y log ℓ/ℓ
+60 |
+61 | log y。 积分长度为 1/ log y，配合 Mertens product bound，得到
+62 |                                             X
+63 |                      Zy (σ)
+64 |  log y,            log(2t)t−σ
+65 |  (log y)2 .
+66 |                                               P + (t)≤y
+~~~~
+
+</details>
+
+实例见 `AC.Small.order257`、`AC.Small.far257`、`AC.Small.tilt45`。
+
+## F8 · `AC.Tail.tilt_log_le`
+
+[`A303656lean/Tilt.lean` L91](A303656lean/Tilt.lean#L91)
+
+```lean
+theorem tilt_log_le {N y : ℕ} (hy : 1 < y)
+    (hs : ∀ p ∈ N.primeFactors, p ≤ y) :
+    tiltLog (log y) N ≤ 28 * log y * mass (log y) N
+```
+
+```text
+@AC.Tail.tilt_log_le : ∀ {N y : ℕ},
+  1 < y →
+    (∀ p ∈ N.primeFactors, p ≤ y) → AC.Tail.tiltLog (Real.log ↑y) N ≤ 28 * Real.log ↑y * AC.Tail.mass (Real.log ↑y) N
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L144–154](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L144-L154)
+
+~~~~text
+取 \(\varepsilon=1/L,\sigma=1-\varepsilon\ge1/2\)，并令
+\(Z_y(s)=\prod_{\ell\le y}(1-\ell^{-s})^{-1}\)。对 \(\sigma\le s\le1\)，
+
+\[
+ -\frac{d}{ds}\log Z_y(s)
+ =\sum_{\ell\le y}\frac{\log\ell}{\ell^s-1}
+ \ll\sum_{\ell\le y}\frac{\log\ell}{\ell}
+ \ll L,
+\]
+
+因为 \(\ell^{1-s}\le e\) 且 \(1-\ell^{-s}\ge1-2^{-1/2}\)。用 \(Z_y(1)\ll L\)，在长度 \(1/L\) 的区间积分可得 \(Z_y(\sigma)\ll L\)，进而 \(-Z_y'(\sigma)\ll L^2\)。Rankin 因而给出
+~~~~
+
+[原文 PDF 第 9 页 L51–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。用 Legendre 阶乘赋值和 y!≤yʸ 得 ∑_{p≤y} log p/p≤2log y。用有限除数和、剥去一个素因子后的单射和对数矩控制，代替 Euler 乘积微分。ε=1/(2L)，对任意有限子集不漏素数幂。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L51–66 原文摘录</summary>
+
+~~~~text
+51 | 令 ε = 1/ log y、σ = 1 − ε，并取 y 大到 σ ≥ 1/2。 对 finite Euler product Zy (s) = ℓ≤y (1 −
+52 | ℓ−s )−1 ，有
+53 |                   d             X log ℓ
+54 |                 − log Zy (s) =
+55 |  log y (1 − 1/ log y ≤ s ≤ 1).
+56 |                   ds                 ℓs − 1
+57 |                                 ℓ≤y
+58 |                                                                             P
+59 | 这个估计的常数是 absolute：ℓ1−s ≤ e， (1 − ℓ−s )−1 ≤ (1 − 2−1/2 )−1 ，再用 ℓ≤y log ℓ/ℓ
+60 |
+61 | log y。 积分长度为 1/ log y，配合 Mertens product bound，得到
+62 |                                             X
+63 |                      Zy (σ)
+64 |  log y,            log(2t)t−σ
+65 |  (log y)2 .
+66 |                                               P + (t)≤y
+~~~~
+
+</details>
+
+实例见 `AC.Small.order257`、`AC.Small.far257`、`AC.Small.tilt45`。
+
+## F8 · `AC.Tail.mass_bound`
+
+[`A303656lean/Rankin.lean` L15](A303656lean/Rankin.lean#L15)
+
+```lean
+theorem mass_bound {N y : ℕ} (hy : 1 < y) (hL : 1 ≤ log y)
+    (hs : ∀ p ∈ N.primeFactors, p ≤ y) :
+    mass (log y) N ≤ 114 * exp 28 * log y
+```
+
+```text
+@AC.Tail.mass_bound : ∀ {N y : ℕ},
+  1 < y →
+    1 ≤ Real.log ↑y → (∀ p ∈ N.primeFactors, p ≤ y) → AC.Tail.mass (Real.log ↑y) N ≤ 114 * Real.exp 28 * Real.log ↑y
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L144–154](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L144-L154)
+
+~~~~text
+取 \(\varepsilon=1/L,\sigma=1-\varepsilon\ge1/2\)，并令
+\(Z_y(s)=\prod_{\ell\le y}(1-\ell^{-s})^{-1}\)。对 \(\sigma\le s\le1\)，
+
+\[
+ -\frac{d}{ds}\log Z_y(s)
+ =\sum_{\ell\le y}\frac{\log\ell}{\ell^s-1}
+ \ll\sum_{\ell\le y}\frac{\log\ell}{\ell}
+ \ll L,
+\]
+
+因为 \(\ell^{1-s}\le e\) 且 \(1-\ell^{-s}\ge1-2^{-1/2}\)。用 \(Z_y(1)\ll L\)，在长度 \(1/L\) 的区间积分可得 \(Z_y(\sigma)\ll L\)，进而 \(-Z_y'(\sigma)\ll L^2\)。Rankin 因而给出
+~~~~
+
+[原文 PDF 第 9 页 L51–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。用 Legendre 阶乘赋值和 y!≤yʸ 得 ∑_{p≤y} log p/p≤2log y。用有限除数和、剥去一个素因子后的单射和对数矩控制，代替 Euler 乘积微分。ε=1/(2L)，对任意有限子集不漏素数幂。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L51–66 原文摘录</summary>
+
+~~~~text
+51 | 令 ε = 1/ log y、σ = 1 − ε，并取 y 大到 σ ≥ 1/2。 对 finite Euler product Zy (s) = ℓ≤y (1 −
+52 | ℓ−s )−1 ，有
+53 |                   d             X log ℓ
+54 |                 − log Zy (s) =
+55 |  log y (1 − 1/ log y ≤ s ≤ 1).
+56 |                   ds                 ℓs − 1
+57 |                                 ℓ≤y
+58 |                                                                             P
+59 | 这个估计的常数是 absolute：ℓ1−s ≤ e， (1 − ℓ−s )−1 ≤ (1 − 2−1/2 )−1 ，再用 ℓ≤y log ℓ/ℓ
+60 |
+61 | log y。 积分长度为 1/ log y，配合 Mertens product bound，得到
+62 |                                             X
+63 |                      Zy (σ)
+64 |  log y,            log(2t)t−σ
+65 |  (log y)2 .
+66 |                                               P + (t)≤y
+~~~~
+
+</details>
+
+实例见 `AC.Small.order257`、`AC.Small.far257`、`AC.Small.tilt45`。
+
+## F8 · `AC.Tail.smooth_rankin`
+
+[`A303656lean/Rankin.lean` L68](A303656lean/Rankin.lean#L68)
+
+```lean
+theorem smooth_rankin {y : ℕ} (hy : 1 < y) (hL : 1 ≤ log y) (s : Finset ℕ)
+    (hs : ∀ d ∈ s, exp (4*log y*log (log y)) < d ∧ ∀ p ∈ d.primeFactors, p ≤ y) :
+    ∑ d ∈ s, (4 + log d)/d ≤ 3648 * exp 28
+```
+
+```text
+@AC.Tail.smooth_rankin : ∀ {y : ℕ},
+  1 < y →
+    1 ≤ Real.log ↑y →
+      ∀ (s : Finset ℕ),
+        (∀ d ∈ s, Real.exp (4 * Real.log ↑y * Real.log (Real.log ↑y)) < ↑d ∧ ∀ p ∈ d.primeFactors, p ≤ y) →
+          ∑ d ∈ s, (4 + Real.log ↑d) / ↑d ≤ 3648 * Real.exp 28
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L138–163](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L138-L163)
+
+~~~~text
+其余使用 (E)，归结为
+
+\[
+ \sum_{\substack{t>\sqrt{X_0}\\P^+(t)\le y}}\frac{\log(2t)}t.
+\]
+
+取 \(\varepsilon=1/L,\sigma=1-\varepsilon\ge1/2\)，并令
+\(Z_y(s)=\prod_{\ell\le y}(1-\ell^{-s})^{-1}\)。对 \(\sigma\le s\le1\)，
+
+\[
+ -\frac{d}{ds}\log Z_y(s)
+ =\sum_{\ell\le y}\frac{\log\ell}{\ell^s-1}
+ \ll\sum_{\ell\le y}\frac{\log\ell}{\ell}
+ \ll L,
+\]
+
+因为 \(\ell^{1-s}\le e\) 且 \(1-\ell^{-s}\ge1-2^{-1/2}\)。用 \(Z_y(1)\ll L\)，在长度 \(1/L\) 的区间积分可得 \(Z_y(\sigma)\ll L\)，进而 \(-Z_y'(\sigma)\ll L^2\)。Rankin 因而给出
+
+\[
+ \sum_{\substack{t>\sqrt{X_0}\\P^+(t)\le y}}\frac{\log(2t)}t
+ \le X_0^{-\varepsilon/2}
+ \sum_{P^+(t)\le y}\frac{\log(2t)}{t^\sigma}
+ \ll L^{-4}L^2=L^{-2}.
+\]
+
+这证明 (H) 对大 \(y\) 一致成立。Bounded \(y\) 只有有限多个 smooth-prime sets；各自有限 Euler product 在 \(s=1\) 的值和 derivative 均有限，再用 (E) 即可统一吸收。没有把 finite-range PS estimate 直接延伸至全部 \(p\)。
+~~~~
+
+[原文 PDF 第 9 页 L44–78（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。有限阶集合嵌入其乘积的除数集，保留所有重数。t>exp(4L log L) 时 exp(log t/(2L))≥L²。取原文一半的指数，只得到常数量级，仍得统一常数 3648 exp(28)。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L44–78 原文摘录</summary>
+
+~~~~text
+44 | 第四步：p > X0 且 order 很大。 利用 (10)，剩余部分至多
+45 |                               X log(2t)
+46 |                           Cb            .
+47 |                                √   t
+48 |                                               t> X0
+49 |                                              P + (t)≤y
+50 |                                                                               Q
+51 | 令 ε = 1/ log y、σ = 1 − ε，并取 y 大到 σ ≥ 1/2。 对 finite Euler product Zy (s) = ℓ≤y (1 −
+52 | ℓ−s )−1 ，有
+53 |                   d             X log ℓ
+54 |                 − log Zy (s) =
+55 |  log y (1 − 1/ log y ≤ s ≤ 1).
+56 |                   ds                 ℓs − 1
+57 |                                 ℓ≤y
+58 |                                                                             P
+59 | 这个估计的常数是 absolute：ℓ1−s ≤ e， (1 − ℓ−s )−1 ≤ (1 − 2−1/2 )−1 ，再用 ℓ≤y log ℓ/ℓ
+60 |
+61 | log y。 积分长度为 1/ log y，配合 Mertens product bound，得到
+62 |                                             X
+63 |                      Zy (σ)
+64 |  log y,            log(2t)t−σ
+65 |  (log y)2 .
+66 |                                               P + (t)≤y
+67 |
+68 | Rankin 因而给
+69 |                      X        log(2t)    −ε/2
+70 |                                       ≤ X0    O((log y)2 ) = O((log y)−2 ).
+71 |                         √        t
+72 |                      t> X0
+73 |                       +
+74 |                     P (t)≤y
+75 |
+76 | 四部分均 uniform in y。对剩余的 bounded y，允许的 smooth‑prime 集合只有有限种； 每种
+77 | 集合的 (10) 和由 finite Euler product 及其导数收敛，取有限个常数最大值即可。 这完成全部
+78 | y ≥ 2 的证明。                                                  □
+~~~~
+
+</details>
+
+实例见 `AC.Small.far257`、`AC.Small.far5`。
+
+## F8 · `AC.Tail.far_high`
+
+[`A303656lean/LemmaEight.lean` L18](A303656lean/LemmaEight.lean#L18)
+
+```lean
+theorem far_high {n : ℕ} (hL : 1 ≤ log (↑(n+5:ℕ))) (s : Finset ℕ)
+    (hs : ∀ p ∈ s, goodPrime n p ∧
+      exp (4*log (↑(n+5:ℕ))*log (log (↑(n+5:ℕ)))) < axis p 5) :
+    ∑ p ∈ s, 1/(p:ℝ) ≤ 3648 * exp 28
+```
+
+```text
+@AC.Tail.far_high : ∀ {n : ℕ},
+  1 ≤ Real.log ↑(n + 5) →
+    ∀ (s : Finset ℕ),
+      (∀ p ∈ s,
+          AC.Tail.goodPrime n p ∧
+            Real.exp (4 * Real.log ↑(n + 5) * Real.log (Real.log ↑(n + 5))) < ↑(AC.Local.axis p 5)) →
+        ∑ p ∈ s, 1 / ↑p ≤ 3648 * Real.exp 28
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L138–163](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L138-L163)
+
+~~~~text
+其余使用 (E)，归结为
+
+\[
+ \sum_{\substack{t>\sqrt{X_0}\\P^+(t)\le y}}\frac{\log(2t)}t.
+\]
+
+取 \(\varepsilon=1/L,\sigma=1-\varepsilon\ge1/2\)，并令
+\(Z_y(s)=\prod_{\ell\le y}(1-\ell^{-s})^{-1}\)。对 \(\sigma\le s\le1\)，
+
+\[
+ -\frac{d}{ds}\log Z_y(s)
+ =\sum_{\ell\le y}\frac{\log\ell}{\ell^s-1}
+ \ll\sum_{\ell\le y}\frac{\log\ell}{\ell}
+ \ll L,
+\]
+
+因为 \(\ell^{1-s}\le e\) 且 \(1-\ell^{-s}\ge1-2^{-1/2}\)。用 \(Z_y(1)\ll L\)，在长度 \(1/L\) 的区间积分可得 \(Z_y(\sigma)\ll L\)，进而 \(-Z_y'(\sigma)\ll L^2\)。Rankin 因而给出
+
+\[
+ \sum_{\substack{t>\sqrt{X_0}\\P^+(t)\le y}}\frac{\log(2t)}t
+ \le X_0^{-\varepsilon/2}
+ \sum_{P^+(t)\le y}\frac{\log(2t)}{t^\sigma}
+ \ll L^{-4}L^2=L^{-2}.
+\]
+
+这证明 (H) 对大 \(y\) 一致成立。Bounded \(y\) 只有有限多个 smooth-prime sets；各自有限 Euler product 在 \(s=1\) 的值和 derivative 均有限，再用 (E) 即可统一吸收。没有把 finite-range PS estimate 直接延伸至全部 \(p\)。
+~~~~
+
+[原文 PDF 第 9 页 L44–78（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。有限阶集合嵌入其乘积的除数集，保留所有重数。t>exp(4L log L) 时 exp(log t/(2L))≥L²。取原文一半的指数，只得到常数量级，仍得统一常数 3648 exp(28)。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L44–78 原文摘录</summary>
+
+~~~~text
+44 | 第四步：p > X0 且 order 很大。 利用 (10)，剩余部分至多
+45 |                               X log(2t)
+46 |                           Cb            .
+47 |                                √   t
+48 |                                               t> X0
+49 |                                              P + (t)≤y
+50 |                                                                               Q
+51 | 令 ε = 1/ log y、σ = 1 − ε，并取 y 大到 σ ≥ 1/2。 对 finite Euler product Zy (s) = ℓ≤y (1 −
+52 | ℓ−s )−1 ，有
+53 |                   d             X log ℓ
+54 |                 − log Zy (s) =
+55 |  log y (1 − 1/ log y ≤ s ≤ 1).
+56 |                   ds                 ℓs − 1
+57 |                                 ℓ≤y
+58 |                                                                             P
+59 | 这个估计的常数是 absolute：ℓ1−s ≤ e， (1 − ℓ−s )−1 ≤ (1 − 2−1/2 )−1 ，再用 ℓ≤y log ℓ/ℓ
+60 |
+61 | log y。 积分长度为 1/ log y，配合 Mertens product bound，得到
+62 |                                             X
+63 |                      Zy (σ)
+64 |  log y,            log(2t)t−σ
+65 |  (log y)2 .
+66 |                                               P + (t)≤y
+67 |
+68 | Rankin 因而给
+69 |                      X        log(2t)    −ε/2
+70 |                                       ≤ X0    O((log y)2 ) = O((log y)−2 ).
+71 |                         √        t
+72 |                      t> X0
+73 |                       +
+74 |                     P (t)≤y
+75 |
+76 | 四部分均 uniform in y。对剩余的 bounded y，允许的 smooth‑prime 集合只有有限种； 每种
+77 | 集合的 (10) 和由 finite Euler product 及其导数收敛，取有限个常数最大值即可。 这完成全部
+78 | y ≥ 2 的证明。                                                  □
+~~~~
+
+</details>
+
+实例见 `AC.Small.far257`、`AC.Small.far5`。
+
+## F8 · `AC.Tail.primeTail_of_bound`
+
+[`A303656lean/LemmaEight.lean` L98](A303656lean/LemmaEight.lean#L98)
+
+```lean
+theorem primeTail_of_bound {A x₀ : ℝ} (ha : 0 < A) (hps : PSBound A x₀) :
+    PrimeTail (witnessB A x₀)
+```
+
+```text
+@AC.Tail.primeTail_of_bound : ∀ {A x₀ : ℝ}, 0 < A → AC.Tail.PSBound A x₀ → AC.Tail.PrimeTail (AC.Tail.witnessB A x₀)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L78–86](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L78-L86)
+
+~~~~text
+## 三、uniform harmonic tail 的完整常数检查
+
+目标为
+
+\[
+ M_b(y)=\sum_{\substack{p>y,\ p\nmid b\\P^+(\operatorname{ord}_p b)\le y}}\frac1p\ll_b1
+ \qquad(y\ge2).
+ \tag{H}
+\]
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L102–117](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L102-L117)
+
+~~~~text
+### 3.2 PS 的实际合法截断
+
+对充分大的 \(y\)，令 \(L=\log y\) 和
+
+\[
+ X_0=y^{8\log\log y}=\exp(8L\log L).
+\]
+
+PS 的实际 range 在整个 \(y\le x\le X_0\) 成立，因为
+
+\[
+ \log X_0\log\log X_0
+ =8L\log L\cdot\log(8L\log L)=o(L^2).
+\]
+
+因此 (PS)、\(\pi(x)\ll x/\log x\) 与 partial summation 给出
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L154–163](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L154-L163)
+
+~~~~text
+因为 \(\ell^{1-s}\le e\) 且 \(1-\ell^{-s}\ge1-2^{-1/2}\)。用 \(Z_y(1)\ll L\)，在长度 \(1/L\) 的区间积分可得 \(Z_y(\sigma)\ll L\)，进而 \(-Z_y'(\sigma)\ll L^2\)。Rankin 因而给出
+
+\[
+ \sum_{\substack{t>\sqrt{X_0}\\P^+(t)\le y}}\frac{\log(2t)}t
+ \le X_0^{-\varepsilon/2}
+ \sum_{P^+(t)\le y}\frac{\log(2t)}{t^\sigma}
+ \ll L^{-4}L^2=L^{-2}.
+\]
+
+这证明 (H) 对大 \(y\) 一致成立。Bounded \(y\) 只有有限多个 smooth-prime sets；各自有限 Euler product 在 \(s=1\) 的值和 derivative 均有限，再用 (E) 即可统一吸收。没有把 finite-range PS estimate 直接延伸至全部 \(p\)。
+~~~~
+
+[原文 PDF 第 8 页 L56–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。对底数 5 和整数 y=n+5 证明所有有限子和统一有界。B 由 witnessB 给出。小 y 升至统一锚点，漏出的前缀以全部整数的调和和支付，覆盖了 PS 的未知起点 x₀。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 8 页 L56–66 原文摘录</summary>
+
+~~~~text
+56 | PROVED. 引理 8：smooth‑order primes 的 harmonic tail 一致有界
+57 |
+58 | 对固定 b ≥ 2，存在 Kb < ∞，使所有 y ≥ 2 满足
+59 |                                                           X           1
+60 |                                         Mb (y) :=                       ≤ Kb .                                      (9)
+61 |                                                                       p
+62 |                                                         p>y, p-b
+63 |                                                      P + (ordp b)≤y
+64 |
+65 |
+66 | 约定 P + (1) = 1。
+~~~~
+
+</details>
+
+实例见 `AC.Small.small_B`、`AC.Small.ps_seven`、`AC.Small.far31`、`AC.Small.far257`、`AC.Small.far5`。
+
+## F8 · `AC.Tail.primeTail_of_PS02`
+
+[`A303656lean/LemmaEight.lean` L110](A303656lean/LemmaEight.lean#L110)
+
+```lean
+theorem primeTail_of_PS02 (h : PS02) : ∃ B, PrimeTail B
+```
+
+```text
+AC.Tail.primeTail_of_PS02 : AC.Tail.PS02 → ∃ B, AC.Tail.PrimeTail B
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L78–86](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L78-L86)
+
+~~~~text
+## 三、uniform harmonic tail 的完整常数检查
+
+目标为
+
+\[
+ M_b(y)=\sum_{\substack{p>y,\ p\nmid b\\P^+(\operatorname{ord}_p b)\le y}}\frac1p\ll_b1
+ \qquad(y\ge2).
+ \tag{H}
+\]
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L102–117](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L102-L117)
+
+~~~~text
+### 3.2 PS 的实际合法截断
+
+对充分大的 \(y\)，令 \(L=\log y\) 和
+
+\[
+ X_0=y^{8\log\log y}=\exp(8L\log L).
+\]
+
+PS 的实际 range 在整个 \(y\le x\le X_0\) 成立，因为
+
+\[
+ \log X_0\log\log X_0
+ =8L\log L\cdot\log(8L\log L)=o(L^2).
+\]
+
+因此 (PS)、\(\pi(x)\ll x/\log x\) 与 partial summation 给出
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L154–163](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L154-L163)
+
+~~~~text
+因为 \(\ell^{1-s}\le e\) 且 \(1-\ell^{-s}\ge1-2^{-1/2}\)。用 \(Z_y(1)\ll L\)，在长度 \(1/L\) 的区间积分可得 \(Z_y(\sigma)\ll L\)，进而 \(-Z_y'(\sigma)\ll L^2\)。Rankin 因而给出
+
+\[
+ \sum_{\substack{t>\sqrt{X_0}\\P^+(t)\le y}}\frac{\log(2t)}t
+ \le X_0^{-\varepsilon/2}
+ \sum_{P^+(t)\le y}\frac{\log(2t)}{t^\sigma}
+ \ll L^{-4}L^2=L^{-2}.
+\]
+
+这证明 (H) 对大 \(y\) 一致成立。Bounded \(y\) 只有有限多个 smooth-prime sets；各自有限 Euler product 在 \(s=1\) 的值和 derivative 均有限，再用 (E) 即可统一吸收。没有把 finite-range PS estimate 直接延伸至全部 \(p\)。
+~~~~
+
+[原文 PDF 第 8 页 L56–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。对底数 5 和整数 y=n+5 证明所有有限子和统一有界。B 由 witnessB 给出。小 y 升至统一锚点，漏出的前缀以全部整数的调和和支付，覆盖了 PS 的未知起点 x₀。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 8 页 L56–66 原文摘录</summary>
+
+~~~~text
+56 | PROVED. 引理 8：smooth‑order primes 的 harmonic tail 一致有界
+57 |
+58 | 对固定 b ≥ 2，存在 Kb < ∞，使所有 y ≥ 2 满足
+59 |                                                           X           1
+60 |                                         Mb (y) :=                       ≤ Kb .                                      (9)
+61 |                                                                       p
+62 |                                                         p>y, p-b
+63 |                                                      P + (ordp b)≤y
+64 |
+65 |
+66 | 约定 P + (1) = 1。
+~~~~
+
+</details>
+
+实例见 `AC.Small.small_B`、`AC.Small.ps_seven`、`AC.Small.far31`、`AC.Small.far257`、`AC.Small.far5`。
+
+## F8 · `AC.Tail.A2_of_PS02`
+
+[`A303656lean/LemmaEight.lean` L114](A303656lean/LemmaEight.lean#L114)
+
+```lean
+theorem A2_of_PS02 (h : PS02) : A2
+```
+
+```text
+AC.Tail.A2_of_PS02 : AC.Tail.PS02 → AC.Limit.A2
+```
+
+[`analysis/wave3/R2/card.md` L9–10](../../../analysis/wave3/R2/card.md#L9-L10)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+| **Smooth-order input** | **FIXABLE.** Pomerance–Shparlinski’s Theorem 3 has lower endpoint \(\exp\sqrt{\log x\,\log\log x}\). Printed p. 344 gives base 2 and p. 346 supplies the fixed-base extension. A2’s narrower working range suffices. The frozen correction also repairs the supporting shell endpoint and treats bounded \(u\) separately. [Published theorem](https://math.dartmouth.edu/~carlp/PDF/paper128.pdf#page=7) · [Frozen correction](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L54) |
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L7–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L27)
+
+~~~~text
+Primary source 为 Carl Pomerance–Igor E. Shparlinski, *Smooth Orders and Cryptographic Applications*, ANTS-V, LNCS 2369 (2002), 338–348：<https://math.dartmouth.edu/~carlp/PDF/paper128.pdf>。Theorem 3 在 printed p. 344；fixed integer base 扩展在 printed p. 346。原 PDF 已重读，并已用页面截图核对根号跨度。
+
+## 一、可替换原引用的最小段落
+
+固定整数 \(b\ge2\)，令
+
+\[
+ L_b(x,y)=\#\{p\le x:p\nmid b,\ P^+(\operatorname{ord}_p b)\le y\},
+ \qquad u=\frac{\log x}{\log y}.
+\]
+
+Pomerance–Shparlinski Theorem 3（原文先写 \(b=2\)，printed p. 346 明确允许 fixed integer base）给出
+
+\[
+ L_b(x,y)\ll_b \frac{u\rho(u/2)}{\log(2u)}\pi(x),
+ \qquad \exp\!\sqrt{\log x\,\log\log x}\le y\le x.
+ \tag{PS}
+\]
+
+这里根号覆盖整个 \(\log x\,\log\log x\)。若本文仅在较窄的
+\(y\ge\exp(\sqrt{\log x}\,\log\log x)\) 范围使用它，则这个使用仍然有效，但必须称为原定理的 corollary，不能把较窄范围误写成原文范围。所有 \(\ll_b\) 常数只依赖固定的 \(b\)。
+~~~~
+
+[原文 PDF 第 12 页 L36–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12) 与 [原文 PDF 第 13 页 L31–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。在 PS02 条件下调用原有底数 5 的引理 8 接口。零集等式为 Haar 几乎处处等式，两方向都保留原 LP 的全称量词。未给出 LP 的无条件证明。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 12 页 L36–49 原文摘录</summary>
+
+~~~~text
+36 | PROVED. 定理 12：没有 finite‑prime 层看不见的正测零集
+37 |
+38 |                                          [
+39 |                        {F = 0} =             {F≤P = 0}        mod H‑null.                  (19)
+40 |                                      P ≥5
+41 |
+42 |                            T
+43 | 证明。 置 A = {F > 0}、B =          P ≥5 {F≤P > 0}。 非负性给 A ⊂ B modulo null sets。定理 11
+44 | 给
+45 |                                EH [1A | FP ] ≥ C0−1 1{F≤P >0} .
+46 | 这里只需整数 P ≥ 5，所以所有 exceptional null sets 的并仍为 null。 FP 增大生成 G 的全部
+47 | Borel sigma‑field，Lévy upward theorem 给 EH [1A | FP ] → 1A a.e.。 在 B 上，左侧每一步
+48 | 至少为 C0−1 ，故其极限不可能为 0。 所以 B ⊂ A modulo null，得证。 此处常数独立于 P 是关
+49 | 键；只有每个固定 P 的有限界并不够。                                                        □
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 13 页 L31–42 原文摘录</summary>
+
+~~~~text
+31 | PROVED. 主定理 A 的完成
+32 |
+33 | 对 P = {p : p ≤ P }，命题 13 把定理 12 的每个零集变成 finite quotient zero‑cylinders。反
+34 | 向，若 Fq (a) = 0，取 P 含 q 的所有 prime factors，则 非负 continuous function F≤P 在该
+35 | cylinder 上的积分为 0，故在其中处处为 0。 因此
+36 |                       [             [
+37 |                          {F≤P = 0} = {Fq (x mod q) = 0}.
+38 |                            P               q
+39 |
+40 | 每个右侧 cylinder 是 open 且 ρ‑null，所以在 supp ρ 之外。 反过来，support 外的点有一个
+41 | ρ‑null finite cylinder 邻域，故属于右侧。 配合 (19) 得 (1)。 最后，G \ K open；非空 open set
+42 | 的 Haar measure 严格正， 所以 H(G \ K) = 0 当且仅当 K = G，得到 (2)。                 □
+~~~~
+
+</details>
+
+实例见 `AC.Small.ps_seven`、`AC.Small.small_B`、`AC.Small.frozen147`、`AC.Small.profinite120`。
+
+## F8 · `AC.Tail.POS_iff_LP_of_PS02`
+
+[`A303656lean/LemmaEight.lean` L118](A303656lean/LemmaEight.lean#L118)
+
+```lean
+theorem POS_iff_LP_of_PS02 (h : PS02) : POS ↔ LP
+```
+
+```text
+AC.Tail.POS_iff_LP_of_PS02 : AC.Tail.PS02 → (AC.Limit.POS ↔ AC.Local.LP)
+```
+
+[`analysis/wave3/R2/card.md` L9–10](../../../analysis/wave3/R2/card.md#L9-L10)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+| **Smooth-order input** | **FIXABLE.** Pomerance–Shparlinski’s Theorem 3 has lower endpoint \(\exp\sqrt{\log x\,\log\log x}\). Printed p. 344 gives base 2 and p. 346 supplies the fixed-base extension. A2’s narrower working range suffices. The frozen correction also repairs the supporting shell endpoint and treats bounded \(u\) separately. [Published theorem](https://math.dartmouth.edu/~carlp/PDF/paper128.pdf#page=7) · [Frozen correction](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L54) |
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L7–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L27)
+
+~~~~text
+Primary source 为 Carl Pomerance–Igor E. Shparlinski, *Smooth Orders and Cryptographic Applications*, ANTS-V, LNCS 2369 (2002), 338–348：<https://math.dartmouth.edu/~carlp/PDF/paper128.pdf>。Theorem 3 在 printed p. 344；fixed integer base 扩展在 printed p. 346。原 PDF 已重读，并已用页面截图核对根号跨度。
+
+## 一、可替换原引用的最小段落
+
+固定整数 \(b\ge2\)，令
+
+\[
+ L_b(x,y)=\#\{p\le x:p\nmid b,\ P^+(\operatorname{ord}_p b)\le y\},
+ \qquad u=\frac{\log x}{\log y}.
+\]
+
+Pomerance–Shparlinski Theorem 3（原文先写 \(b=2\)，printed p. 346 明确允许 fixed integer base）给出
+
+\[
+ L_b(x,y)\ll_b \frac{u\rho(u/2)}{\log(2u)}\pi(x),
+ \qquad \exp\!\sqrt{\log x\,\log\log x}\le y\le x.
+ \tag{PS}
+\]
+
+这里根号覆盖整个 \(\log x\,\log\log x\)。若本文仅在较窄的
+\(y\ge\exp(\sqrt{\log x}\,\log\log x)\) 范围使用它，则这个使用仍然有效，但必须称为原定理的 corollary，不能把较窄范围误写成原文范围。所有 \(\ll_b\) 常数只依赖固定的 \(b\)。
+~~~~
+
+[原文 PDF 第 12 页 L36–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12) 与 [原文 PDF 第 13 页 L31–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。在 PS02 条件下调用原有底数 5 的引理 8 接口。零集等式为 Haar 几乎处处等式，两方向都保留原 LP 的全称量词。未给出 LP 的无条件证明。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 12 页 L36–49 原文摘录</summary>
+
+~~~~text
+36 | PROVED. 定理 12：没有 finite‑prime 层看不见的正测零集
+37 |
+38 |                                          [
+39 |                        {F = 0} =             {F≤P = 0}        mod H‑null.                  (19)
+40 |                                      P ≥5
+41 |
+42 |                            T
+43 | 证明。 置 A = {F > 0}、B =          P ≥5 {F≤P > 0}。 非负性给 A ⊂ B modulo null sets。定理 11
+44 | 给
+45 |                                EH [1A | FP ] ≥ C0−1 1{F≤P >0} .
+46 | 这里只需整数 P ≥ 5，所以所有 exceptional null sets 的并仍为 null。 FP 增大生成 G 的全部
+47 | Borel sigma‑field，Lévy upward theorem 给 EH [1A | FP ] → 1A a.e.。 在 B 上，左侧每一步
+48 | 至少为 C0−1 ，故其极限不可能为 0。 所以 B ⊂ A modulo null，得证。 此处常数独立于 P 是关
+49 | 键；只有每个固定 P 的有限界并不够。                                                        □
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 13 页 L31–42 原文摘录</summary>
+
+~~~~text
+31 | PROVED. 主定理 A 的完成
+32 |
+33 | 对 P = {p : p ≤ P }，命题 13 把定理 12 的每个零集变成 finite quotient zero‑cylinders。反
+34 | 向，若 Fq (a) = 0，取 P 含 q 的所有 prime factors，则 非负 continuous function F≤P 在该
+35 | cylinder 上的积分为 0，故在其中处处为 0。 因此
+36 |                       [             [
+37 |                          {F≤P = 0} = {Fq (x mod q) = 0}.
+38 |                            P               q
+39 |
+40 | 每个右侧 cylinder 是 open 且 ρ‑null，所以在 supp ρ 之外。 反过来，support 外的点有一个
+41 | ρ‑null finite cylinder 邻域，故属于右侧。 配合 (19) 得 (1)。 最后，G \ K open；非空 open set
+42 | 的 Haar measure 严格正， 所以 H(G \ K) = 0 当且仅当 K = G，得到 (2)。                 □
+~~~~
+
+</details>
+
+实例见 `AC.Small.ps_seven`、`AC.Small.small_B`、`AC.Small.frozen147`、`AC.Small.profinite120`。
+
+## F8 · `AC.Disk.tiles_volume`
+
+[`A303656lean/Tiles.lean` L130](A303656lean/Tiles.lean#L130)
+
+```lean
+theorem tiles_volume (q : ℕ+) (a : Residues q) (Y : ℕ) :
+    volume (tiles q a Y) = ((coset q a Y).card:ℝ≥0∞)*q.val^2
+```
+
+```text
+AC.Disk.tiles_volume : ∀ (q : ℕ+) (a : AC.Disk.Residues q) (Y : ℕ),
+  MeasureTheory.volume (AC.Disk.tiles q a Y) = ↑(AC.Disk.coset q a Y).card * ↑↑q ^ 2
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L28–28](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L28-L28)
+
+~~~~text
+6. β_q first moments 由 fixed-q lattice count 给出，无需 primes-in-progressions theorem。Martingale norm C 与 integer second moment C 相同，混合矩因此产生 exact variance identity。
+~~~~
+
+[原文 PDF 第 18 页 L47–57（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)。按每个坐标的模 q 剩余类铺半开正方形。用 Complex.volume_preserving_equiv_real_prod 和圆盘面积，内球半径 max(0,√Y−2q)，外闭球半径 √Y+2q。对每个 Y≤2X，将格点数乘 q² 后的绝对误差 ≤π(4q√(2X)+4q²)。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 18 页 L47–57 原文摘录</summary>
+
+~~~~text
+47 | Step 4: progression first moment. 对 fixed q、a mod q、Y ≥ 0，
+48 |                           X                    πY              √
+49 |                                   r2 (m) =        βq (a) + Oq ( Y + 1).                          (19)
+50 |                                                 q
+51 |                         0≤m≤Y
+52 |                         m≡a (q)
+53 |
+54 | 证明是把 disk 内的 lattice points 按 (u, v) mod q 分组。每个 coset 的 count 为 area/q 2 加
+55 |     √
+56 | Oq ( Y + 1)；allowed cosets 的数目为 qβq (a)。该 estimate 不需要任何 prime‑distribution
+57 | input。
+~~~~
+
+</details>
+
+实例见 `AC.Small.disk9`。
+
+## F8 · `AC.Disk.coset_error`
+
+[`A303656lean/DiskCount.lean` L36](A303656lean/DiskCount.lean#L36)
+
+```lean
+theorem coset_error (a : Residues q) (hy : Y ≤ 2*X) :
+    |((coset q a Y).card:ℝ)*q.val^2 - π*Y| ≤ err q X
+```
+
+```text
+@AC.Disk.coset_error : ∀ {q : ℕ+} {X Y : ℕ} (a : AC.Disk.Residues q),
+  Y ≤ 2 * X → |↑(AC.Disk.coset q a Y).card * ↑↑q ^ 2 - Real.pi * ↑Y| ≤ AC.Disk.err q X
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L28–28](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L28-L28)
+
+~~~~text
+6. β_q first moments 由 fixed-q lattice count 给出，无需 primes-in-progressions theorem。Martingale norm C 与 integer second moment C 相同，混合矩因此产生 exact variance identity。
+~~~~
+
+[原文 PDF 第 18 页 L47–57（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)。按每个坐标的模 q 剩余类铺半开正方形。用 Complex.volume_preserving_equiv_real_prod 和圆盘面积，内球半径 max(0,√Y−2q)，外闭球半径 √Y+2q。对每个 Y≤2X，将格点数乘 q² 后的绝对误差 ≤π(4q√(2X)+4q²)。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 18 页 L47–57 原文摘录</summary>
+
+~~~~text
+47 | Step 4: progression first moment. 对 fixed q、a mod q、Y ≥ 0，
+48 |                           X                    πY              √
+49 |                                   r2 (m) =        βq (a) + Oq ( Y + 1).                          (19)
+50 |                                                 q
+51 |                         0≤m≤Y
+52 |                         m≡a (q)
+53 |
+54 | 证明是把 disk 内的 lattice points 按 (u, v) mod q 分组。每个 coset 的 count 为 area/q 2 加
+55 |     √
+56 | Oq ( Y + 1)；allowed cosets 的数目为 qβq (a)。该 estimate 不需要任何 prime‑distribution
+57 | input。
+~~~~
+
+</details>
+
+实例见 `AC.Small.disk9`。
+
+## F8 · `AC.Disk.prefix_cosets`
+
+[`A303656lean/DiskCount.lean` L66](A303656lean/DiskCount.lean#L66)
+
+```lean
+theorem prefix_cosets (q : ℕ+) (b : ZMod q.val) (Y : ℕ) :
+    countTo q b Y = ∑ a ∈ sol q b, ((coset q a Y).card:ℝ)
+```
+
+```text
+AC.Disk.prefix_cosets : ∀ (q : ℕ+) (b : ZMod ↑q) (Y : ℕ),
+  AC.Disk.countTo q b Y = ∑ a ∈ AC.Disk.sol q b, ↑(AC.Disk.coset q a Y).card
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L28–28](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L28-L28)
+
+~~~~text
+6. β_q first moments 由 fixed-q lattice count 给出，无需 primes-in-progressions theorem。Martingale norm C 与 integer second moment C 相同，混合矩因此产生 exact variance identity。
+~~~~
+
+[原文 PDF 第 18 页 L45–57（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)。等式 (19) 的带常数版。先按 m 分组再按两个坐标分组，允许的格点类数严格等于 qβ_q(a)。整数 Y≥0，包含 m=0，误差与剩余类无关。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 18 页 L45–57 原文摘录</summary>
+
+~~~~text
+45 | 4.3   Mixed moments：fixed‑modulus lattice count
+46 |
+47 | Step 4: progression first moment. 对 fixed q、a mod q、Y ≥ 0，
+48 |                           X                    πY              √
+49 |                                   r2 (m) =        βq (a) + Oq ( Y + 1).                          (19)
+50 |                                                 q
+51 |                         0≤m≤Y
+52 |                         m≡a (q)
+53 |
+54 | 证明是把 disk 内的 lattice points 按 (u, v) mod q 分组。每个 coset 的 count 为 area/q 2 加
+55 |     √
+56 | Oq ( Y + 1)；allowed cosets 的数目为 qβq (a)。该 estimate 不需要任何 prime‑distribution
+57 | input。
+~~~~
+
+</details>
+
+实例见 `AC.Small.disk9`。
+
+## F8 · `AC.Disk.prefix_bound`
+
+[`A303656lean/DiskCount.lean` L99](A303656lean/DiskCount.lean#L99)
+
+```lean
+theorem prefix_bound (q : ℕ+) (b : ZMod q.val) (hy : Y ≤ 2*X) :
+    |countTo q b Y - Y * (π * beta b / q.val)| ≤ err q X
+```
+
+```text
+@AC.Disk.prefix_bound : ∀ {X Y : ℕ} (q : ℕ+) (b : ZMod ↑q),
+  Y ≤ 2 * X → |AC.Disk.countTo q b Y - ↑Y * (Real.pi * AC.Local.beta b / ↑↑q)| ≤ AC.Disk.err q X
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L28–28](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L28-L28)
+
+~~~~text
+6. β_q first moments 由 fixed-q lattice count 给出，无需 primes-in-progressions theorem。Martingale norm C 与 integer second moment C 相同，混合矩因此产生 exact variance identity。
+~~~~
+
+[原文 PDF 第 18 页 L45–57（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)。等式 (19) 的带常数版。先按 m 分组再按两个坐标分组，允许的格点类数严格等于 qβ_q(a)。整数 Y≥0，包含 m=0，误差与剩余类无关。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 18 页 L45–57 原文摘录</summary>
+
+~~~~text
+45 | 4.3   Mixed moments：fixed‑modulus lattice count
+46 |
+47 | Step 4: progression first moment. 对 fixed q、a mod q、Y ≥ 0，
+48 |                           X                    πY              √
+49 |                                   r2 (m) =        βq (a) + Oq ( Y + 1).                          (19)
+50 |                                                 q
+51 |                         0≤m≤Y
+52 |                         m≡a (q)
+53 |
+54 | 证明是把 disk 内的 lattice points 按 (u, v) mod q 分组。每个 coset 的 count 为 area/q 2 加
+55 |     √
+56 | Oq ( Y + 1)；allowed cosets 的数目为 qβq (a)。该 estimate 不需要任何 prime‑distribution
+57 | input。
+~~~~
+
+</details>
+
+实例见 `AC.Small.disk9`。
+
+## F8 · `AC.Window.domain_bounds`
+
+[`A303656lean/Rectangles.lean` L96](A303656lean/Rectangles.lean#L96)
+
+```lean
+theorem domain_bounds {n X : ℕ} (hn : n ∈ Icc X (2*X)) :
+    box X ⊆ domain n ∧ domain n ⊆ frame X
+```
+
+```text
+@AC.Window.domain_bounds : ∀ {n X : ℕ},
+  n ∈ Finset.Icc X (2 * X) → AC.Window.box X ⊆ AC.Limit.domain n ∧ AC.Limit.domain n ⊆ AC.Window.frame X
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L29-L29)
+
+~~~~text
+7. Curved domain 与 full D(n) 只有 O(log X) 条额外指数对。每条 shifted r2 的 normalized L² norm O(sqrt(log X))，除以 M≈log²X，Minkowski 给出 O((log X)^−1/2)。这实际控制了weight，不只比较unweighted symmetric difference。
+~~~~
+
+[原文 PDF 第 19 页 L23–37（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19) 与 [原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。内矩形的两边分别选为 max(0,⌊log_b(2X)⌋−2)，b=3、5。外矩形各延长 3，所有 n∈[X,2X] 的 domain 夹在其间。内层平移 2s≤X。外层点数至多 9(L₅+3)，内层至少 L₅²。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 19 页 L23–37 原文摘录</summary>
+
+~~~~text
+23 | 4.4   Curved domain 与完整 domain 的 weighted transfer
+24 |
+25 | Step 5: weighted domain transfer. 写 h = |HX |、b = h − NX = O(log X)，ge (n) = r2 (n −
+26 | s(e))。由 diagonal bound，每个 s(e) ≤ 2X 都满足
+27 |                                            q
+28 |                                  kge k2,X
+29 |  log X.
+30 |
+31 | 因此 Minkowski 给出
+32 |                                       b
+33 |                    kZX − ZB,X k2,X ≤ 2 max kge k2,X
+34 |  (log X)−1/2 → 0.
+35 |                                       h e
+36 | Rectangle norms 已有界，所以 second moments 和 mixed moments 一并转移，证明 The‑
+37 | orem A。仅说 symmetric difference 占比趋零是不充分的；这里已经实际控制 weights。
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 19 页 L40–59 原文摘录</summary>
+
+~~~~text
+40 | Theorem A+ ：single full‑domain sequence. [PROVED]
+41 | 定义
+42 |                                  1         X
+43 |                      W (n) =                         r2 (n − 3c − 5d ),       n > 1.                 (20)
+44 |                                |D(n)|
+45 |                                         (c,d)∈D(n)
+46 |
+47 | 则 W (n) = 0 ⇐⇒ R(n) = 0，且一致于 n ∈ IX 的 domain‑size comparison 与 Minkowski
+48 | 给出
+49 |                         kW − ZX k2,X
+50 |  (log X)−1/2 .                (21)
+51 |
+52 | 具体地，令 B = |D(2X) \ HX |，由 nonnegativity，
+53 |
+54 |                                           B               1               X
+55 |                    |W (n) − ZX (n)| ≤          ZX (n) +                         ge (n).
+56 |                                          |HX |          |HX |
+57 |                                                                   e∈D(2X)\HX
+58 |                                         p
+59 | 第一项的 L2 norm 为 O(1/ log X)；第二项为 O(1/     log X)。因此(12)、(13) 对 W 同样成立。
+~~~~
+
+</details>
+
+实例见 `AC.Small.rect125`。
+
+## F8 · `AC.Window.strip_ratio`
+
+[`A303656lean/Rectangles.lean` L116](A303656lean/Rectangles.lean#L116)
+
+```lean
+theorem strip_ratio :
+    Tendsto (fun X => ((strip X).card:ℝ)/(box X).card) atTop (𝓝 0)
+```
+
+```text
+AC.Window.strip_ratio : Filter.Tendsto (fun X => ↑(AC.Window.strip X).card / ↑(AC.Window.box X).card) Filter.atTop
+  (nhds 0)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L29-L29)
+
+~~~~text
+7. Curved domain 与 full D(n) 只有 O(log X) 条额外指数对。每条 shifted r2 的 normalized L² norm O(sqrt(log X))，除以 M≈log²X，Minkowski 给出 O((log X)^−1/2)。这实际控制了weight，不只比较unweighted symmetric difference。
+~~~~
+
+[原文 PDF 第 19 页 L23–37（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19) 与 [原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。内矩形的两边分别选为 max(0,⌊log_b(2X)⌋−2)，b=3、5。外矩形各延长 3，所有 n∈[X,2X] 的 domain 夹在其间。内层平移 2s≤X。外层点数至多 9(L₅+3)，内层至少 L₅²。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 19 页 L23–37 原文摘录</summary>
+
+~~~~text
+23 | 4.4   Curved domain 与完整 domain 的 weighted transfer
+24 |
+25 | Step 5: weighted domain transfer. 写 h = |HX |、b = h − NX = O(log X)，ge (n) = r2 (n −
+26 | s(e))。由 diagonal bound，每个 s(e) ≤ 2X 都满足
+27 |                                            q
+28 |                                  kge k2,X
+29 |  log X.
+30 |
+31 | 因此 Minkowski 给出
+32 |                                       b
+33 |                    kZX − ZB,X k2,X ≤ 2 max kge k2,X
+34 |  (log X)−1/2 → 0.
+35 |                                       h e
+36 | Rectangle norms 已有界，所以 second moments 和 mixed moments 一并转移，证明 The‑
+37 | orem A。仅说 symmetric difference 占比趋零是不充分的；这里已经实际控制 weights。
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 19 页 L40–59 原文摘录</summary>
+
+~~~~text
+40 | Theorem A+ ：single full‑domain sequence. [PROVED]
+41 | 定义
+42 |                                  1         X
+43 |                      W (n) =                         r2 (n − 3c − 5d ),       n > 1.                 (20)
+44 |                                |D(n)|
+45 |                                         (c,d)∈D(n)
+46 |
+47 | 则 W (n) = 0 ⇐⇒ R(n) = 0，且一致于 n ∈ IX 的 domain‑size comparison 与 Minkowski
+48 | 给出
+49 |                         kW − ZX k2,X
+50 |  (log X)−1/2 .                (21)
+51 |
+52 | 具体地，令 B = |D(2X) \ HX |，由 nonnegativity，
+53 |
+54 |                                           B               1               X
+55 |                    |W (n) − ZX (n)| ≤          ZX (n) +                         ge (n).
+56 |                                          |HX |          |HX |
+57 |                                                                   e∈D(2X)\HX
+58 |                                         p
+59 | 第一项的 L2 norm 为 O(1/ log X)；第二项为 O(1/     log X)。因此(12)、(13) 对 W 同样成立。
+~~~~
+
+</details>
+
+实例见 `AC.Small.rect125`。
+
+## F8 · `AC.Window.short_shift`
+
+[`A303656lean/Rectangles.lean` L89](A303656lean/Rectangles.lean#L89)
+
+```lean
+theorem short_shift {t : ℕ × ℕ} {X : ℕ} (ht : t ∈ box X) : 2*shift t ≤ X
+```
+
+```text
+@AC.Window.short_shift : ∀ {t : ℕ × ℕ} {X : ℕ}, t ∈ AC.Window.box X → 2 * AC.Limit.shift t ≤ X
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L29-L29)
+
+~~~~text
+7. Curved domain 与 full D(n) 只有 O(log X) 条额外指数对。每条 shifted r2 的 normalized L² norm O(sqrt(log X))，除以 M≈log²X，Minkowski 给出 O((log X)^−1/2)。这实际控制了weight，不只比较unweighted symmetric difference。
+~~~~
+
+[原文 PDF 第 19 页 L23–37（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19) 与 [原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。内矩形的两边分别选为 max(0,⌊log_b(2X)⌋−2)，b=3、5。外矩形各延长 3，所有 n∈[X,2X] 的 domain 夹在其间。内层平移 2s≤X。外层点数至多 9(L₅+3)，内层至少 L₅²。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 19 页 L23–37 原文摘录</summary>
+
+~~~~text
+23 | 4.4   Curved domain 与完整 domain 的 weighted transfer
+24 |
+25 | Step 5: weighted domain transfer. 写 h = |HX |、b = h − NX = O(log X)，ge (n) = r2 (n −
+26 | s(e))。由 diagonal bound，每个 s(e) ≤ 2X 都满足
+27 |                                            q
+28 |                                  kge k2,X
+29 |  log X.
+30 |
+31 | 因此 Minkowski 给出
+32 |                                       b
+33 |                    kZX − ZB,X k2,X ≤ 2 max kge k2,X
+34 |  (log X)−1/2 → 0.
+35 |                                       h e
+36 | Rectangle norms 已有界，所以 second moments 和 mixed moments 一并转移，证明 The‑
+37 | orem A。仅说 symmetric difference 占比趋零是不充分的；这里已经实际控制 weights。
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 19 页 L40–59 原文摘录</summary>
+
+~~~~text
+40 | Theorem A+ ：single full‑domain sequence. [PROVED]
+41 | 定义
+42 |                                  1         X
+43 |                      W (n) =                         r2 (n − 3c − 5d ),       n > 1.                 (20)
+44 |                                |D(n)|
+45 |                                         (c,d)∈D(n)
+46 |
+47 | 则 W (n) = 0 ⇐⇒ R(n) = 0，且一致于 n ∈ IX 的 domain‑size comparison 与 Minkowski
+48 | 给出
+49 |                         kW − ZX k2,X
+50 |  (log X)−1/2 .                (21)
+51 |
+52 | 具体地，令 B = |D(2X) \ HX |，由 nonnegativity，
+53 |
+54 |                                           B               1               X
+55 |                    |W (n) − ZX (n)| ≤          ZX (n) +                         ge (n).
+56 |                                          |HX |          |HX |
+57 |                                                                   e∈D(2X)\HX
+58 |                                         p
+59 | 第一项的 L2 norm 为 O(1/ log X)；第二项为 O(1/     log X)。因此(12)、(13) 对 W 同样成立。
+~~~~
+
+</details>
+
+实例见 `AC.Small.rect125`。
+
+## F8 · `AC.Window.powers`
+
+[`A303656lean/WindowLaw.lean` L80](A303656lean/WindowLaw.lean#L80)
+
+```lean
+theorem powers (q : ℕ+) {b : ℕ} (hb : 1 < b) :
+    Matches (fun X => range (width b X)) (fun i => (b:ZMod q.val)^i)
+      (fun i : ZMod (axis q.val b) => powerAt q b i.val)
+```
+
+```text
+AC.Window.powers : ∀ (q : ℕ+) {b : ℕ},
+  1 < b →
+    AC.Window.Matches (fun X => Finset.range (AC.Window.width b X)) (fun i => ↑b ^ i) fun i =>
+      AC.Limit.powerAt q b i.val
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L27–28](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L27-L28)
+
+~~~~text
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+6. β_q first moments 由 fixed-q lattice count 给出，无需 primes-in-progressions theorem。Martingale norm C 与 integer second moment C 相同，混合矩因此产生 exact variance identity。
+~~~~
+
+[原文 PDF 第 19 页 L4–16（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。对固定 q，先去掉每个底数的有限前段，再在两个完整轴周期上作有限平均。同一底数的各个素幂分量用同一指数。这里只证极限，无需原文给的速率。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 19 页 L4–16 原文摘录</summary>
+
+~~~~text
+ 4 | 对每个 shift s ≤ X/2，在两个 endpoints 相减。Error 对所用全部 shifts 一致；平均 over
+ 5 | shifts 不放大它。于是对每个 residue a mod q，
+ 6 |                                       q X
+ 7 |                                 lim       ZB,X (n) = fq (a).
+ 8 |                                  X    X
+ 9 |                                            n∈IX
+10 |                                           n≡a (q)
+11 |
+12 |
+13 | 这里先固定 q，再令 X → ∞；eventual‑periodic exponent error 为 Oq (L−1   −1
+14 |                                                          3 + L5 )。故
+15 |
+16 |                                 lim EX ZB,X (n)fq (n) = kfq k22 ,
+~~~~
+
+</details>
+
+实例见 `AC.Small.rect125`、`AC.Small.profinite120`。
+
+## F8 · `AC.Window.shifts`
+
+[`A303656lean/WindowLaw.lean` L92](A303656lean/WindowLaw.lean#L92)
+
+```lean
+theorem shifts (q : ℕ+) :
+    Matches box (fun t => (shift t : ZMod q.val)) (shiftAt q)
+```
+
+```text
+AC.Window.shifts : ∀ (q : ℕ+), AC.Window.Matches AC.Window.box (fun t => ↑(AC.Limit.shift t)) (AC.Quad.shiftAt q)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L27–28](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L27-L28)
+
+~~~~text
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+6. β_q first moments 由 fixed-q lattice count 给出，无需 primes-in-progressions theorem。Martingale norm C 与 integer second moment C 相同，混合矩因此产生 exact variance identity。
+~~~~
+
+[原文 PDF 第 19 页 L4–16（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。对固定 q，先去掉每个底数的有限前段，再在两个完整轴周期上作有限平均。同一底数的各个素幂分量用同一指数。这里只证极限，无需原文给的速率。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 19 页 L4–16 原文摘录</summary>
+
+~~~~text
+ 4 | 对每个 shift s ≤ X/2，在两个 endpoints 相减。Error 对所用全部 shifts 一致；平均 over
+ 5 | shifts 不放大它。于是对每个 residue a mod q，
+ 6 |                                       q X
+ 7 |                                 lim       ZB,X (n) = fq (a).
+ 8 |                                  X    X
+ 9 |                                            n∈IX
+10 |                                           n≡a (q)
+11 |
+12 |
+13 | 这里先固定 q，再令 X → ∞；eventual‑periodic exponent error 为 Oq (L−1   −1
+14 |                                                          3 + L5 )。故
+15 |
+16 |                                 lim EX ZB,X (n)fq (n) = kfq k22 ,
+~~~~
+
+</details>
+
+实例见 `AC.Small.rect125`、`AC.Small.profinite120`。
+
+## F8 · `AC.Window.first_box`
+
+[`A303656lean/WindowLaw.lean` L99](A303656lean/WindowLaw.lean#L99)
+
+```lean
+theorem first_box (q : ℕ+) (a : ZMod q.val) :
+    Tendsto (fun X => mean (box X) (fun t =>
+      Real.pi * beta (a - (shift t:ZMod q.val)) / q.val)) atTop (𝓝 (residue q a/q.val))
+```
+
+```text
+AC.Window.first_box : ∀ (q : ℕ+) (a : ZMod ↑q),
+  Filter.Tendsto
+    (fun X => AC.Window.mean (AC.Window.box X) fun t => Real.pi * AC.Local.beta (a - ↑(AC.Limit.shift t)) / ↑↑q)
+    Filter.atTop (nhds (AC.Limit.residue q a / ↑↑q))
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L27–28](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L27-L28)
+
+~~~~text
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+6. β_q first moments 由 fixed-q lattice count 给出，无需 primes-in-progressions theorem。Martingale norm C 与 integer second moment C 相同，混合矩因此产生 exact variance identity。
+~~~~
+
+[原文 PDF 第 19 页 L4–16（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。对固定 q，先去掉每个底数的有限前段，再在两个完整轴周期上作有限平均。同一底数的各个素幂分量用同一指数。这里只证极限，无需原文给的速率。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 19 页 L4–16 原文摘录</summary>
+
+~~~~text
+ 4 | 对每个 shift s ≤ X/2，在两个 endpoints 相减。Error 对所用全部 shifts 一致；平均 over
+ 5 | shifts 不放大它。于是对每个 residue a mod q，
+ 6 |                                       q X
+ 7 |                                 lim       ZB,X (n) = fq (a).
+ 8 |                                  X    X
+ 9 |                                            n∈IX
+10 |                                           n≡a (q)
+11 |
+12 |
+13 | 这里先固定 q，再令 X → ∞；eventual‑periodic exponent error 为 Oq (L−1   −1
+14 |                                                          3 + L5 )。故
+15 |
+16 |                                 lim EX ZB,X (n)fq (n) = kfq k22 ,
+~~~~
+
+</details>
+
+实例见 `AC.Small.rect125`、`AC.Small.profinite120`。
+
+## F8 · `AC.Window.kernel_box`
+
+[`A303656lean/WindowLaw.lean` L106](A303656lean/WindowLaw.lean#L106)
+
+```lean
+theorem kernel_box (q : ℕ+) :
+    Tendsto (fun X => mean (box X ×ˢ box X) (fun t =>
+      Real.pi^2 * kernel q (shift t.1) (shift t.2))) atTop (𝓝 (second q))
+```
+
+```text
+AC.Window.kernel_box : ∀ (q : ℕ+),
+  Filter.Tendsto
+    (fun X =>
+      AC.Window.mean (AC.Window.box X ×ˢ AC.Window.box X) fun t =>
+        Real.pi ^ 2 * AC.Quad.kernel q ↑(AC.Limit.shift t.1) ↑(AC.Limit.shift t.2))
+    Filter.atTop (nhds (AC.Limit.second q))
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L27–28](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L27-L28)
+
+~~~~text
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+6. β_q first moments 由 fixed-q lattice count 给出，无需 primes-in-progressions theorem。Martingale norm C 与 integer second moment C 相同，混合矩因此产生 exact variance identity。
+~~~~
+
+[原文 PDF 第 17 页 L58–65（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17) 与 [原文 PDF 第 18 页 L9–15（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)。对两个指数对的乘积经验分布使用相同极限定理，并结合 V (16)。只在固定 q 下使用。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 17 页 L58–65 原文摘录</summary>
+
+~~~~text
+58 | 要把右边送到(11)，先截 divisor sum 到 fixed Y ，并用 K2a 逼近 κ2 。此时 integrand 是 mod‑
+59 | ulus
+60 |                         2a lcm{d ≤ Y : d odd}
+61 |
+62 | 上的 bounded periodic function，故由 fixed‑modulus shift‑law convergence，其 empir‑
+63 | ical expectation 收敛到 µ ⊗ µ expectation。删除 t = 0 pairs 在这个 fixed truncation 上仅改
+64 |         −1
+65 | 变 OY (NX   )。不能把 infinite divisor sum 先代入 t = 0。
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 18 页 L9–15 原文摘录</summary>
+
+~~~~text
+ 9 | Step 2: finite local norms converge to the same C. 有限群上的 convolution identity 给出
+10 |
+11 |                               kfq k22 = π 2 Eµ⊗µ Kq (S − S ′ ).                                  (16)
+12 |
+13 | 由 positive expansion，
+14 |
+15 |                          0 ≤ Kq (T ) ≤ 2V (T ),               EV (T ) < ∞.
+~~~~
+
+</details>
+
+实例见 `AC.Small.profinite120`、`AC.Small.window120`。
+
+## F8 · `AC.Window.prog_prefix`
+
+[`A303656lean/ShiftWindow.lean` L32](A303656lean/ShiftWindow.lean#L32)
+
+```lean
+theorem prog_prefix (q : ℕ+) (a : ZMod q.val) (X s : ℕ) (hs : s < X) :
+    progSum q a X s = countTo q (a-(s:ZMod q.val)) (2*X-s) - countTo q (a-(s:ZMod q.val)) (X-s-1)
+```
+
+```text
+AC.Window.prog_prefix : ∀ (q : ℕ+) (a : ZMod ↑q) (X s : ℕ),
+  s < X → AC.Window.progSum q a X s = AC.Disk.countTo q (a - ↑s) (2 * X - s) - AC.Disk.countTo q (a - ↑s) (X - s - 1)
+```
+
+[`analysis/wave3/R1/card.md` L17–20](../../../analysis/wave3/R1/card.md#L17-L20)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L28–28](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L28-L28)
+
+~~~~text
+6. β_q first moments 由 fixed-q lattice count 给出，无需 primes-in-progressions theorem。Martingale norm C 与 integer second moment C 相同，混合矩因此产生 exact variance identity。
+~~~~
+
+[原文 PDF 第 19 页 L4–19（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。对每个 s<X 取两个前缀 2X−s 和 X−s−1，主项长度为 X+1。分母保留 X，余下的单项至多 π。对所有内层平移统一成立。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 19 页 L4–19 原文摘录</summary>
+
+~~~~text
+ 4 | 对每个 shift s ≤ X/2，在两个 endpoints 相减。Error 对所用全部 shifts 一致；平均 over
+ 5 | shifts 不放大它。于是对每个 residue a mod q，
+ 6 |                                       q X
+ 7 |                                 lim       ZB,X (n) = fq (a).
+ 8 |                                  X    X
+ 9 |                                            n∈IX
+10 |                                           n≡a (q)
+11 |
+12 |
+13 | 这里先固定 q，再令 X → ∞；eventual‑periodic exponent error 为 Oq (L−1   −1
+14 |                                                          3 + L5 )。故
+15 |
+16 |                                 lim EX ZB,X (n)fq (n) = kfq k22 ,
+17 |                                  X
+18 |
+19 | 而 periodicity 给出 EX fq (n)2 → kfq k22 。与(15)合并，展开 square，得到(12) 的 rectangle 版
+~~~~
+
+</details>
+
+实例见 `AC.Small.disk9`、`AC.Small.first_three`。
+
+## F8 · `AC.Window.prog_error`
+
+[`A303656lean/ShiftWindow.lean` L51](A303656lean/ShiftWindow.lean#L51)
+
+```lean
+theorem prog_error (q : ℕ+) (a : ZMod q.val) {X s : ℕ} (hs : s < X) :
+    |progSum q a X s - X * (π * beta (a-(s:ZMod q.val)) / q.val)| ≤ 2 * err q X + π
+```
+
+```text
+AC.Window.prog_error : ∀ (q : ℕ+) (a : ZMod ↑q) {X s : ℕ},
+  s < X → |AC.Window.progSum q a X s - ↑X * (Real.pi * AC.Local.beta (a - ↑s) / ↑↑q)| ≤ 2 * AC.Disk.err q X + Real.pi
+```
+
+[`analysis/wave3/R1/card.md` L17–20](../../../analysis/wave3/R1/card.md#L17-L20)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L28–28](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L28-L28)
+
+~~~~text
+6. β_q first moments 由 fixed-q lattice count 给出，无需 primes-in-progressions theorem。Martingale norm C 与 integer second moment C 相同，混合矩因此产生 exact variance identity。
+~~~~
+
+[原文 PDF 第 19 页 L4–19（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。对每个 s<X 取两个前缀 2X−s 和 X−s−1，主项长度为 X+1。分母保留 X，余下的单项至多 π。对所有内层平移统一成立。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 19 页 L4–19 原文摘录</summary>
+
+~~~~text
+ 4 | 对每个 shift s ≤ X/2，在两个 endpoints 相减。Error 对所用全部 shifts 一致；平均 over
+ 5 | shifts 不放大它。于是对每个 residue a mod q，
+ 6 |                                       q X
+ 7 |                                 lim       ZB,X (n) = fq (a).
+ 8 |                                  X    X
+ 9 |                                            n∈IX
+10 |                                           n≡a (q)
+11 |
+12 |
+13 | 这里先固定 q，再令 X → ∞；eventual‑periodic exponent error 为 Oq (L−1   −1
+14 |                                                          3 + L5 )。故
+15 |
+16 |                                 lim EX ZB,X (n)fq (n) = kfq k22 ,
+17 |                                  X
+18 |
+19 | 而 periodicity 给出 EX fq (n)2 → kfq k22 。与(15)合并，展开 square，得到(12) 的 rectangle 版
+~~~~
+
+</details>
+
+实例见 `AC.Small.disk9`、`AC.Small.first_three`。
+
+## F8 · `AC.Window.boxFirst_limit`
+
+[`A303656lean/ShiftWindow.lean` L122](A303656lean/ShiftWindow.lean#L122)
+
+```lean
+theorem boxFirst_limit (q : ℕ+) (a : ZMod q.val) :
+    Tendsto (boxFirst q a) atTop (𝓝 (residue q a/q.val))
+```
+
+```text
+AC.Window.boxFirst_limit : ∀ (q : ℕ+) (a : ZMod ↑q),
+  Filter.Tendsto (AC.Window.boxFirst q a) Filter.atTop (nhds (AC.Limit.residue q a / ↑↑q))
+```
+
+[`analysis/wave3/R1/card.md` L17–20](../../../analysis/wave3/R1/card.md#L17-L20)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L28–28](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L28-L28)
+
+~~~~text
+6. β_q first moments 由 fixed-q lattice count 给出，无需 primes-in-progressions theorem。Martingale norm C 与 integer second moment C 相同，混合矩因此产生 exact variance identity。
+~~~~
+
+[原文 PDF 第 19 页 L4–19（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。对每个 s<X 取两个前缀 2X−s 和 X−s−1，主项长度为 X+1。分母保留 X，余下的单项至多 π。对所有内层平移统一成立。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 19 页 L4–19 原文摘录</summary>
+
+~~~~text
+ 4 | 对每个 shift s ≤ X/2，在两个 endpoints 相减。Error 对所用全部 shifts 一致；平均 over
+ 5 | shifts 不放大它。于是对每个 residue a mod q，
+ 6 |                                       q X
+ 7 |                                 lim       ZB,X (n) = fq (a).
+ 8 |                                  X    X
+ 9 |                                            n∈IX
+10 |                                           n≡a (q)
+11 |
+12 |
+13 | 这里先固定 q，再令 X → ∞；eventual‑periodic exponent error 为 Oq (L−1   −1
+14 |                                                          3 + L5 )。故
+15 |
+16 |                                 lim EX ZB,X (n)fq (n) = kfq k22 ,
+17 |                                  X
+18 |
+19 | 而 periodicity 给出 EX fq (n)2 → kfq k22 。与(15)合并，展开 square，得到(12) 的 rectangle 版
+~~~~
+
+</details>
+
+实例见 `AC.Small.disk9`、`AC.Small.first_three`。
+
+## F8 · `AC.Window.block_bounds`
+
+[`A303656lean/WindowFirst.lean` L34](A303656lean/WindowFirst.lean#L34)
+
+```lean
+theorem block_bounds {n X : ℕ} (hx : 0 < width 5 X) (hn : n ∈ Icc X (2*X)) :
+    ((box X).card:ℝ) / (frame X).card * block (box X) X n ≤ W n ∧
+    W n ≤ block (box X) X n + block (strip X) X n
+```
+
+```text
+@AC.Window.block_bounds : ∀ {n X : ℕ},
+  0 < AC.Window.width 5 X →
+    n ∈ Finset.Icc X (2 * X) →
+      ↑(AC.Window.box X).card / ↑(AC.Window.frame X).card * AC.Window.block (AC.Window.box X) X n ≤ AC.Limit.W n ∧
+        AC.Limit.W n ≤ AC.Window.block (AC.Window.box X) X n + AC.Window.block (AC.Window.strip X) X n
+```
+
+[`analysis/wave3/R1/card.md` L17–20](../../../analysis/wave3/R1/card.md#L17-L20)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L28–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L28-L29)
+
+~~~~text
+6. β_q first moments 由 fixed-q lattice count 给出，无需 primes-in-progressions theorem。Martingale norm C 与 integer second moment C 相同，混合矩因此产生 exact variance identity。
+7. Curved domain 与 full D(n) 只有 O(log X) 条额外指数对。每条 shifted r2 的 normalized L² norm O(sqrt(log X))，除以 M≈log²X，Minkowski 给出 O((log X)^−1/2)。这实际控制了weight，不只比较unweighted symmetric difference。
+~~~~
+
+[原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。对原 W 从逐点夹逼开始，再按非负权在剩余类上求和。外层平移即使大于 X，仍可由半径 √(2X) 的圆盘估计总贡献，故 G2 不调用平移相关或二阶矩。结论就是原定义 First，未改变 a、q 的量词。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 19 页 L40–59 原文摘录</summary>
+
+~~~~text
+40 | Theorem A+ ：single full‑domain sequence. [PROVED]
+41 | 定义
+42 |                                  1         X
+43 |                      W (n) =                         r2 (n − 3c − 5d ),       n > 1.                 (20)
+44 |                                |D(n)|
+45 |                                         (c,d)∈D(n)
+46 |
+47 | 则 W (n) = 0 ⇐⇒ R(n) = 0，且一致于 n ∈ IX 的 domain‑size comparison 与 Minkowski
+48 | 给出
+49 |                         kW − ZX k2,X
+50 |  (log X)−1/2 .                (21)
+51 |
+52 | 具体地，令 B = |D(2X) \ HX |，由 nonnegativity，
+53 |
+54 |                                           B               1               X
+55 |                    |W (n) − ZX (n)| ≤          ZX (n) +                         ge (n).
+56 |                                          |HX |          |HX |
+57 |                                                                   e∈D(2X)\HX
+58 |                                         p
+59 | 第一项的 L2 norm 为 O(1/ log X)；第二项为 O(1/     log X)。因此(12)、(13) 对 W 同样成立。
+~~~~
+
+</details>
+
+实例见 `AC.Small.rect125`、`AC.Small.first_three`。
+
+## F8 · `AC.Window.first_sandwich`
+
+[`A303656lean/WindowFirst.lean` L67](A303656lean/WindowFirst.lean#L67)
+
+```lean
+theorem first_sandwich (q : ℕ+) (a : ZMod q.val) {X : ℕ}
+    (hp : 0 < X) (hx : 0 < width 5 X) :
+    ((box X).card:ℝ)/(frame X).card * boxFirst q a X ≤ empirical (progression W q a) X ∧
+    empirical (progression W q a) X ≤ boxFirst q a X +
+      (strip X).card / ((box X).card:ℝ) * (2*π + err q X / X)
+```
+
+```text
+AC.Window.first_sandwich : ∀ (q : ℕ+) (a : ZMod ↑q) {X : ℕ},
+  0 < X →
+    0 < AC.Window.width 5 X →
+      ↑(AC.Window.box X).card / ↑(AC.Window.frame X).card * AC.Window.boxFirst q a X ≤
+          AC.Limit.empirical (AC.Limit.progression AC.Limit.W q a) X ∧
+        AC.Limit.empirical (AC.Limit.progression AC.Limit.W q a) X ≤
+          AC.Window.boxFirst q a X +
+            ↑(AC.Window.strip X).card / ↑(AC.Window.box X).card * (2 * Real.pi + AC.Disk.err q X / ↑X)
+```
+
+[`analysis/wave3/R1/card.md` L17–20](../../../analysis/wave3/R1/card.md#L17-L20)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L28–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L28-L29)
+
+~~~~text
+6. β_q first moments 由 fixed-q lattice count 给出，无需 primes-in-progressions theorem。Martingale norm C 与 integer second moment C 相同，混合矩因此产生 exact variance identity。
+7. Curved domain 与 full D(n) 只有 O(log X) 条额外指数对。每条 shifted r2 的 normalized L² norm O(sqrt(log X))，除以 M≈log²X，Minkowski 给出 O((log X)^−1/2)。这实际控制了weight，不只比较unweighted symmetric difference。
+~~~~
+
+[原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。对原 W 从逐点夹逼开始，再按非负权在剩余类上求和。外层平移即使大于 X，仍可由半径 √(2X) 的圆盘估计总贡献，故 G2 不调用平移相关或二阶矩。结论就是原定义 First，未改变 a、q 的量词。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 19 页 L40–59 原文摘录</summary>
+
+~~~~text
+40 | Theorem A+ ：single full‑domain sequence. [PROVED]
+41 | 定义
+42 |                                  1         X
+43 |                      W (n) =                         r2 (n − 3c − 5d ),       n > 1.                 (20)
+44 |                                |D(n)|
+45 |                                         (c,d)∈D(n)
+46 |
+47 | 则 W (n) = 0 ⇐⇒ R(n) = 0，且一致于 n ∈ IX 的 domain‑size comparison 与 Minkowski
+48 | 给出
+49 |                         kW − ZX k2,X
+50 |  (log X)−1/2 .                (21)
+51 |
+52 | 具体地，令 B = |D(2X) \ HX |，由 nonnegativity，
+53 |
+54 |                                           B               1               X
+55 |                    |W (n) − ZX (n)| ≤          ZX (n) +                         ge (n).
+56 |                                          |HX |          |HX |
+57 |                                                                   e∈D(2X)\HX
+58 |                                         p
+59 | 第一项的 L2 norm 为 O(1/ log X)；第二项为 O(1/     log X)。因此(12)、(13) 对 W 同样成立。
+~~~~
+
+</details>
+
+实例见 `AC.Small.rect125`、`AC.Small.first_three`。
+
+## F8 · `AC.Limit.first_W`
+
+[`A303656lean/WindowFirst.lean` L105](A303656lean/WindowFirst.lean#L105)
+
+```lean
+theorem first_W : First
+```
+
+```text
+AC.Limit.first_W : AC.Limit.First
+```
+
+[`analysis/wave3/R1/card.md` L17–20](../../../analysis/wave3/R1/card.md#L17-L20)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L28–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L28-L29)
+
+~~~~text
+6. β_q first moments 由 fixed-q lattice count 给出，无需 primes-in-progressions theorem。Martingale norm C 与 integer second moment C 相同，混合矩因此产生 exact variance identity。
+7. Curved domain 与 full D(n) 只有 O(log X) 条额外指数对。每条 shifted r2 的 normalized L² norm O(sqrt(log X))，除以 M≈log²X，Minkowski 给出 O((log X)^−1/2)。这实际控制了weight，不只比较unweighted symmetric difference。
+~~~~
+
+[原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。对原 W 从逐点夹逼开始，再按非负权在剩余类上求和。外层平移即使大于 X，仍可由半径 √(2X) 的圆盘估计总贡献，故 G2 不调用平移相关或二阶矩。结论就是原定义 First，未改变 a、q 的量词。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 19 页 L40–59 原文摘录</summary>
+
+~~~~text
+40 | Theorem A+ ：single full‑domain sequence. [PROVED]
+41 | 定义
+42 |                                  1         X
+43 |                      W (n) =                         r2 (n − 3c − 5d ),       n > 1.                 (20)
+44 |                                |D(n)|
+45 |                                         (c,d)∈D(n)
+46 |
+47 | 则 W (n) = 0 ⇐⇒ R(n) = 0，且一致于 n ∈ IX 的 domain‑size comparison 与 Minkowski
+48 | 给出
+49 |                         kW − ZX k2,X
+50 |  (log X)−1/2 .                (21)
+51 |
+52 | 具体地，令 B = |D(2X) \ HX |，由 nonnegativity，
+53 |
+54 |                                           B               1               X
+55 |                    |W (n) − ZX (n)| ≤          ZX (n) +                         ge (n).
+56 |                                          |HX |          |HX |
+57 |                                                                   e∈D(2X)\HX
+58 |                                         p
+59 | 第一项的 L2 norm 为 O(1/ log X)；第二项为 O(1/     log X)。因此(12)、(13) 对 W 同样成立。
+~~~~
+
+</details>
+
+实例见 `AC.Small.rect125`、`AC.Small.first_three`。
+
+## F8 · `AC.Corr.coeff_eq`
+
+[`A303656lean/Chamizo.lean` L87](A303656lean/Chamizo.lean#L87)
+
+```lean
+theorem coeff_eq {m : ℕ} (hm : 0 < m) :
+    coeff m = 8 * kappa m * oddMass m
+```
+
+```text
+@AC.Corr.coeff_eq : ∀ {m : ℕ}, 0 < m → AC.Corr.coeff m = 8 * AC.Corr.kappa m * AC.Corr.oddMass m
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L23–23](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L23-L23)
+
+~~~~text
+1. Chamizo 原始来源：https://link.springer.com/article/10.1007/s00009-021-01959-3，Theorem 1.1。精确 main term 为 8κ2(h)σ_{−1}(odd h)，κ2(h)=1 for odd h，κ2(h)=2−3·2^{-v2(h)} for even h。代 θ=7/64，在 1≤h≤x 得 uniform error Oε(x^{71/96+ε})。V 的两个 dyadic endpoints 均为 Θ(X)，且显式满足 h≤lower endpoint，故引用范围合法。
+~~~~
+
+[原文 PDF 第 7 页 L13–23（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7) 及 [原文 PDF 第 7 页 L56–69（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7)。逐项把 σ(u)/u 换为正除数倒数和，u 为 m 的奇部。保留绝对值，分别检查 v₂=0 与 v₂≥1，得到主项 8κ₂(m)Σ_{d|m,2∤d}1/d。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 7 页 L13–23 原文摘录</summary>
+
+~~~~text
+13 | 2.1   Chamizo 原文：main term 与全部四个 ranges
+14 |
+15 | E1：已发表的 uniform correlation theorem. [PROVED]
+16 | 沿用 Chamizo 的 notation，令 m ∈ Z>0 、2k k m，
+17 |                                  X
+18 |                        S(x, m) =      r2 (t)r2 (t + m),
+19 |                                             0≤t≤x
+20 |
+21 | 并令                                                               \x10m\x11 x
+22 |                           E(x, m) = S(x, m) − 8 2k+1 − 3 σ                    .
+23 |                                                                      2k   m
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 7 页 L56–69 原文摘录</summary>
+
+~~~~text
+56 | 原文 §2 把 S(x, m) 与满足 c2 + d2 ≤ x 的 quadruple count 对应，因而包含原点的 convention
+57 | 如上。若选择从 t = 1 开始定义 S，须减去 r2 (m)；本报告随后使用的两端 difference 会将该项
+58 | 恰好抵消。
+59 | 写 m = 2k m0 ，m0 odd，定义
+60 |                                                     
+61 |                                      2k+1 − 3       1,               k = 0,
+62 |                           κ2 (m) =              =
+63 |                                        2k           2 − 3 · 2−k ,    k ≥ 1.
+64 |
+65 | 因此 main coefficient 精确为
+66 |
+67 |                    S(m) = 8κ2 (m)σ−1 (m0 ),         S(x, m) = xS(m) + E(x, m).                        (E2)
+68 |
+69 | 特别地 1/2 ≤ κ2 (m) < 2。不能删掉这个 2‑adic factor。
+~~~~
+
+</details>
+
+实例见 `AC.Small.parity_factor`。
+
+## F8 · `AC.Corr.kappa_bounds`
+
+[`A303656lean/Chamizo.lean` L52](A303656lean/Chamizo.lean#L52)
+
+```lean
+theorem kappa_bounds (m : ℕ) : 1/2 ≤ kappa m ∧ kappa m < 2
+```
+
+```text
+AC.Corr.kappa_bounds : ∀ (m : ℕ), 1 / 2 ≤ AC.Corr.kappa m ∧ AC.Corr.kappa m < 2
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L23–23](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L23-L23)
+
+~~~~text
+1. Chamizo 原始来源：https://link.springer.com/article/10.1007/s00009-021-01959-3，Theorem 1.1。精确 main term 为 8κ2(h)σ_{−1}(odd h)，κ2(h)=1 for odd h，κ2(h)=2−3·2^{-v2(h)} for even h。代 θ=7/64，在 1≤h≤x 得 uniform error Oε(x^{71/96+ε})。V 的两个 dyadic endpoints 均为 Θ(X)，且显式满足 h≤lower endpoint，故引用范围合法。
+~~~~
+
+[原文 PDF 第 7 页 L13–23（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7) 及 [原文 PDF 第 7 页 L56–69（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7)。逐项把 σ(u)/u 换为正除数倒数和，u 为 m 的奇部。保留绝对值，分别检查 v₂=0 与 v₂≥1，得到主项 8κ₂(m)Σ_{d|m,2∤d}1/d。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 7 页 L13–23 原文摘录</summary>
+
+~~~~text
+13 | 2.1   Chamizo 原文：main term 与全部四个 ranges
+14 |
+15 | E1：已发表的 uniform correlation theorem. [PROVED]
+16 | 沿用 Chamizo 的 notation，令 m ∈ Z>0 、2k k m，
+17 |                                  X
+18 |                        S(x, m) =      r2 (t)r2 (t + m),
+19 |                                             0≤t≤x
+20 |
+21 | 并令                                                               \x10m\x11 x
+22 |                           E(x, m) = S(x, m) − 8 2k+1 − 3 σ                    .
+23 |                                                                      2k   m
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 7 页 L56–69 原文摘录</summary>
+
+~~~~text
+56 | 原文 §2 把 S(x, m) 与满足 c2 + d2 ≤ x 的 quadruple count 对应，因而包含原点的 convention
+57 | 如上。若选择从 t = 1 开始定义 S，须减去 r2 (m)；本报告随后使用的两端 difference 会将该项
+58 | 恰好抵消。
+59 | 写 m = 2k m0 ，m0 odd，定义
+60 |                                                     
+61 |                                      2k+1 − 3       1,               k = 0,
+62 |                           κ2 (m) =              =
+63 |                                        2k           2 − 3 · 2−k ,    k ≥ 1.
+64 |
+65 | 因此 main coefficient 精确为
+66 |
+67 |                    S(m) = 8κ2 (m)σ−1 (m0 ),         S(x, m) = xS(m) + E(x, m).                        (E2)
+68 |
+69 | 特别地 1/2 ≤ κ2 (m) < 2。不能删掉这个 2‑adic factor。
+~~~~
+
+</details>
+
+实例见 `AC.Small.parity_factor`。
+
+## F8 · `AC.Corr.branches_le`
+
+[`A303656lean/CorrRange.lean` L15](A303656lean/CorrRange.lean#L15)
+
+```lean
+theorem branches_le {x m : ℝ} (hm : 1 ≤ m) (h : m ≤ x) :
+    branches x m ≤ x^(71/96:ℝ)
+```
+
+```text
+@AC.Corr.branches_le : ∀ {x m : ℝ}, 1 ≤ m → m ≤ x → AC.Corr.branches x m ≤ x ^ (71 / 96)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L23–23](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L23-L23)
+
+~~~~text
+1. Chamizo 原始来源：https://link.springer.com/article/10.1007/s00009-021-01959-3，Theorem 1.1。精确 main term 为 8κ2(h)σ_{−1}(odd h)，κ2(h)=1 for odd h，κ2(h)=2−3·2^{-v2(h)} for even h。代 θ=7/64，在 1≤h≤x 得 uniform error Oε(x^{71/96+ε})。V 的两个 dyadic endpoints 均为 Θ(X)，且显式满足 h≤lower endpoint，故引用范围合法。
+~~~~
+
+[原文 PDF 第 7 页 L13–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7) 与 [原文 PDF 第 8 页 L4–15（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8)。使用 Theorem 1.1 可代入的 θ=7/64，保留四个区间和 m^{−ε}。第二支的 39/128 乘以 64/89 得 39/178。若 m≤x，由此上界 x^{71/96} 控制前三支。最后取 ε=1/96 得 x^{3/4}。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 7 页 L13–58 原文摘录</summary>
+
+~~~~text
+13 | 2.1   Chamizo 原文：main term 与全部四个 ranges
+14 |
+15 | E1：已发表的 uniform correlation theorem. [PROVED]
+16 | 沿用 Chamizo 的 notation，令 m ∈ Z>0 、2k k m，
+17 |                                  X
+18 |                        S(x, m) =      r2 (t)r2 (t + m),
+19 |                                             0≤t≤x
+20 |
+21 | 并令                                                               \x10m\x11 x
+22 |                           E(x, m) = S(x, m) − 8 2k+1 − 3 σ                    .
+23 |                                                                      2k   m
+24 | 论文将 Hecke eigenvalue exponent 定义为
+25 |
+26 |                                θ = inf{t ≥ 0 : |λj (m)| = O(mt )},
+27 |
+28 | 其中 λj (m) 采用该文的 Maass–Hecke normalization。 其 Theorem 1.1 给出的四段 estimate
+29 | 是：对每个 ε > 0，
+30 |                           
+31 |                           
+32 |                            x2/3 ,          m3/2+3θ ≤ x,
+33 |                           
+34 |                           
+35 |                           
+36 |                           
+37 |                           m(1+2θ)/4 x1/2 , m3/2−θ ≤ x < m3/2+3θ ,
+38 |               −ε
+39 |              m E(x, m)
+40 | ε                                           (E1)
+41 |                           
+42 |                              2θ/3 x2/3 ,     ≤       3/2−θ ,
+43 |                           
+44 |                            m               m   x < m
+45 |                           
+46 |                           
+47 |                            (1+2θ)/3 1/3
+48 |                             m          x , x < m.
+49 |
+50 | 这里的 implied constant 不依赖于变动的 x, m。 本报告只在 x ≥ 1、事实上 x \x10 X → ∞
+51 | 时调用它。 论文 Lemma 2.3 给出 unconditional θ ≤ 7/64，且 Theorem 1.1 之后说明可
+52 | 用这个 admissible upper exponent 代入。[1] 这里严格沿用 (1.3)、Lemma 2.3 的 spectral
+53 | convention； 7/64 bound 不把 spectral expansion 中另列的 constant eigenfunction 包含
+54 |                                      √
+55 | 进去，后者的 eigenvalue 为 λ0 (m) = σ(m)/ m。本报告无需重新证明 spectral expansion。
+56 | 原文 §2 把 S(x, m) 与满足 c2 + d2 ≤ x 的 quadruple count 对应，因而包含原点的 convention
+57 | 如上。若选择从 t = 1 开始定义 S，须减去 r2 (m)；本报告随后使用的两端 difference 会将该项
+58 | 恰好抵消。
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 8 页 L4–15 原文摘录</summary>
+
+~~~~text
+ 4 | E2：本题所需的简洁 uniform consequence. [PROVED]
+ 5 | 一致于全部 1 ≤ m ≤ x，
+ 6 |                                         E(x, m)
+ 7 | ε x71/96+ε .                                 (E3)
+ 8 |
+ 9 | Proof. 代入 θ0 = 7/64。第一支为 x2/3 。第二支为 m39/128 x1/2 ，其 hypothesis 给出 m89/64 ≤
+10 | x，所以该支至多
+11 |                         x(39/128)(64/89)+1/2 = x64/89 .
+12 |
+13 | 第三支至多 x7/96+2/3 = x71/96 。因为 64/89 < 71/96，并且 mε ≤ xε ，结论成立。 第四支在本
+14 | 题的这一调用中不出现。我们不使用 Ramanujan–Petersson conjecture，也不需要 Corol‑
+15 | lary 1.5 的更小指数。
+~~~~
+
+</details>
+
+实例见 `AC.Small.correlation_one`、`AC.Small.parity_factor`。
+
+## F8 · `AC.Corr.E3`
+
+[`A303656lean/CorrRange.lean` L35](A303656lean/CorrRange.lean#L35)
+
+```lean
+theorem E3 (hc : Chamizo2022) {ε : ℝ} (hε : 0 < ε) :
+    ∃ A : ℝ, 0 < A ∧ ∀ x m : ℕ, 1 ≤ m → m ≤ x →
+      |E x m| ≤ A * (x:ℝ)^(71/96+ε:ℝ)
+```
+
+```text
+AC.Corr.E3 : AC.Corr.Chamizo2022 →
+  ∀ {ε : ℝ}, 0 < ε → ∃ A, 0 < A ∧ ∀ (x m : ℕ), 1 ≤ m → m ≤ x → |AC.Corr.E x m| ≤ A * ↑x ^ (71 / 96 + ε)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L23–23](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L23-L23)
+
+~~~~text
+1. Chamizo 原始来源：https://link.springer.com/article/10.1007/s00009-021-01959-3，Theorem 1.1。精确 main term 为 8κ2(h)σ_{−1}(odd h)，κ2(h)=1 for odd h，κ2(h)=2−3·2^{-v2(h)} for even h。代 θ=7/64，在 1≤h≤x 得 uniform error Oε(x^{71/96+ε})。V 的两个 dyadic endpoints 均为 Θ(X)，且显式满足 h≤lower endpoint，故引用范围合法。
+~~~~
+
+[原文 PDF 第 7 页 L13–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7) 与 [原文 PDF 第 8 页 L4–15（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8)。使用 Theorem 1.1 可代入的 θ=7/64，保留四个区间和 m^{−ε}。第二支的 39/128 乘以 64/89 得 39/178。若 m≤x，由此上界 x^{71/96} 控制前三支。最后取 ε=1/96 得 x^{3/4}。 书目见 [原文 PDF 第 62 页 L7–10（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=62)。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 7 页 L13–58 原文摘录</summary>
+
+~~~~text
+13 | 2.1   Chamizo 原文：main term 与全部四个 ranges
+14 |
+15 | E1：已发表的 uniform correlation theorem. [PROVED]
+16 | 沿用 Chamizo 的 notation，令 m ∈ Z>0 、2k k m，
+17 |                                  X
+18 |                        S(x, m) =      r2 (t)r2 (t + m),
+19 |                                             0≤t≤x
+20 |
+21 | 并令                                                               \x10m\x11 x
+22 |                           E(x, m) = S(x, m) − 8 2k+1 − 3 σ                    .
+23 |                                                                      2k   m
+24 | 论文将 Hecke eigenvalue exponent 定义为
+25 |
+26 |                                θ = inf{t ≥ 0 : |λj (m)| = O(mt )},
+27 |
+28 | 其中 λj (m) 采用该文的 Maass–Hecke normalization。 其 Theorem 1.1 给出的四段 estimate
+29 | 是：对每个 ε > 0，
+30 |                           
+31 |                           
+32 |                            x2/3 ,          m3/2+3θ ≤ x,
+33 |                           
+34 |                           
+35 |                           
+36 |                           
+37 |                           m(1+2θ)/4 x1/2 , m3/2−θ ≤ x < m3/2+3θ ,
+38 |               −ε
+39 |              m E(x, m)
+40 | ε                                           (E1)
+41 |                           
+42 |                              2θ/3 x2/3 ,     ≤       3/2−θ ,
+43 |                           
+44 |                            m               m   x < m
+45 |                           
+46 |                           
+47 |                            (1+2θ)/3 1/3
+48 |                             m          x , x < m.
+49 |
+50 | 这里的 implied constant 不依赖于变动的 x, m。 本报告只在 x ≥ 1、事实上 x \x10 X → ∞
+51 | 时调用它。 论文 Lemma 2.3 给出 unconditional θ ≤ 7/64，且 Theorem 1.1 之后说明可
+52 | 用这个 admissible upper exponent 代入。[1] 这里严格沿用 (1.3)、Lemma 2.3 的 spectral
+53 | convention； 7/64 bound 不把 spectral expansion 中另列的 constant eigenfunction 包含
+54 |                                      √
+55 | 进去，后者的 eigenvalue 为 λ0 (m) = σ(m)/ m。本报告无需重新证明 spectral expansion。
+56 | 原文 §2 把 S(x, m) 与满足 c2 + d2 ≤ x 的 quadruple count 对应，因而包含原点的 convention
+57 | 如上。若选择从 t = 1 开始定义 S，须减去 r2 (m)；本报告随后使用的两端 difference 会将该项
+58 | 恰好抵消。
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 8 页 L4–15 原文摘录</summary>
+
+~~~~text
+ 4 | E2：本题所需的简洁 uniform consequence. [PROVED]
+ 5 | 一致于全部 1 ≤ m ≤ x，
+ 6 |                                         E(x, m)
+ 7 | ε x71/96+ε .                                 (E3)
+ 8 |
+ 9 | Proof. 代入 θ0 = 7/64。第一支为 x2/3 。第二支为 m39/128 x1/2 ，其 hypothesis 给出 m89/64 ≤
+10 | x，所以该支至多
+11 |                         x(39/128)(64/89)+1/2 = x64/89 .
+12 |
+13 | 第三支至多 x7/96+2/3 = x71/96 。因为 64/89 < 71/96，并且 mε ≤ xε ，结论成立。 第四支在本
+14 | 题的这一调用中不出现。我们不使用 Ramanujan–Petersson conjecture，也不需要 Corol‑
+15 | lary 1.5 的更小指数。
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 62 页 L7–10 原文摘录</summary>
+
+~~~~text
+ 7 |  [1] F. Chamizo, The Additive Problem for the Number of Representations as a Sum of
+ 8 |      Two Squares, Mediterr. J. Math. 19 (2022), Article 44, 17 pp. Theorem 1.1, Lemma
+ 9 |      2.3, Section 2. https://doi.org/10.1007/s00009-021-01959-3. 使用 final journal ver‑
+10 |      sion；主证明只用 Theorem 1.1 的 stated uniform estimate。
+~~~~
+
+</details>
+
+实例见 `AC.Small.correlation_one`、`AC.Small.parity_factor`。
+
+## F8 · `AC.Corr.specialize`
+
+[`A303656lean/CorrRange.lean` L55](A303656lean/CorrRange.lean#L55)
+
+```lean
+theorem specialize (hc : Chamizo2022) : ∃ A : ℝ, 0 < A ∧ uniform A
+```
+
+```text
+AC.Corr.specialize : AC.Corr.Chamizo2022 → ∃ A, 0 < A ∧ AC.Corr.uniform A
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L23–23](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L23-L23)
+
+~~~~text
+1. Chamizo 原始来源：https://link.springer.com/article/10.1007/s00009-021-01959-3，Theorem 1.1。精确 main term 为 8κ2(h)σ_{−1}(odd h)，κ2(h)=1 for odd h，κ2(h)=2−3·2^{-v2(h)} for even h。代 θ=7/64，在 1≤h≤x 得 uniform error Oε(x^{71/96+ε})。V 的两个 dyadic endpoints 均为 Θ(X)，且显式满足 h≤lower endpoint，故引用范围合法。
+~~~~
+
+[原文 PDF 第 7 页 L13–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7) 与 [原文 PDF 第 8 页 L4–15（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8)。使用 Theorem 1.1 可代入的 θ=7/64，保留四个区间和 m^{−ε}。第二支的 39/128 乘以 64/89 得 39/178。若 m≤x，由此上界 x^{71/96} 控制前三支。最后取 ε=1/96 得 x^{3/4}。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 7 页 L13–58 原文摘录</summary>
+
+~~~~text
+13 | 2.1   Chamizo 原文：main term 与全部四个 ranges
+14 |
+15 | E1：已发表的 uniform correlation theorem. [PROVED]
+16 | 沿用 Chamizo 的 notation，令 m ∈ Z>0 、2k k m，
+17 |                                  X
+18 |                        S(x, m) =      r2 (t)r2 (t + m),
+19 |                                             0≤t≤x
+20 |
+21 | 并令                                                               \x10m\x11 x
+22 |                           E(x, m) = S(x, m) − 8 2k+1 − 3 σ                    .
+23 |                                                                      2k   m
+24 | 论文将 Hecke eigenvalue exponent 定义为
+25 |
+26 |                                θ = inf{t ≥ 0 : |λj (m)| = O(mt )},
+27 |
+28 | 其中 λj (m) 采用该文的 Maass–Hecke normalization。 其 Theorem 1.1 给出的四段 estimate
+29 | 是：对每个 ε > 0，
+30 |                           
+31 |                           
+32 |                            x2/3 ,          m3/2+3θ ≤ x,
+33 |                           
+34 |                           
+35 |                           
+36 |                           
+37 |                           m(1+2θ)/4 x1/2 , m3/2−θ ≤ x < m3/2+3θ ,
+38 |               −ε
+39 |              m E(x, m)
+40 | ε                                           (E1)
+41 |                           
+42 |                              2θ/3 x2/3 ,     ≤       3/2−θ ,
+43 |                           
+44 |                            m               m   x < m
+45 |                           
+46 |                           
+47 |                            (1+2θ)/3 1/3
+48 |                             m          x , x < m.
+49 |
+50 | 这里的 implied constant 不依赖于变动的 x, m。 本报告只在 x ≥ 1、事实上 x \x10 X → ∞
+51 | 时调用它。 论文 Lemma 2.3 给出 unconditional θ ≤ 7/64，且 Theorem 1.1 之后说明可
+52 | 用这个 admissible upper exponent 代入。[1] 这里严格沿用 (1.3)、Lemma 2.3 的 spectral
+53 | convention； 7/64 bound 不把 spectral expansion 中另列的 constant eigenfunction 包含
+54 |                                      √
+55 | 进去，后者的 eigenvalue 为 λ0 (m) = σ(m)/ m。本报告无需重新证明 spectral expansion。
+56 | 原文 §2 把 S(x, m) 与满足 c2 + d2 ≤ x 的 quadruple count 对应，因而包含原点的 convention
+57 | 如上。若选择从 t = 1 开始定义 S，须减去 r2 (m)；本报告随后使用的两端 difference 会将该项
+58 | 恰好抵消。
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 8 页 L4–15 原文摘录</summary>
+
+~~~~text
+ 4 | E2：本题所需的简洁 uniform consequence. [PROVED]
+ 5 | 一致于全部 1 ≤ m ≤ x，
+ 6 |                                         E(x, m)
+ 7 | ε x71/96+ε .                                 (E3)
+ 8 |
+ 9 | Proof. 代入 θ0 = 7/64。第一支为 x2/3 。第二支为 m39/128 x1/2 ，其 hypothesis 给出 m89/64 ≤
+10 | x，所以该支至多
+11 |                         x(39/128)(64/89)+1/2 = x64/89 .
+12 |
+13 | 第三支至多 x7/96+2/3 = x71/96 。因为 64/89 < 71/96，并且 mε ≤ xε ，结论成立。 第四支在本
+14 | 题的这一调用中不出现。我们不使用 Ramanujan–Petersson conjecture，也不需要 Corol‑
+15 | lary 1.5 的更小指数。
+~~~~
+
+</details>
+
+实例见 `AC.Small.correlation_one`、`AC.Small.parity_factor`。
+
+## F8 · `AC.Corr.corr_prefix`
+
+[`A303656lean/CorrRange.lean` L96](A303656lean/CorrRange.lean#L96)
+
+```lean
+theorem corr_prefix {X s t : ℕ} (hst : t ≤ s) (hs : s < X) :
+    corr X s t = (S (2*X-s) (s-t) - S (X-s-1) (s-t)) / X
+```
+
+```text
+@AC.Corr.corr_prefix : ∀ {X s t : ℕ},
+  t ≤ s → s < X → AC.Corr.corr X s t = (AC.Corr.S (2 * X - s) (s - t) - AC.Corr.S (X - s - 1) (s - t)) / ↑X
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L23–23](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L23-L23)
+
+~~~~text
+1. Chamizo 原始来源：https://link.springer.com/article/10.1007/s00009-021-01959-3，Theorem 1.1。精确 main term 为 8κ2(h)σ_{−1}(odd h)，κ2(h)=1 for odd h，κ2(h)=2−3·2^{-v2(h)} for even h。代 θ=7/64，在 1≤h≤x 得 uniform error Oε(x^{71/96+ε})。V 的两个 dyadic endpoints 均为 Θ(X)，且显式满足 h≤lower endpoint，故引用范围合法。
+~~~~
+
+[`analysis/wave3/R1/card.md` L17–20](../../../analysis/wave3/R1/card.md#L17-L20)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+~~~~
+
+[原文 PDF 第 8 页 L19–47（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8)。对 0<t<s、2s≤X 的闭区间取 2X−s 和 X−s−1，均大于等于正差 m=s−t。按自然数距离统一两种排列。整项保留 (X+1)/X，不需另外估计主系数的最大值。余项为 2A(2X)^{3/4}/X。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 8 页 L19–47 原文摘录</summary>
+
+~~~~text
+19 | 2.2   Dyadic endpoints 与 pair averaging
+20 |
+21 | E3：所有 shifts 的 endpoints 均在允许范围内. [PROVED]
+22 | 设 2 ≤ s′ ≤ s ≤ X/2，m = s − s′ > 0。记
+23 |
+24 |                              uX = dXe − s − 1,        vX = b2Xc − s.
+25 |
+26 | 则
+27 |                       X
+28 |                              r2 (n − s)r2 (n − s′ ) = S(vX , m) − S(uX , m),
+29 |                       n∈IX
+30 |
+31 | 两个 endpoints 都为 Θ(X)，而且
+32 |
+33 |                          uX − m = dXe − 2s + s′ − 1 ≥ s′ − 1 ≥ 1.
+34 |
+35 | 所以即使保留 floor、ceiling 和 lower endpoint 的 −1， 仍严格满足 m ≤ x。由 (E3)，
+36 |                                                                   \x12      \x13
+37 |         1 X                                                         S(m)
+38 |              r2 (n − s)r2 (n − s′ ) = S(m) + Oε (X −25/96+ε ) + O          .                  (E4)
+39 |        X                                                             X
+40 |                n∈IX
+41 |
+42 | 最后一项来自 vX − uX = X + O(1)；例如由 σ−1 (m)
+43 |  log log(3m)，它一致为 o(1)。
+44 | 若共有 M 个 shifts（保留 exponent multiplicity），second moment 中每个 ordered pair
+45 | 前的 normalization 为 M −2 。因此即使有 O((log X)4 ) 个 ordered pairs，将 (E4) 的 uniform
+46 | error 求和后 仍为 Oε (X −25/96+ε )。两个 endpoints 只增加 常数倍。固定任意 0 < ε < 25/96 即
+47 | 可。
+~~~~
+
+</details>
+
+实例见 `AC.Small.endpoints8`。
+
+## F8 · `AC.Corr.corr_identity`
+
+[`A303656lean/CorrRange.lean` L119](A303656lean/CorrRange.lean#L119)
+
+```lean
+theorem corr_identity {X s t : ℕ} (hst : t ≤ s) (hs : s < X) :
+    corr X s t - scale X * coeff (s-t) =
+      (E (2*X-s) (s-t) - E (X-s-1) (s-t)) / X
+```
+
+```text
+@AC.Corr.corr_identity : ∀ {X s t : ℕ},
+  t ≤ s →
+    s < X →
+      AC.Corr.corr X s t - AC.Corr.scale X * AC.Corr.coeff (s - t) =
+        (AC.Corr.E (2 * X - s) (s - t) - AC.Corr.E (X - s - 1) (s - t)) / ↑X
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L23–23](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L23-L23)
+
+~~~~text
+1. Chamizo 原始来源：https://link.springer.com/article/10.1007/s00009-021-01959-3，Theorem 1.1。精确 main term 为 8κ2(h)σ_{−1}(odd h)，κ2(h)=1 for odd h，κ2(h)=2−3·2^{-v2(h)} for even h。代 θ=7/64，在 1≤h≤x 得 uniform error Oε(x^{71/96+ε})。V 的两个 dyadic endpoints 均为 Θ(X)，且显式满足 h≤lower endpoint，故引用范围合法。
+~~~~
+
+[`analysis/wave3/R1/card.md` L17–20](../../../analysis/wave3/R1/card.md#L17-L20)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+~~~~
+
+[原文 PDF 第 8 页 L19–47（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8)。对 0<t<s、2s≤X 的闭区间取 2X−s 和 X−s−1，均大于等于正差 m=s−t。按自然数距离统一两种排列。整项保留 (X+1)/X，不需另外估计主系数的最大值。余项为 2A(2X)^{3/4}/X。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 8 页 L19–47 原文摘录</summary>
+
+~~~~text
+19 | 2.2   Dyadic endpoints 与 pair averaging
+20 |
+21 | E3：所有 shifts 的 endpoints 均在允许范围内. [PROVED]
+22 | 设 2 ≤ s′ ≤ s ≤ X/2，m = s − s′ > 0。记
+23 |
+24 |                              uX = dXe − s − 1,        vX = b2Xc − s.
+25 |
+26 | 则
+27 |                       X
+28 |                              r2 (n − s)r2 (n − s′ ) = S(vX , m) − S(uX , m),
+29 |                       n∈IX
+30 |
+31 | 两个 endpoints 都为 Θ(X)，而且
+32 |
+33 |                          uX − m = dXe − 2s + s′ − 1 ≥ s′ − 1 ≥ 1.
+34 |
+35 | 所以即使保留 floor、ceiling 和 lower endpoint 的 −1， 仍严格满足 m ≤ x。由 (E3)，
+36 |                                                                   \x12      \x13
+37 |         1 X                                                         S(m)
+38 |              r2 (n − s)r2 (n − s′ ) = S(m) + Oε (X −25/96+ε ) + O          .                  (E4)
+39 |        X                                                             X
+40 |                n∈IX
+41 |
+42 | 最后一项来自 vX − uX = X + O(1)；例如由 σ−1 (m)
+43 |  log log(3m)，它一致为 o(1)。
+44 | 若共有 M 个 shifts（保留 exponent multiplicity），second moment 中每个 ordered pair
+45 | 前的 normalization 为 M −2 。因此即使有 O((log X)4 ) 个 ordered pairs，将 (E4) 的 uniform
+46 | error 求和后 仍为 Oε (X −25/96+ε )。两个 endpoints 只增加 常数倍。固定任意 0 < ε < 25/96 即
+47 | 可。
+~~~~
+
+</details>
+
+实例见 `AC.Small.endpoints8`。
+
+## F8 · `AC.Corr.corr_error_dist`
+
+[`A303656lean/CorrRange.lean` L142](A303656lean/CorrRange.lean#L142)
+
+```lean
+theorem corr_error_dist {A : ℝ} (ha : 0 < A) (hu : uniform A)
+    {X s t : ℕ} (hs : 0 < s) (ht : 0 < t) (hsx : 2*s ≤ X) (htx : 2*t ≤ X) (hne : s ≠ t) :
+    |corr X s t - scale X * coeff (Nat.dist s t)| ≤ rem A X
+```
+
+```text
+@AC.Corr.corr_error_dist : ∀ {A : ℝ},
+  0 < A →
+    AC.Corr.uniform A →
+      ∀ {X s t : ℕ},
+        0 < s →
+          0 < t →
+            2 * s ≤ X →
+              2 * t ≤ X → s ≠ t → |AC.Corr.corr X s t - AC.Corr.scale X * AC.Corr.coeff (s.dist t)| ≤ AC.Corr.rem A X
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L23–23](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L23-L23)
+
+~~~~text
+1. Chamizo 原始来源：https://link.springer.com/article/10.1007/s00009-021-01959-3，Theorem 1.1。精确 main term 为 8κ2(h)σ_{−1}(odd h)，κ2(h)=1 for odd h，κ2(h)=2−3·2^{-v2(h)} for even h。代 θ=7/64，在 1≤h≤x 得 uniform error Oε(x^{71/96+ε})。V 的两个 dyadic endpoints 均为 Θ(X)，且显式满足 h≤lower endpoint，故引用范围合法。
+~~~~
+
+[`analysis/wave3/R1/card.md` L17–20](../../../analysis/wave3/R1/card.md#L17-L20)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+~~~~
+
+[原文 PDF 第 8 页 L19–47（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8)。对 0<t<s、2s≤X 的闭区间取 2X−s 和 X−s−1，均大于等于正差 m=s−t。按自然数距离统一两种排列。整项保留 (X+1)/X，不需另外估计主系数的最大值。余项为 2A(2X)^{3/4}/X。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 8 页 L19–47 原文摘录</summary>
+
+~~~~text
+19 | 2.2   Dyadic endpoints 与 pair averaging
+20 |
+21 | E3：所有 shifts 的 endpoints 均在允许范围内. [PROVED]
+22 | 设 2 ≤ s′ ≤ s ≤ X/2，m = s − s′ > 0。记
+23 |
+24 |                              uX = dXe − s − 1,        vX = b2Xc − s.
+25 |
+26 | 则
+27 |                       X
+28 |                              r2 (n − s)r2 (n − s′ ) = S(vX , m) − S(uX , m),
+29 |                       n∈IX
+30 |
+31 | 两个 endpoints 都为 Θ(X)，而且
+32 |
+33 |                          uX − m = dXe − 2s + s′ − 1 ≥ s′ − 1 ≥ 1.
+34 |
+35 | 所以即使保留 floor、ceiling 和 lower endpoint 的 −1， 仍严格满足 m ≤ x。由 (E3)，
+36 |                                                                   \x12      \x13
+37 |         1 X                                                         S(m)
+38 |              r2 (n − s)r2 (n − s′ ) = S(m) + Oε (X −25/96+ε ) + O          .                  (E4)
+39 |        X                                                             X
+40 |                n∈IX
+41 |
+42 | 最后一项来自 vX − uX = X + O(1)；例如由 σ−1 (m)
+43 |  log log(3m)，它一致为 o(1)。
+44 | 若共有 M 个 shifts（保留 exponent multiplicity），second moment 中每个 ordered pair
+45 | 前的 normalization 为 M −2 。因此即使有 O((log X)4 ) 个 ordered pairs，将 (E4) 的 uniform
+46 | error 求和后 仍为 Oε (X −25/96+ε )。两个 endpoints 只增加 常数倍。固定任意 0 < ε < 25/96 即
+47 | 可。
+~~~~
+
+</details>
+
+实例见 `AC.Small.endpoints8`。
+
+## F8 · `AC.Corr.rem_limit`
+
+[`A303656lean/CorrRange.lean` L79](A303656lean/CorrRange.lean#L79)
+
+```lean
+theorem rem_limit (A : ℝ) : Tendsto (rem A) atTop (𝓝 0)
+```
+
+```text
+AC.Corr.rem_limit : ∀ (A : ℝ), Filter.Tendsto (AC.Corr.rem A) Filter.atTop (nhds 0)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L23–23](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L23-L23)
+
+~~~~text
+1. Chamizo 原始来源：https://link.springer.com/article/10.1007/s00009-021-01959-3，Theorem 1.1。精确 main term 为 8κ2(h)σ_{−1}(odd h)，κ2(h)=1 for odd h，κ2(h)=2−3·2^{-v2(h)} for even h。代 θ=7/64，在 1≤h≤x 得 uniform error Oε(x^{71/96+ε})。V 的两个 dyadic endpoints 均为 Θ(X)，且显式满足 h≤lower endpoint，故引用范围合法。
+~~~~
+
+[`analysis/wave3/R1/card.md` L17–20](../../../analysis/wave3/R1/card.md#L17-L20)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+~~~~
+
+[原文 PDF 第 8 页 L19–47（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8)。对 0<t<s、2s≤X 的闭区间取 2X−s 和 X−s−1，均大于等于正差 m=s−t。按自然数距离统一两种排列。整项保留 (X+1)/X，不需另外估计主系数的最大值。余项为 2A(2X)^{3/4}/X。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 8 页 L19–47 原文摘录</summary>
+
+~~~~text
+19 | 2.2   Dyadic endpoints 与 pair averaging
+20 |
+21 | E3：所有 shifts 的 endpoints 均在允许范围内. [PROVED]
+22 | 设 2 ≤ s′ ≤ s ≤ X/2，m = s − s′ > 0。记
+23 |
+24 |                              uX = dXe − s − 1,        vX = b2Xc − s.
+25 |
+26 | 则
+27 |                       X
+28 |                              r2 (n − s)r2 (n − s′ ) = S(vX , m) − S(uX , m),
+29 |                       n∈IX
+30 |
+31 | 两个 endpoints 都为 Θ(X)，而且
+32 |
+33 |                          uX − m = dXe − 2s + s′ − 1 ≥ s′ − 1 ≥ 1.
+34 |
+35 | 所以即使保留 floor、ceiling 和 lower endpoint 的 −1， 仍严格满足 m ≤ x。由 (E3)，
+36 |                                                                   \x12      \x13
+37 |         1 X                                                         S(m)
+38 |              r2 (n − s)r2 (n − s′ ) = S(m) + Oε (X −25/96+ε ) + O          .                  (E4)
+39 |        X                                                             X
+40 |                n∈IX
+41 |
+42 | 最后一项来自 vX − uX = X + O(1)；例如由 σ−1 (m)
+43 |  log log(3m)，它一致为 o(1)。
+44 | 若共有 M 个 shifts（保留 exponent multiplicity），second moment 中每个 ordered pair
+45 | 前的 normalization 为 M −2 。因此即使有 O((log X)4 ) 个 ordered pairs，将 (E4) 的 uniform
+46 | error 求和后 仍为 Oε (X −25/96+ε )。两个 endpoints 只增加 常数倍。固定任意 0 < ε < 25/96 即
+47 | 可。
+~~~~
+
+</details>
+
+实例见 `AC.Small.endpoints8`。
+
+## F8 · `AC.EqualNorm.cover_bound`
+
+[`A303656lean/ProductPairs.lean` L101](A303656lean/ProductPairs.lean#L101)
+
+```lean
+theorem cover_bound {H : ℕ} (h : 0 < H) :
+    ((cover H).card:ℝ) ≤ 20*(H:ℝ)^2 * (1+log H)
+```
+
+```text
+@AC.EqualNorm.cover_bound : ∀ {H : ℕ}, 0 < H → ↑(AC.EqualNorm.cover H).card ≤ 20 * ↑H ^ 2 * (1 + Real.log ↑H)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L24–24](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L24-L24)
+
+~~~~text
+2. Numerical collisions：3^c(3^u−1)=5^d(5^v−1) 决定 c=v3(5^v−1)、d=v5(3^u−1)。故 L3×L5 rectangle 的 ordered collision count <3M。Diagonal weighted contribution O(log X/M)=o(1)。
+~~~~
+
+[原文 PDF 第 8 页 L50–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8) 与 [原文 PDF 第 10 页 L16–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=10)。只证需要的上界 1280Y(1+log(2Y))，含 m=0，未证主系数 4。两组等范数格点取差和与绝对值，得到 UA=VB、四个坐标 ≤2⌊√Y⌋。若 U≥V、U>0，写 U=du、V=dv 且 (u,v)=1，则 B=eu、A=ev。d,e≤H/u，求和得调和因子。单列 U=V=0，符号至多 16 种。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 8 页 L50–56 原文摘录</summary>
+
+~~~~text
+50 | 2.3   Diagonal 的 coefficient 4：自足 derivation
+51 |
+52 | D1：精确到 O(T ) 的 second moment. [PROVED]
+53 | 对 T ≥ 2，
+54 |                                  X
+55 |                                         r2 (n)2 = 4T log T + O(T ).                           (D1)
+56 |                                 1≤n≤T
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 10 页 L16–27 原文摘录</summary>
+
+~~~~text
+16 | D2：shifted diagonal 的 uniform form. [PROVED]
+17 | 一致于所有 integer shifts 0 ≤ s ≤ X/2，
+18 |
+19 |                             1 X
+20 |                                 r2 (n − s)2 = 4 log X + O(1).                                   (D6)
+21 |                             X
+22 |                                  n∈IX
+23 |
+24 |
+25 | Proof. 在 (D1) 中取 endpoints b2Xc − s 和 dXe − s − 1。 它们都位于 [X/2 − 1, 2X]，差为
+26 | X + O(1)。 在该范围 t log t 的 increment 为 X log X + O(X)，而两个 remainder 的总和为
+27 | O(X)。
+~~~~
+
+</details>
+
+实例见 `AC.Small.twins5`。
+
+## F8 · `AC.EqualNorm.diagonal`
+
+[`A303656lean/NormPairs.lean` L91](A303656lean/NormPairs.lean#L91)
+
+```lean
+theorem diagonal {Y : ℕ} (hy : 0 < Y) :
+    ∑ m ∈ range (Y+1), (r2 m:ℝ)^2 ≤ 1280*(Y:ℝ) * (1+log (2*(Y:ℝ)))
+```
+
+```text
+@AC.EqualNorm.diagonal : ∀ {Y : ℕ},
+  0 < Y → ∑ m ∈ Finset.range (Y + 1), ↑(AC.Limit.r2 m) ^ 2 ≤ 1280 * ↑Y * (1 + Real.log (2 * ↑Y))
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L24–24](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L24-L24)
+
+~~~~text
+2. Numerical collisions：3^c(3^u−1)=5^d(5^v−1) 决定 c=v3(5^v−1)、d=v5(3^u−1)。故 L3×L5 rectangle 的 ordered collision count <3M。Diagonal weighted contribution O(log X/M)=o(1)。
+~~~~
+
+[原文 PDF 第 8 页 L50–56（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=8) 与 [原文 PDF 第 10 页 L16–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=10)。只证需要的上界 1280Y(1+log(2Y))，含 m=0，未证主系数 4。两组等范数格点取差和与绝对值，得到 UA=VB、四个坐标 ≤2⌊√Y⌋。若 U≥V、U>0，写 U=du、V=dv 且 (u,v)=1，则 B=eu、A=ev。d,e≤H/u，求和得调和因子。单列 U=V=0，符号至多 16 种。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 8 页 L50–56 原文摘录</summary>
+
+~~~~text
+50 | 2.3   Diagonal 的 coefficient 4：自足 derivation
+51 |
+52 | D1：精确到 O(T ) 的 second moment. [PROVED]
+53 | 对 T ≥ 2，
+54 |                                  X
+55 |                                         r2 (n)2 = 4T log T + O(T ).                           (D1)
+56 |                                 1≤n≤T
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 10 页 L16–27 原文摘录</summary>
+
+~~~~text
+16 | D2：shifted diagonal 的 uniform form. [PROVED]
+17 | 一致于所有 integer shifts 0 ≤ s ≤ X/2，
+18 |
+19 |                             1 X
+20 |                                 r2 (n − s)2 = 4 log X + O(1).                                   (D6)
+21 |                             X
+22 |                                  n∈IX
+23 |
+24 |
+25 | Proof. 在 (D1) 中取 endpoints b2Xc − s 和 dXe − s − 1。 它们都位于 [X/2 − 1, 2X]，差为
+26 | X + O(1)。 在该范围 t log t 的 increment 为 X log X + O(X)，而两个 remainder 的总和为
+27 | O(X)。
+~~~~
+
+</details>
+
+实例见 `AC.Small.twins5`。
+
+## F8 · `AC.Corr.corr_le`
+
+[`A303656lean/CorrDiagonal.lean` L63](A303656lean/CorrDiagonal.lean#L63)
+
+```lean
+theorem corr_le {X : ℕ} (hx : 0 < X) (hw : 0 < width 5 X) (s t : ℕ) :
+    corr X s t ≤ D * width 5 X
+```
+
+```text
+@AC.Corr.corr_le : ∀ {X : ℕ},
+  0 < X → 0 < AC.Window.width 5 X → ∀ (s t : ℕ), AC.Corr.corr X s t ≤ AC.Corr.D * ↑(AC.Window.width 5 X)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L29-L29)
+
+~~~~text
+7. Curved domain 与 full D(n) 只有 O(log X) 条额外指数对。每条 shifted r2 的 normalized L² norm O(sqrt(log X))，除以 M≈log²X，Minkowski 给出 O((log X)^−1/2)。这实际控制了weight，不只比较unweighted symmetric difference。
+~~~~
+
+[原文 PDF 第 19 页 L23–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。对任意两个非负平移用 2ab≤a²+b² 归约到上个估计。非正残差恰分开 0 和负值。将外层点对全部展开，上界为 1296D/L₅，已控制权重的均方。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 19 页 L23–59 原文摘录</summary>
+
+~~~~text
+23 | 4.4   Curved domain 与完整 domain 的 weighted transfer
+24 |
+25 | Step 5: weighted domain transfer. 写 h = |HX |、b = h − NX = O(log X)，ge (n) = r2 (n −
+26 | s(e))。由 diagonal bound，每个 s(e) ≤ 2X 都满足
+27 |                                            q
+28 |                                  kge k2,X
+29 |  log X.
+30 |
+31 | 因此 Minkowski 给出
+32 |                                       b
+33 |                    kZX − ZB,X k2,X ≤ 2 max kge k2,X
+34 |  (log X)−1/2 → 0.
+35 |                                       h e
+36 | Rectangle norms 已有界，所以 second moments 和 mixed moments 一并转移，证明 The‑
+37 | orem A。仅说 symmetric difference 占比趋零是不充分的；这里已经实际控制 weights。
+38 | □
+39 |
+40 | Theorem A+ ：single full‑domain sequence. [PROVED]
+41 | 定义
+42 |                                  1         X
+43 |                      W (n) =                         r2 (n − 3c − 5d ),       n > 1.                 (20)
+44 |                                |D(n)|
+45 |                                         (c,d)∈D(n)
+46 |
+47 | 则 W (n) = 0 ⇐⇒ R(n) = 0，且一致于 n ∈ IX 的 domain‑size comparison 与 Minkowski
+48 | 给出
+49 |                         kW − ZX k2,X
+50 |  (log X)−1/2 .                (21)
+51 |
+52 | 具体地，令 B = |D(2X) \ HX |，由 nonnegativity，
+53 |
+54 |                                           B               1               X
+55 |                    |W (n) − ZX (n)| ≤          ZX (n) +                         ge (n).
+56 |                                          |HX |          |HX |
+57 |                                                                   e∈D(2X)\HX
+58 |                                         p
+59 | 第一项的 L2 norm 为 O(1/ log X)；第二项为 O(1/     log X)。因此(12)、(13) 对 W 同样成立。
+~~~~
+
+</details>
+
+实例见 `AC.Small.strip64`、`AC.Small.twins5`。
+
+## F8 · `AC.Corr.strip_limit`
+
+[`A303656lean/CorrDiagonal.lean` L103](A303656lean/CorrDiagonal.lean#L103)
+
+```lean
+theorem strip_limit : Tendsto (fun X => moment X (strip X)) atTop (𝓝 0)
+```
+
+```text
+AC.Corr.strip_limit : Filter.Tendsto (fun X => AC.Corr.moment X (AC.Window.strip X)) Filter.atTop (nhds 0)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L29-L29)
+
+~~~~text
+7. Curved domain 与 full D(n) 只有 O(log X) 条额外指数对。每条 shifted r2 的 normalized L² norm O(sqrt(log X))，除以 M≈log²X，Minkowski 给出 O((log X)^−1/2)。这实际控制了weight，不只比较unweighted symmetric difference。
+~~~~
+
+[原文 PDF 第 19 页 L23–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。对任意两个非负平移用 2ab≤a²+b² 归约到上个估计。非正残差恰分开 0 和负值。将外层点对全部展开，上界为 1296D/L₅，已控制权重的均方。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 19 页 L23–59 原文摘录</summary>
+
+~~~~text
+23 | 4.4   Curved domain 与完整 domain 的 weighted transfer
+24 |
+25 | Step 5: weighted domain transfer. 写 h = |HX |、b = h − NX = O(log X)，ge (n) = r2 (n −
+26 | s(e))。由 diagonal bound，每个 s(e) ≤ 2X 都满足
+27 |                                            q
+28 |                                  kge k2,X
+29 |  log X.
+30 |
+31 | 因此 Minkowski 给出
+32 |                                       b
+33 |                    kZX − ZB,X k2,X ≤ 2 max kge k2,X
+34 |  (log X)−1/2 → 0.
+35 |                                       h e
+36 | Rectangle norms 已有界，所以 second moments 和 mixed moments 一并转移，证明 The‑
+37 | orem A。仅说 symmetric difference 占比趋零是不充分的；这里已经实际控制 weights。
+38 | □
+39 |
+40 | Theorem A+ ：single full‑domain sequence. [PROVED]
+41 | 定义
+42 |                                  1         X
+43 |                      W (n) =                         r2 (n − 3c − 5d ),       n > 1.                 (20)
+44 |                                |D(n)|
+45 |                                         (c,d)∈D(n)
+46 |
+47 | 则 W (n) = 0 ⇐⇒ R(n) = 0，且一致于 n ∈ IX 的 domain‑size comparison 与 Minkowski
+48 | 给出
+49 |                         kW − ZX k2,X
+50 |  (log X)−1/2 .                (21)
+51 |
+52 | 具体地，令 B = |D(2X) \ HX |，由 nonnegativity，
+53 |
+54 |                                           B               1               X
+55 |                    |W (n) − ZX (n)| ≤          ZX (n) +                         ge (n).
+56 |                                          |HX |          |HX |
+57 |                                                                   e∈D(2X)\HX
+58 |                                         p
+59 | 第一项的 L2 norm 为 O(1/ log X)；第二项为 O(1/     log X)。因此(12)、(13) 对 W 同样成立。
+~~~~
+
+</details>
+
+实例见 `AC.Small.strip64`、`AC.Small.twins5`。
+
+## F8 · `AC.Corr.reconstruct_eq`
+
+[`A303656lean/ShiftTies.lean` L43](A303656lean/ShiftTies.lean#L43)
+
+```lean
+theorem reconstruct_eq {i j k l : ℕ} (h : i < k)
+    (he : shift (i,j) = shift (k,l)) :
+    reconstruct (k-i,j-l) = ((i,j),(k,l))
+```
+
+```text
+@AC.Corr.reconstruct_eq : ∀ {i j k l : ℕ},
+  i < k → AC.Limit.shift (i, j) = AC.Limit.shift (k, l) → AC.Corr.reconstruct (k - i, j - l) = ((i, j), k, l)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L24–24](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L24-L24)
+
+~~~~text
+2. Numerical collisions：3^c(3^u−1)=5^d(5^v−1) 决定 c=v3(5^v−1)、d=v5(3^u−1)。故 L3×L5 rectangle 的 ordered collision count <3M。Diagonal weighted contribution O(log X/M)=o(1)。
+~~~~
+
+[原文 PDF 第 10 页 L31–52（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=10) 与 [原文 PDF 第 17 页 L43–48（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)。包括所有数值相等而指数不相等的平移。用 3、5 处的赋值重建低指数，在原矩形的三个像上计数，得 ≤3M，亦适用于空矩形。乘以均方界后按 M² 归一，≤3D/L₅。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 10 页 L31–52 原文摘录</summary>
+
+~~~~text
+31 | 2.4   Numerical collisions：无需完整分类
+32 |
+33 | 令
+34 |                    B = {0, . . . , L3 − 1} × {0, . . . , L5 − 1},   M = L3 L5 ,
+35 |                        ′     ′
+36 | 并令 E(B) 为 3c + 5d = 3c + 5d 的 ordered‑pair count。
+37 |
+38 | D3：elementary collision‑energy bound. [PROVED]
+39 |
+40 |
+41 |                            E(B) ≤ M + 2(L3 − 1)(L5 − 1) < 3M.                                   (D7)
+42 |
+43 | Proof. c = c′ 强制 d = d′ ，共有 M 个 literal diagonals。 非平凡 equality 经交换两边可设
+44 | c > c′ ，这时 d′ > d。 令 u = c − c′ > 0、v = d′ − d > 0。则
+45 |                                         ′
+46 |                                    3c (3u − 1) = 5d (5v − 1),
+47 |
+48 | 取 valuations 得
+49 |                              c′ = v3 (5v − 1),       d = v5 (3u − 1).                           (D8)
+50 |
+51 | 所以每个 positive difference pair (u, v) 至多产生一个 equality。 可选 pairs 至多 (L3 −1)(L5 −
+52 | 1) 个；恢复两种 orderings 即得结果。
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 17 页 L43–48 原文摘录</summary>
+
+~~~~text
+43 | 展开其 second moment。第2节的 collision‑energy bound 及 diagonal estimate 给出所有
+44 | equal numerical shifts 的 contribution 为
+45 |                                    \x12       \x13
+46 |                                      log X
+47 |                                  O           = o(1).
+48 |                                       NX
+~~~~
+
+</details>
+
+实例见 `AC.Small.tie28`、`AC.Small.twins5`。
+
+## F8 · `AC.Corr.tie_count`
+
+[`A303656lean/ShiftTies.lean` L61](A303656lean/ShiftTies.lean#L61)
+
+```lean
+theorem tie_count (X : ℕ) : (ties X).card ≤ 3*(box X).card
+```
+
+```text
+AC.Corr.tie_count : ∀ (X : ℕ), (AC.Corr.ties X).card ≤ 3 * (AC.Window.box X).card
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L24–24](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L24-L24)
+
+~~~~text
+2. Numerical collisions：3^c(3^u−1)=5^d(5^v−1) 决定 c=v3(5^v−1)、d=v5(3^u−1)。故 L3×L5 rectangle 的 ordered collision count <3M。Diagonal weighted contribution O(log X/M)=o(1)。
+~~~~
+
+[原文 PDF 第 10 页 L31–52（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=10) 与 [原文 PDF 第 17 页 L43–48（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)。包括所有数值相等而指数不相等的平移。用 3、5 处的赋值重建低指数，在原矩形的三个像上计数，得 ≤3M，亦适用于空矩形。乘以均方界后按 M² 归一，≤3D/L₅。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 10 页 L31–52 原文摘录</summary>
+
+~~~~text
+31 | 2.4   Numerical collisions：无需完整分类
+32 |
+33 | 令
+34 |                    B = {0, . . . , L3 − 1} × {0, . . . , L5 − 1},   M = L3 L5 ,
+35 |                        ′     ′
+36 | 并令 E(B) 为 3c + 5d = 3c + 5d 的 ordered‑pair count。
+37 |
+38 | D3：elementary collision‑energy bound. [PROVED]
+39 |
+40 |
+41 |                            E(B) ≤ M + 2(L3 − 1)(L5 − 1) < 3M.                                   (D7)
+42 |
+43 | Proof. c = c′ 强制 d = d′ ，共有 M 个 literal diagonals。 非平凡 equality 经交换两边可设
+44 | c > c′ ，这时 d′ > d。 令 u = c − c′ > 0、v = d′ − d > 0。则
+45 |                                         ′
+46 |                                    3c (3u − 1) = 5d (5v − 1),
+47 |
+48 | 取 valuations 得
+49 |                              c′ = v3 (5v − 1),       d = v5 (3u − 1).                           (D8)
+50 |
+51 | 所以每个 positive difference pair (u, v) 至多产生一个 equality。 可选 pairs 至多 (L3 −1)(L5 −
+52 | 1) 个；恢复两种 orderings 即得结果。
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 17 页 L43–48 原文摘录</summary>
+
+~~~~text
+43 | 展开其 second moment。第2节的 collision‑energy bound 及 diagonal estimate 给出所有
+44 | equal numerical shifts 的 contribution 为
+45 |                                    \x12       \x13
+46 |                                      log X
+47 |                                  O           = o(1).
+48 |                                       NX
+~~~~
+
+</details>
+
+实例见 `AC.Small.tie28`、`AC.Small.twins5`。
+
+## F8 · `AC.Corr.tieMass_limit`
+
+[`A303656lean/ShiftTies.lean` L104](A303656lean/ShiftTies.lean#L104)
+
+```lean
+theorem tieMass_limit : Tendsto tieMass atTop (𝓝 0)
+```
+
+```text
+AC.Corr.tieMass_limit : Filter.Tendsto AC.Corr.tieMass Filter.atTop (nhds 0)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L24–24](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L24-L24)
+
+~~~~text
+2. Numerical collisions：3^c(3^u−1)=5^d(5^v−1) 决定 c=v3(5^v−1)、d=v5(3^u−1)。故 L3×L5 rectangle 的 ordered collision count <3M。Diagonal weighted contribution O(log X/M)=o(1)。
+~~~~
+
+[原文 PDF 第 10 页 L31–52（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=10) 与 [原文 PDF 第 17 页 L43–48（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)。包括所有数值相等而指数不相等的平移。用 3、5 处的赋值重建低指数，在原矩形的三个像上计数，得 ≤3M，亦适用于空矩形。乘以均方界后按 M² 归一，≤3D/L₅。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 10 页 L31–52 原文摘录</summary>
+
+~~~~text
+31 | 2.4   Numerical collisions：无需完整分类
+32 |
+33 | 令
+34 |                    B = {0, . . . , L3 − 1} × {0, . . . , L5 − 1},   M = L3 L5 ,
+35 |                        ′     ′
+36 | 并令 E(B) 为 3c + 5d = 3c + 5d 的 ordered‑pair count。
+37 |
+38 | D3：elementary collision‑energy bound. [PROVED]
+39 |
+40 |
+41 |                            E(B) ≤ M + 2(L3 − 1)(L5 − 1) < 3M.                                   (D7)
+42 |
+43 | Proof. c = c′ 强制 d = d′ ，共有 M 个 literal diagonals。 非平凡 equality 经交换两边可设
+44 | c > c′ ，这时 d′ > d。 令 u = c − c′ > 0、v = d′ − d > 0。则
+45 |                                         ′
+46 |                                    3c (3u − 1) = 5d (5v − 1),
+47 |
+48 | 取 valuations 得
+49 |                              c′ = v3 (5v − 1),       d = v5 (3u − 1).                           (D8)
+50 |
+51 | 所以每个 positive difference pair (u, v) 至多产生一个 equality。 可选 pairs 至多 (L3 −1)(L5 −
+52 | 1) 个；恢复两种 orderings 即得结果。
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 17 页 L43–48 原文摘录</summary>
+
+~~~~text
+43 | 展开其 second moment。第2节的 collision‑energy bound 及 diagonal estimate 给出所有
+44 | equal numerical shifts 的 contribution 为
+45 |                                    \x12       \x13
+46 |                                      log X
+47 |                                  O           = o(1).
+48 |                                       NX
+~~~~
+
+</details>
+
+实例见 `AC.Small.tie28`、`AC.Small.twins5`。
+
+## F8 · `AC.Corr.period_of_pow_eq`
+
+[`A303656lean/ShiftCongruence.lean` L62](A303656lean/ShiftCongruence.lean#L62)
+
+```lean
+theorem period_of_pow_eq {d x y : ℕ} (hd : 0 < d) (h : 5^x ≡ 5^y [MOD d]) :
+    x ≡ y [MOD axis d 5]
+```
+
+```text
+@AC.Corr.period_of_pow_eq : ∀ {d x y : ℕ}, 0 < d → 5 ^ x ≡ 5 ^ y [MOD d] → x ≡ y [MOD AC.Local.axis d 5]
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L25–26](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L25-L26)
+
+~~~~text
+3. 所有 composite divisors（含 prime powers）的 Romanoff series Σ_{(m,5)=1}1/[m ord_m(5)] 收敛。对 ord≤T 的 m，全都整除 Π_{k≤T}(5^k−1)，倒数和 O(log T)，Abel summation 即证。Non-coprime 5-part 可分离为几何级数。
+4. Empirical congruence error 1/L5 的 tail 处理保持合法顺序：固定 Y,δ，X→∞，再δ↓0，再Y→∞。没有把随δ增长的 divisor bound 常数视为uniform。
+~~~~
+
+[原文 PDF 第 12 页 L61–71（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 和 [原文 PDF 第 13 页 L4–10（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=13)。矩形内对有序对平均。对碰撞等式两边同乘 5^D，再用 period_iff 和加法消去。每个纤维按 j ÷ axis D 5 注入一段整数，保留 t=0 和所有含 5 的模数。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 12 页 L61–71 原文摘录</summary>
+
+~~~~text
+61 | 3.2   Finite‑box collision congruence 与正确 limit order
+62 |
+63 | Lemma T3. [PROVED]
+64 | 在任意 L3 × L5 rectangle 的 ordered pair product 上，令
+65 |                                                                ′        ′
+66 |                                        t = 3 c + 5 d − 3c − 5d .
+67 |
+68 | 对任意 D ≥ 1，
+69 |                                                            1            1
+70 |                                   P(D | t) ≤                        +      .                              (4)
+71 |                                                      ordD0 (5)          L5
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 13 页 L4–10 原文摘录</summary>
+
+~~~~text
+ 4 | 固定 c, c′ , d′ 后，只需解
+ 5 |                                         ′         ′
+ 6 |                               5d ≡ 3c + 5d − 3c                (mod D0 ).
+ 7 |
+ 8 | 若右边不是 unit，则无解；否则在一个 order period 中至多一次。长度 L5 的 interval 因而至
+ 9 | 多有 L5 / ordD0 (5) + 1 个解。丢弃原来的 5‑part 条件只扩大上界。该 inequality 包含 t = 0，因
+10 | 此也可用于 off‑diagonal upper bound。
+~~~~
+
+</details>
+
+实例见 `AC.Small.row120`。
+
+## F8 · `AC.Corr.row_card`
+
+[`A303656lean/ShiftCongruence.lean` L73](A303656lean/ShiftCongruence.lean#L73)
+
+```lean
+theorem row_card {d : ℕ} (hd : 0 < d) (i : Index) (c k : ℕ) :
+    ((range k).filter fun j => d ∣ gap (i,c,j)).card ≤ k / axis d 5 + 1
+```
+
+```text
+@AC.Corr.row_card : ∀ {d : ℕ},
+  0 < d →
+    ∀ (i : AC.Corr.Index) (c k : ℕ), {j ∈ Finset.range k | d ∣ AC.Corr.gap (i, c, j)}.card ≤ k / AC.Local.axis d 5 + 1
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L25–26](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L25-L26)
+
+~~~~text
+3. 所有 composite divisors（含 prime powers）的 Romanoff series Σ_{(m,5)=1}1/[m ord_m(5)] 收敛。对 ord≤T 的 m，全都整除 Π_{k≤T}(5^k−1)，倒数和 O(log T)，Abel summation 即证。Non-coprime 5-part 可分离为几何级数。
+4. Empirical congruence error 1/L5 的 tail 处理保持合法顺序：固定 Y,δ，X→∞，再δ↓0，再Y→∞。没有把随δ增长的 divisor bound 常数视为uniform。
+~~~~
+
+[原文 PDF 第 12 页 L61–71（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 和 [原文 PDF 第 13 页 L4–10（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=13)。矩形内对有序对平均。对碰撞等式两边同乘 5^D，再用 period_iff 和加法消去。每个纤维按 j ÷ axis D 5 注入一段整数，保留 t=0 和所有含 5 的模数。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 12 页 L61–71 原文摘录</summary>
+
+~~~~text
+61 | 3.2   Finite‑box collision congruence 与正确 limit order
+62 |
+63 | Lemma T3. [PROVED]
+64 | 在任意 L3 × L5 rectangle 的 ordered pair product 上，令
+65 |                                                                ′        ′
+66 |                                        t = 3 c + 5 d − 3c − 5d .
+67 |
+68 | 对任意 D ≥ 1，
+69 |                                                            1            1
+70 |                                   P(D | t) ≤                        +      .                              (4)
+71 |                                                      ordD0 (5)          L5
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 13 页 L4–10 原文摘录</summary>
+
+~~~~text
+ 4 | 固定 c, c′ , d′ 后，只需解
+ 5 |                                         ′         ′
+ 6 |                               5d ≡ 3c + 5d − 3c                (mod D0 ).
+ 7 |
+ 8 | 若右边不是 unit，则无解；否则在一个 order period 中至多一次。长度 L5 的 interval 因而至
+ 9 | 多有 L5 / ordD0 (5) + 1 个解。丢弃原来的 5‑part 条件只扩大上界。该 inequality 包含 t = 0，因
+10 | 此也可用于 off‑diagonal upper bound。
+~~~~
+
+</details>
+
+实例见 `AC.Small.row120`。
+
+## F8 · `AC.Corr.congruence_mean`
+
+[`A303656lean/ShiftCongruence.lean` L91](A303656lean/ShiftCongruence.lean#L91)
+
+```lean
+theorem congruence_mean {X d : ℕ} (hw : 0 < width 5 X) (hd : 0 < d) :
+    mean (pairBox X) (fun z => bit (d ∣ gap z)) ≤
+      1 / (axis d 5:ℝ) + 1 / width 5 X
+```
+
+```text
+@AC.Corr.congruence_mean : ∀ {X d : ℕ},
+  0 < AC.Window.width 5 X →
+    0 < d →
+      (AC.Window.mean (AC.Corr.pairBox X) fun z => AC.bit (d ∣ AC.Corr.gap z)) ≤
+        1 / ↑(AC.Local.axis d 5) + 1 / ↑(AC.Window.width 5 X)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L25–26](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L25-L26)
+
+~~~~text
+3. 所有 composite divisors（含 prime powers）的 Romanoff series Σ_{(m,5)=1}1/[m ord_m(5)] 收敛。对 ord≤T 的 m，全都整除 Π_{k≤T}(5^k−1)，倒数和 O(log T)，Abel summation 即证。Non-coprime 5-part 可分离为几何级数。
+4. Empirical congruence error 1/L5 的 tail 处理保持合法顺序：固定 Y,δ，X→∞，再δ↓0，再Y→∞。没有把随δ增长的 divisor bound 常数视为uniform。
+~~~~
+
+[原文 PDF 第 12 页 L61–71（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 和 [原文 PDF 第 13 页 L4–10（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=13)。矩形内对有序对平均。对碰撞等式两边同乘 5^D，再用 period_iff 和加法消去。每个纤维按 j ÷ axis D 5 注入一段整数，保留 t=0 和所有含 5 的模数。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 12 页 L61–71 原文摘录</summary>
+
+~~~~text
+61 | 3.2   Finite‑box collision congruence 与正确 limit order
+62 |
+63 | Lemma T3. [PROVED]
+64 | 在任意 L3 × L5 rectangle 的 ordered pair product 上，令
+65 |                                                                ′        ′
+66 |                                        t = 3 c + 5 d − 3c − 5d .
+67 |
+68 | 对任意 D ≥ 1，
+69 |                                                            1            1
+70 |                                   P(D | t) ≤                        +      .                              (4)
+71 |                                                      ordD0 (5)          L5
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 13 页 L4–10 原文摘录</summary>
+
+~~~~text
+ 4 | 固定 c, c′ , d′ 后，只需解
+ 5 |                                         ′         ′
+ 6 |                               5d ≡ 3c + 5d − 3c                (mod D0 ).
+ 7 |
+ 8 | 若右边不是 unit，则无解；否则在一个 order period 中至多一次。长度 L5 的 interval 因而至
+ 9 | 多有 L5 / ordD0 (5) + 1 个解。丢弃原来的 5‑part 条件只扩大上界。该 inequality 包含 t = 0，因
+10 | 此也可用于 off‑diagonal upper bound。
+~~~~
+
+</details>
+
+实例见 `AC.Small.row120`。
+
+## F8 · `AC.Corr.prime_budget`
+
+[`A303656lean/DivisorHorizon.lean` L19](A303656lean/DivisorHorizon.lean#L19)
+
+```lean
+theorem prime_budget {X m : ℕ} (hw : 0 < width 5 X) (hm : m ≤ 2*X) :
+    primeWeight m ≤ budget (width 5 X)
+```
+
+```text
+@AC.Corr.prime_budget : ∀ {X m : ℕ},
+  0 < AC.Window.width 5 X → m ≤ 2 * X → AC.Romanoff.primeWeight m ≤ AC.Corr.budget (AC.Window.width 5 X)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L25–26](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L25-L26)
+
+~~~~text
+3. 所有 composite divisors（含 prime powers）的 Romanoff series Σ_{(m,5)=1}1/[m ord_m(5)] 收敛。对 ord≤T 的 m，全都整除 Π_{k≤T}(5^k−1)，倒数和 O(log T)，Abel summation 即证。Non-coprime 5-part 可分离为几何级数。
+4. Empirical congruence error 1/L5 的 tail 处理保持合法顺序：固定 Y,δ，X→∞，再δ↓0，再Y→∞。没有把随δ增长的 divisor bound 常数视为uniform。
+~~~~
+
+[原文 PDF 第 12 页 L4–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 以及 [原文 PDF 第 13 页 L29–45（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=13)。形式化复用已有的对数矩上界，令 k=L₅。对 m≤2X 有 Σ_{p|m}(log p)/p ≤ b=2 log k+4 log 5，前半用 prime_log，后半用 log m/k。对 D>exp(√k)，用 log D≥√k 和 log_weight 得右端 2(10+8b)b/√k→0。m=0 的正除数表按 Mathlib 约定为空。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 12 页 L4–31 原文摘录</summary>
+
+~~~~text
+ 4 | 所用的 elementary bound σ−1 (N )
+ 5 |  log log(3N ) 可如下证明。取 z = max(3, log N )；p > z
+ 6 | 的 prime factors 对 Euler product 的 logarithm 贡献至多
+ 7 |                                        X1            2 log N
+ 8 |                                   2              ≤           = O(1).
+ 9 |                                              p       z log z
+10 |                                        p|N
+11 |                                        p>z
+12 |                                       P
+13 | 对 p ≤ z，Chebyshev 的 θ(t)
+14 |  t 蕴含 p≤z (log p)/p
+15 |  log z。取 u = 1 + 1/ log z，比较
+16 | Q           −1 −1 与 ζ(u)：logarithm 的 difference 为
+17 |   p≤z (1 − p )
+18 |                                                           
+19 |                                              X log p
+20 |                          O(u − 1)                          + O(1) = O(1).
+21 |                                                      p
+22 |                                              p≤z
+23 |
+24 |
+25 | 而 ζ(u) ≤ 1 + (u − 1)−1
+26 |  log z。所用 Chebyshev bound 也可直接得到：(n, 2n] 内的 prime
+27 |                  \x01
+28 | product 整除 2n   n ≤ 2 ，故 θ(2n) − θ(n) ≤ 2n log 2；在 powers of 2 上求和并向上取整给出
+29 |                      2n
+30 |
+31 | θ(y) ≤ 4(log 2)y。这里不需 prime number theorem。
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 13 页 L29–45 原文摘录</summary>
+
+~~~~text
+29 | 对 D > X δ ，明确使用 t 6= 0 和 |t| ≤ X/2，得到
+30 |                                X 1
+31 |                                    ≤ X −δ τ (|t|)
+32 | δ X −δ/2 .
+33 |                                  D
+34 |                                D||t|
+35 |                               D>X δ
+36 |
+37 | 其中 divisor bound 取 exponent δ/2，其常数允许依赖固定 δ。于是
+38 |                                    1 XX 1
+39 |                        lim sup      2     ≤ T5 (Y ) + δ log 5.
+40 |                           X       NX    D
+41 |                                             t̸=0 D||t|
+42 |                                                  D>Y
+43 |
+44 | 合法顺序严格是：固定 Y, δ，令 X → ∞；再令 δ ↓ 0；最后令 Y → ∞。没有令 δ 随 X 变化，也
+45 | 没有假设 divisor‑bound constants 对 δ 一致。                    □
+~~~~
+
+</details>
+
+实例见 `AC.Small.split30`。
+
+## F8 · `AC.Corr.large_divisors`
+
+[`A303656lean/DivisorHorizon.lean` L51](A303656lean/DivisorHorizon.lean#L51)
+
+```lean
+theorem large_divisors {X m : ℕ} (hw : 0 < width 5 X) (hm : m ≤ 2*X)
+    (s : Finset ℕ) (hs : s ⊆ m.divisors) (hd : ∀ d ∈ s, exp (√(width 5 X)) < d) :
+    (∑ d ∈ s, 1 / (d:ℝ)) ≤ largeErr (width 5 X)
+```
+
+```text
+@AC.Corr.large_divisors : ∀ {X m : ℕ},
+  0 < AC.Window.width 5 X →
+    m ≤ 2 * X →
+      ∀ s ⊆ m.divisors,
+        (∀ d ∈ s, Real.exp √↑(AC.Window.width 5 X) < ↑d) → ∑ d ∈ s, 1 / ↑d ≤ AC.Corr.largeErr (AC.Window.width 5 X)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L25–26](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L25-L26)
+
+~~~~text
+3. 所有 composite divisors（含 prime powers）的 Romanoff series Σ_{(m,5)=1}1/[m ord_m(5)] 收敛。对 ord≤T 的 m，全都整除 Π_{k≤T}(5^k−1)，倒数和 O(log T)，Abel summation 即证。Non-coprime 5-part 可分离为几何级数。
+4. Empirical congruence error 1/L5 的 tail 处理保持合法顺序：固定 Y,δ，X→∞，再δ↓0，再Y→∞。没有把随δ增长的 divisor bound 常数视为uniform。
+~~~~
+
+[原文 PDF 第 12 页 L4–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 以及 [原文 PDF 第 13 页 L29–45（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=13)。形式化复用已有的对数矩上界，令 k=L₅。对 m≤2X 有 Σ_{p|m}(log p)/p ≤ b=2 log k+4 log 5，前半用 prime_log，后半用 log m/k。对 D>exp(√k)，用 log D≥√k 和 log_weight 得右端 2(10+8b)b/√k→0。m=0 的正除数表按 Mathlib 约定为空。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 12 页 L4–31 原文摘录</summary>
+
+~~~~text
+ 4 | 所用的 elementary bound σ−1 (N )
+ 5 |  log log(3N ) 可如下证明。取 z = max(3, log N )；p > z
+ 6 | 的 prime factors 对 Euler product 的 logarithm 贡献至多
+ 7 |                                        X1            2 log N
+ 8 |                                   2              ≤           = O(1).
+ 9 |                                              p       z log z
+10 |                                        p|N
+11 |                                        p>z
+12 |                                       P
+13 | 对 p ≤ z，Chebyshev 的 θ(t)
+14 |  t 蕴含 p≤z (log p)/p
+15 |  log z。取 u = 1 + 1/ log z，比较
+16 | Q           −1 −1 与 ζ(u)：logarithm 的 difference 为
+17 |   p≤z (1 − p )
+18 |                                                           
+19 |                                              X log p
+20 |                          O(u − 1)                          + O(1) = O(1).
+21 |                                                      p
+22 |                                              p≤z
+23 |
+24 |
+25 | 而 ζ(u) ≤ 1 + (u − 1)−1
+26 |  log z。所用 Chebyshev bound 也可直接得到：(n, 2n] 内的 prime
+27 |                  \x01
+28 | product 整除 2n   n ≤ 2 ，故 θ(2n) − θ(n) ≤ 2n log 2；在 powers of 2 上求和并向上取整给出
+29 |                      2n
+30 |
+31 | θ(y) ≤ 4(log 2)y。这里不需 prime number theorem。
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 13 页 L29–45 原文摘录</summary>
+
+~~~~text
+29 | 对 D > X δ ，明确使用 t 6= 0 和 |t| ≤ X/2，得到
+30 |                                X 1
+31 |                                    ≤ X −δ τ (|t|)
+32 | δ X −δ/2 .
+33 |                                  D
+34 |                                D||t|
+35 |                               D>X δ
+36 |
+37 | 其中 divisor bound 取 exponent δ/2，其常数允许依赖固定 δ。于是
+38 |                                    1 XX 1
+39 |                        lim sup      2     ≤ T5 (Y ) + δ log 5.
+40 |                           X       NX    D
+41 |                                             t̸=0 D||t|
+42 |                                                  D>Y
+43 |
+44 | 合法顺序严格是：固定 Y, δ，令 X → ∞；再令 δ ↓ 0；最后令 Y → ∞。没有令 δ 随 X 变化，也
+45 | 没有假设 divisor‑bound constants 对 δ 一致。                    □
+~~~~
+
+</details>
+
+实例见 `AC.Small.split30`。
+
+## F8 · `AC.Corr.largeErr_limit`
+
+[`A303656lean/DivisorHorizon.lean` L73](A303656lean/DivisorHorizon.lean#L73)
+
+```lean
+theorem largeErr_limit : Tendsto largeErr atTop (𝓝 0)
+```
+
+```text
+AC.Corr.largeErr_limit : Filter.Tendsto AC.Corr.largeErr Filter.atTop (nhds 0)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L25–26](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L25-L26)
+
+~~~~text
+3. 所有 composite divisors（含 prime powers）的 Romanoff series Σ_{(m,5)=1}1/[m ord_m(5)] 收敛。对 ord≤T 的 m，全都整除 Π_{k≤T}(5^k−1)，倒数和 O(log T)，Abel summation 即证。Non-coprime 5-part 可分离为几何级数。
+4. Empirical congruence error 1/L5 的 tail 处理保持合法顺序：固定 Y,δ，X→∞，再δ↓0，再Y→∞。没有把随δ增长的 divisor bound 常数视为uniform。
+~~~~
+
+[原文 PDF 第 12 页 L4–31（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=12) 以及 [原文 PDF 第 13 页 L29–45（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=13)。形式化复用已有的对数矩上界，令 k=L₅。对 m≤2X 有 Σ_{p|m}(log p)/p ≤ b=2 log k+4 log 5，前半用 prime_log，后半用 log m/k。对 D>exp(√k)，用 log D≥√k 和 log_weight 得右端 2(10+8b)b/√k→0。m=0 的正除数表按 Mathlib 约定为空。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 12 页 L4–31 原文摘录</summary>
+
+~~~~text
+ 4 | 所用的 elementary bound σ−1 (N )
+ 5 |  log log(3N ) 可如下证明。取 z = max(3, log N )；p > z
+ 6 | 的 prime factors 对 Euler product 的 logarithm 贡献至多
+ 7 |                                        X1            2 log N
+ 8 |                                   2              ≤           = O(1).
+ 9 |                                              p       z log z
+10 |                                        p|N
+11 |                                        p>z
+12 |                                       P
+13 | 对 p ≤ z，Chebyshev 的 θ(t)
+14 |  t 蕴含 p≤z (log p)/p
+15 |  log z。取 u = 1 + 1/ log z，比较
+16 | Q           −1 −1 与 ζ(u)：logarithm 的 difference 为
+17 |   p≤z (1 − p )
+18 |                                                           
+19 |                                              X log p
+20 |                          O(u − 1)                          + O(1) = O(1).
+21 |                                                      p
+22 |                                              p≤z
+23 |
+24 |
+25 | 而 ζ(u) ≤ 1 + (u − 1)−1
+26 |  log z。所用 Chebyshev bound 也可直接得到：(n, 2n] 内的 prime
+27 |                  \x01
+28 | product 整除 2n   n ≤ 2 ，故 θ(2n) − θ(n) ≤ 2n log 2；在 powers of 2 上求和并向上取整给出
+29 |                      2n
+30 |
+31 | θ(y) ≤ 4(log 2)y。这里不需 prime number theorem。
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 13 页 L29–45 原文摘录</summary>
+
+~~~~text
+29 | 对 D > X δ ，明确使用 t 6= 0 和 |t| ≤ X/2，得到
+30 |                                X 1
+31 |                                    ≤ X −δ τ (|t|)
+32 | δ X −δ/2 .
+33 |                                  D
+34 |                                D||t|
+35 |                               D>X δ
+36 |
+37 | 其中 divisor bound 取 exponent δ/2，其常数允许依赖固定 δ。于是
+38 |                                    1 XX 1
+39 |                        lim sup      2     ≤ T5 (Y ) + δ log 5.
+40 |                           X       NX    D
+41 |                                             t̸=0 D||t|
+42 |                                                  D>Y
+43 |
+44 | 合法顺序严格是：固定 Y, δ，令 X → ∞；再令 δ ↓ 0；最后令 Y → ∞。没有令 δ 随 X 变化，也
+45 | 没有假设 divisor‑bound constants 对 δ 一致。                    □
+~~~~
+
+</details>
+
+实例见 `AC.Small.split30`。
+
+## F8 · `AC.Corr.middle_bound`
+
+[`A303656lean/CorrTail.lean` L56](A303656lean/CorrTail.lean#L56)
+
+```lean
+theorem middle_bound {X : ℕ} (hw : 0 < width 5 X) (Y : ℕ) :
+    mean (pairBox X) (fun z => ∑ d ∈ middle Y (width 5 X), 1/(d:ℝ) * bit (d ∣ gap z)) ≤
+    leftover Y + (1 + √(width 5 X)) / width 5 X
+```
+
+```text
+@AC.Corr.middle_bound : ∀ {X : ℕ},
+  0 < AC.Window.width 5 X →
+    ∀ (Y : ℕ),
+      (AC.Window.mean (AC.Corr.pairBox X) fun z =>
+          ∑ d ∈ AC.Corr.middle Y (AC.Window.width 5 X), 1 / ↑d * AC.bit (d ∣ AC.Corr.gap z)) ≤
+        AC.Corr.leftover Y + (1 + √↑(AC.Window.width 5 X)) / ↑(AC.Window.width 5 X)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L25–26](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L25-L26)
+
+~~~~text
+3. 所有 composite divisors（含 prime powers）的 Romanoff series Σ_{(m,5)=1}1/[m ord_m(5)] 收敛。对 ord≤T 的 m，全都整除 Π_{k≤T}(5^k−1)，倒数和 O(log T)，Abel summation 即证。Non-coprime 5-part 可分离为几何级数。
+4. Empirical congruence error 1/L5 的 tail 处理保持合法顺序：固定 Y,δ，X→∞，再δ↓0，再Y→∞。没有把随δ增长的 divisor bound 常数视为uniform。
+~~~~
+
+[原文 PDF 第 13 页 L12–45（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=13)。仅需正奇除数，按正文排除零差，其 tailMass 取零。截断点 exp(√k) 以下的余项为 (1+√k)/k，不用依赖 δ 的除数估计。固定 Y 后先令 X 增大，所得上界只剩 ∑_{d>Y} term5 d，再用已有 summable5。结论给出按此顺序选 Y 与 X 的 ε 形式。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 13 页 L12–45 原文摘录</summary>
+
+~~~~text
+12 | Lemma T4：uniform integrability. [PROVED]
+13 | 对标准 rectangle BX ，有
+14 |                                                     1 XX 1
+15 |                               lim lim sup            2     = 0.                                   (5)
+16 |                            Y →∞        X→∞         NX    D
+17 |                                                            t̸=0 D||t|
+18 |                                                                 D>Y
+19 |
+20 | 外层 sum 始终计数 ordered exponent pairs。
+21 | Proof. 先固定 Y ≥ 1、0 < δ < 1。对 Y < D ≤ X δ ，由(4)，相应平均至多
+22 |
+23 |                                   1 X 1              1 + δ log X
+24 |                       T5 (Y ) +          ≤ T5 (Y ) +             .
+25 |                                   L5 δ
+26 |                                        D                 L5
+27 |                                        D≤X
+28 |
+29 | 对 D > X δ ，明确使用 t 6= 0 和 |t| ≤ X/2，得到
+30 |                                X 1
+31 |                                    ≤ X −δ τ (|t|)
+32 | δ X −δ/2 .
+33 |                                  D
+34 |                                D||t|
+35 |                               D>X δ
+36 |
+37 | 其中 divisor bound 取 exponent δ/2，其常数允许依赖固定 δ。于是
+38 |                                    1 XX 1
+39 |                        lim sup      2     ≤ T5 (Y ) + δ log 5.
+40 |                           X       NX    D
+41 |                                             t̸=0 D||t|
+42 |                                                  D>Y
+43 |
+44 | 合法顺序严格是：固定 Y, δ，令 X → ∞；再令 δ ↓ 0；最后令 Y → ∞。没有令 δ 随 X 变化，也
+45 | 没有假设 divisor‑bound constants 对 δ 一致。                    □
+~~~~
+
+</details>
+
+实例见 `AC.Small.split30`、`AC.Small.row120`。
+
+## F8 · `AC.Corr.tail_bound`
+
+[`A303656lean/CorrTail.lean` L80](A303656lean/CorrTail.lean#L80)
+
+```lean
+theorem tail_bound {X : ℕ} (hw : 0 < width 5 X) (Y : ℕ) :
+    mean (pairBox X) (fun z => tailMass Y (gap z)) ≤
+      leftover Y + (1 + √(width 5 X)) / width 5 X + largeErr (width 5 X)
+```
+
+```text
+@AC.Corr.tail_bound : ∀ {X : ℕ},
+  0 < AC.Window.width 5 X →
+    ∀ (Y : ℕ),
+      (AC.Window.mean (AC.Corr.pairBox X) fun z => AC.Corr.tailMass Y (AC.Corr.gap z)) ≤
+        AC.Corr.leftover Y + (1 + √↑(AC.Window.width 5 X)) / ↑(AC.Window.width 5 X) +
+          AC.Corr.largeErr (AC.Window.width 5 X)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L25–26](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L25-L26)
+
+~~~~text
+3. 所有 composite divisors（含 prime powers）的 Romanoff series Σ_{(m,5)=1}1/[m ord_m(5)] 收敛。对 ord≤T 的 m，全都整除 Π_{k≤T}(5^k−1)，倒数和 O(log T)，Abel summation 即证。Non-coprime 5-part 可分离为几何级数。
+4. Empirical congruence error 1/L5 的 tail 处理保持合法顺序：固定 Y,δ，X→∞，再δ↓0，再Y→∞。没有把随δ增长的 divisor bound 常数视为uniform。
+~~~~
+
+[原文 PDF 第 13 页 L12–45（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=13)。仅需正奇除数，按正文排除零差，其 tailMass 取零。截断点 exp(√k) 以下的余项为 (1+√k)/k，不用依赖 δ 的除数估计。固定 Y 后先令 X 增大，所得上界只剩 ∑_{d>Y} term5 d，再用已有 summable5。结论给出按此顺序选 Y 与 X 的 ε 形式。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 13 页 L12–45 原文摘录</summary>
+
+~~~~text
+12 | Lemma T4：uniform integrability. [PROVED]
+13 | 对标准 rectangle BX ，有
+14 |                                                     1 XX 1
+15 |                               lim lim sup            2     = 0.                                   (5)
+16 |                            Y →∞        X→∞         NX    D
+17 |                                                            t̸=0 D||t|
+18 |                                                                 D>Y
+19 |
+20 | 外层 sum 始终计数 ordered exponent pairs。
+21 | Proof. 先固定 Y ≥ 1、0 < δ < 1。对 Y < D ≤ X δ ，由(4)，相应平均至多
+22 |
+23 |                                   1 X 1              1 + δ log X
+24 |                       T5 (Y ) +          ≤ T5 (Y ) +             .
+25 |                                   L5 δ
+26 |                                        D                 L5
+27 |                                        D≤X
+28 |
+29 | 对 D > X δ ，明确使用 t 6= 0 和 |t| ≤ X/2，得到
+30 |                                X 1
+31 |                                    ≤ X −δ τ (|t|)
+32 | δ X −δ/2 .
+33 |                                  D
+34 |                                D||t|
+35 |                               D>X δ
+36 |
+37 | 其中 divisor bound 取 exponent δ/2，其常数允许依赖固定 δ。于是
+38 |                                    1 XX 1
+39 |                        lim sup      2     ≤ T5 (Y ) + δ log 5.
+40 |                           X       NX    D
+41 |                                             t̸=0 D||t|
+42 |                                                  D>Y
+43 |
+44 | 合法顺序严格是：固定 Y, δ，令 X → ∞；再令 δ ↓ 0；最后令 Y → ∞。没有令 δ 随 X 变化，也
+45 | 没有假设 divisor‑bound constants 对 δ 一致。                    □
+~~~~
+
+</details>
+
+实例见 `AC.Small.split30`、`AC.Small.row120`。
+
+## F8 · `AC.Corr.tail_small`
+
+[`A303656lean/CorrTail.lean` L87](A303656lean/CorrTail.lean#L87)
+
+```lean
+theorem tail_small {ε : ℝ} (he : 0 < ε) :
+    ∃ Y : ℕ, 0 < Y ∧ ∀ᶠ X in atTop,
+      mean (pairBox X) (fun z => tailMass Y (gap z)) ≤ ε
+```
+
+```text
+@AC.Corr.tail_small : ∀ {ε : ℝ},
+  0 < ε →
+    ∃ Y,
+      0 < Y ∧
+        ∀ᶠ (X : ℕ) in Filter.atTop, (AC.Window.mean (AC.Corr.pairBox X) fun z => AC.Corr.tailMass Y (AC.Corr.gap z)) ≤ ε
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L25–26](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L25-L26)
+
+~~~~text
+3. 所有 composite divisors（含 prime powers）的 Romanoff series Σ_{(m,5)=1}1/[m ord_m(5)] 收敛。对 ord≤T 的 m，全都整除 Π_{k≤T}(5^k−1)，倒数和 O(log T)，Abel summation 即证。Non-coprime 5-part 可分离为几何级数。
+4. Empirical congruence error 1/L5 的 tail 处理保持合法顺序：固定 Y,δ，X→∞，再δ↓0，再Y→∞。没有把随δ增长的 divisor bound 常数视为uniform。
+~~~~
+
+[原文 PDF 第 13 页 L12–45（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=13)。仅需正奇除数，按正文排除零差，其 tailMass 取零。截断点 exp(√k) 以下的余项为 (1+√k)/k，不用依赖 δ 的除数估计。固定 Y 后先令 X 增大，所得上界只剩 ∑_{d>Y} term5 d，再用已有 summable5。结论给出按此顺序选 Y 与 X 的 ε 形式。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 13 页 L12–45 原文摘录</summary>
+
+~~~~text
+12 | Lemma T4：uniform integrability. [PROVED]
+13 | 对标准 rectangle BX ，有
+14 |                                                     1 XX 1
+15 |                               lim lim sup            2     = 0.                                   (5)
+16 |                            Y →∞        X→∞         NX    D
+17 |                                                            t̸=0 D||t|
+18 |                                                                 D>Y
+19 |
+20 | 外层 sum 始终计数 ordered exponent pairs。
+21 | Proof. 先固定 Y ≥ 1、0 < δ < 1。对 Y < D ≤ X δ ，由(4)，相应平均至多
+22 |
+23 |                                   1 X 1              1 + δ log X
+24 |                       T5 (Y ) +          ≤ T5 (Y ) +             .
+25 |                                   L5 δ
+26 |                                        D                 L5
+27 |                                        D≤X
+28 |
+29 | 对 D > X δ ，明确使用 t 6= 0 和 |t| ≤ X/2，得到
+30 |                                X 1
+31 |                                    ≤ X −δ τ (|t|)
+32 | δ X −δ/2 .
+33 |                                  D
+34 |                                D||t|
+35 |                               D>X δ
+36 |
+37 | 其中 divisor bound 取 exponent δ/2，其常数允许依赖固定 δ。于是
+38 |                                    1 XX 1
+39 |                        lim sup      2     ≤ T5 (Y ) + δ log 5.
+40 |                           X       NX    D
+41 |                                             t̸=0 D||t|
+42 |                                                  D>Y
+43 |
+44 | 合法顺序严格是：固定 Y, δ，令 X → ∞；再令 δ ↓ 0；最后令 Y → ∞。没有令 δ 随 X 变化，也
+45 | 没有假设 divisor‑bound constants 对 δ 一致。                    □
+~~~~
+
+</details>
+
+实例见 `AC.Small.split30`、`AC.Small.row120`。
+
+## F8 · `AC.Quad.linear_lower`
+
+[`A303656lean/LinearLower.lean` L44](A303656lean/LinearLower.lean#L44)
+
+```lean
+theorem linear_lower (a : Plane q) (hq : 2 * content a ∣ q.val)
+    {b : ZMod q.val} (hb : 2 * content a ∣ b.val) :
+    2 * (content a:ℝ) ≤ q.val * avg (fun x => bit (form a x = b))
+```
+
+```text
+@AC.Quad.linear_lower : ∀ {q : ℕ+} (a : AC.Quad.Plane q),
+  2 * AC.Quad.content a ∣ ↑q →
+    ∀ {b : ZMod ↑q},
+      2 * AC.Quad.content a ∣ b.val → 2 * ↑(AC.Quad.content a) ≤ ↑↑q * AC.avg fun x => AC.bit ((AC.Quad.form a) x = b)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L27–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L27-L27)
+
+~~~~text
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+~~~~
+
+[原文 PDF 第 14 页 L20–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=14) 及 [原文 PDF 第 14 页 L53–65（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=14)。采用既有 kernel_identity 的平移线性化。若 r 为向量与模数的公因子且 2r|q，线性像含 2r，且都被 2r 整除。用商坐标注入 [0,q/(2r))，从均匀纤维得到 q·entry≥2r。只需证明下界。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 14 页 L20–29 原文摘录</summary>
+
+~~~~text
+20 | 3.4   Local autocorrelation kernels 的直接推导
+21 |
+22 | 定义
+23 |                              1
+24 |                      βq (a) = #{(u, v) mod q : u2 + v 2 ≡ a (mod q)},
+25 |                              q
+26 |                          X                               1 X
+27 |             fq (a) = π       µq (b)βq (a − b),  Kq (t) =       βq (a)βq (a + t).
+28 |                                                          q
+29 |                      b mod q                                                    a mod q
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 14 页 L53–65 原文摘录</summary>
+
+~~~~text
+53 | Proof. Normalized Fourier transform 满足
+54 |                                                                        X
+55 |                     βbq (h) = q −2 Gq (−h)2 ,          Gq (h) =                     e(hu2 /q).
+56 |                                                                      u mod q
+57 |
+58 | 对 primitive h，展开 Gauss norm：
+59 |                                         X                        X
+60 |                         |Gq (h)|2 =              e(hz 2 /q)             e(2hzu/q).
+61 |                                       z mod q                 u mod q
+62 |
+63 | Odd q = pj 时只剩 z = 0，值为 q；q = 2 时两个 terms 相消；q = 2j , j ≥ 2 时 z = 0, q/2 的
+64 | phases 都为 1，值为 2q。对 nonprimitive h 按 conductor reduction 分组，再用 Parseval，
+65 | 便得到(7)、(8)。                                                              □
+~~~~
+
+</details>
+
+实例见 `AC.Small.primitive12`。
+
+## F8 · `AC.Quad.entry_lower`
+
+[`A303656lean/LinearLower.lean` L69](A303656lean/LinearLower.lean#L69)
+
+```lean
+theorem entry_lower (a : Plane q) {m r : ℕ} (hr : content a = r)
+    (hq : 2*r ∣ q.val) (hm : m ≡ a.1.val^2 + a.2.val^2 [MOD 2*r]) :
+    2 * (r:ℝ) ≤ q.val * entry a (m:ZMod q.val)
+```
+
+```text
+@AC.Quad.entry_lower : ∀ {q : ℕ+} (a : AC.Quad.Plane q) {m r : ℕ},
+  AC.Quad.content a = r → 2 * r ∣ ↑q → m ≡ a.1.val ^ 2 + a.2.val ^ 2 [MOD 2 * r] → 2 * ↑r ≤ ↑↑q * AC.Quad.entry a ↑m
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L27–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L27-L27)
+
+~~~~text
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+~~~~
+
+[原文 PDF 第 14 页 L20–29（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=14) 及 [原文 PDF 第 14 页 L53–65（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=14)。采用既有 kernel_identity 的平移线性化。若 r 为向量与模数的公因子且 2r|q，线性像含 2r，且都被 2r 整除。用商坐标注入 [0,q/(2r))，从均匀纤维得到 q·entry≥2r。只需证明下界。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 14 页 L20–29 原文摘录</summary>
+
+~~~~text
+20 | 3.4   Local autocorrelation kernels 的直接推导
+21 |
+22 | 定义
+23 |                              1
+24 |                      βq (a) = #{(u, v) mod q : u2 + v 2 ≡ a (mod q)},
+25 |                              q
+26 |                          X                               1 X
+27 |             fq (a) = π       µq (b)βq (a − b),  Kq (t) =       βq (a)βq (a + t).
+28 |                                                          q
+29 |                      b mod q                                                    a mod q
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 14 页 L53–65 原文摘录</summary>
+
+~~~~text
+53 | Proof. Normalized Fourier transform 满足
+54 |                                                                        X
+55 |                     βbq (h) = q −2 Gq (−h)2 ,          Gq (h) =                     e(hu2 /q).
+56 |                                                                      u mod q
+57 |
+58 | 对 primitive h，展开 Gauss norm：
+59 |                                         X                        X
+60 |                         |Gq (h)|2 =              e(hz 2 /q)             e(2hzu/q).
+61 |                                       z mod q                 u mod q
+62 |
+63 | Odd q = pj 时只剩 z = 0，值为 q；q = 2 时两个 terms 相消；q = 2j , j ≥ 2 时 z = 0, q/2 的
+64 | phases 都为 1，值为 2q。对 nonprimitive h 按 conductor reduction 分组，再用 Parseval，
+65 | 便得到(7)、(8)。                                                              □
+~~~~
+
+</details>
+
+实例见 `AC.Small.primitive12`。
+
+## F8 · `AC.Quad.sifted_sum`
+
+[`A303656lean/OddBasel.lean` L35](A303656lean/OddBasel.lean#L35)
+
+```lean
+theorem sifted_sum (s : Finset ℕ) (hs : ∀ p ∈ s, p.Prime) :
+    HasSum (sifted s) (π^2 / 6 * primitiveFactor s)
+```
+
+```text
+AC.Quad.sifted_sum : ∀ (s : Finset ℕ),
+  (∀ p ∈ s, Nat.Prime p) → HasSum (AC.Quad.sifted s) (Real.pi ^ 2 / 6 * AC.Quad.primitiveFactor s)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L27–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L27-L27)
+
+~~~~text
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+~~~~
+
+[原文 PDF 第 15 页 L14–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15) 和 [原文 PDF 第 15 页 L46–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。对有限素数集 s 从 Basel 级数中逐个减去倍数，得到恰好 π²/6 乘有限积。额外筛掉 2 后保留 n=1 的一项，得到 8≤π²∏(1−p⁻²)。使用 Mathlib 的 hasSum_zeta_two。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 15 页 L14–27 原文摘录</summary>
+
+~~~~text
+14 | 若 Q 为 q 的 odd part，则
+15 |                                 X 1d|T                                          Y
+16 |                  KQ (T ) =                   wq (d),         wq (d) =                       (1 − p−2 ) ∈ [0, 1].
+17 |                                        d
+18 |                                 d|Q                                             p|Q
+19 |                                                                            vp (d)<vp (Q)
+20 |
+21 |
+22 | 把 d ∤ Q 的 coefficient 视为 0。对固定 odd d，沿 qj = j!，
+23 |                                                         Y
+24 |                                            wqj (d) −→             (1 − p−2 ) = 8/π 2 .
+25 |                                                         p odd
+26 |
+27 | 这只是 fixed‑d convergence；不是对全部 divisors 的 uniform statement。
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 15 页 L46–51 原文摘录</summary>
+
+~~~~text
+46 | [PROVED] 对 nonzero ordinary integer t，
+47 |                            Y                                                        Y
+48 |                       π2        Kp∞ (t) = 8κ2 (t)σ−1 (todd ),                  π2           (1 − p−2 ) = 8.
+49 |                             p                                                       p odd
+50 |
+51 | 这与 Chamizo 的 main coefficient 完全一致。
+~~~~
+
+</details>
+
+实例见 `AC.Small.sieve23`。
+
+## F8 · `AC.Quad.primitive_lower`
+
+[`A303656lean/OddBasel.lean` L65](A303656lean/OddBasel.lean#L65)
+
+```lean
+theorem primitive_lower (s : Finset ℕ) (hs : ∀ p ∈ s, p.Prime) (ho : 2 ∉ s) :
+    8 ≤ π^2 * primitiveFactor s
+```
+
+```text
+AC.Quad.primitive_lower : ∀ (s : Finset ℕ), (∀ p ∈ s, Nat.Prime p) → 2 ∉ s → 8 ≤ Real.pi ^ 2 * AC.Quad.primitiveFactor s
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L27–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L27-L27)
+
+~~~~text
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+~~~~
+
+[原文 PDF 第 15 页 L14–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15) 和 [原文 PDF 第 15 页 L46–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。对有限素数集 s 从 Basel 级数中逐个减去倍数，得到恰好 π²/6 乘有限积。额外筛掉 2 后保留 n=1 的一项，得到 8≤π²∏(1−p⁻²)。使用 Mathlib 的 hasSum_zeta_two。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 15 页 L14–27 原文摘录</summary>
+
+~~~~text
+14 | 若 Q 为 q 的 odd part，则
+15 |                                 X 1d|T                                          Y
+16 |                  KQ (T ) =                   wq (d),         wq (d) =                       (1 − p−2 ) ∈ [0, 1].
+17 |                                        d
+18 |                                 d|Q                                             p|Q
+19 |                                                                            vp (d)<vp (Q)
+20 |
+21 |
+22 | 把 d ∤ Q 的 coefficient 视为 0。对固定 odd d，沿 qj = j!，
+23 |                                                         Y
+24 |                                            wqj (d) −→             (1 − p−2 ) = 8/π 2 .
+25 |                                                         p odd
+26 |
+27 | 这只是 fixed‑d convergence；不是对全部 divisors 的 uniform statement。
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 15 页 L46–51 原文摘录</summary>
+
+~~~~text
+46 | [PROVED] 对 nonzero ordinary integer t，
+47 |                            Y                                                        Y
+48 |                       π2        Kp∞ (t) = 8κ2 (t)σ−1 (todd ),                  π2           (1 − p−2 ) = 8.
+49 |                             p                                                       p odd
+50 |
+51 | 这与 Chamizo 的 main coefficient 完全一致。
+~~~~
+
+</details>
+
+实例见 `AC.Small.sieve23`。
+
+## F8 · `AC.Quad.cell_avg`
+
+[`A303656lean/PrimitiveClass.lean` L86](A303656lean/PrimitiveClass.lean#L86)
+
+```lean
+theorem cell_avg {r : ℕ} (hq : 2*r ∣ q.val) (u v : Bool) (s : Finset ℕ)
+    (hs : ∀ p ∈ s, p.Prime ∧ p ≠ 2 ∧ r*p ∣ q.val) :
+    avg (fun a : Plane q => bit (cell s r u v a)) =
+      primitiveFactor s / (2 * (r:ℝ))^2
+```
+
+```text
+@AC.Quad.cell_avg : ∀ {q : ℕ+} {r : ℕ},
+  2 * r ∣ ↑q →
+    ∀ (u v : Bool) (s : Finset ℕ),
+      (∀ p ∈ s, Nat.Prime p ∧ p ≠ 2 ∧ r * p ∣ ↑q) →
+        (AC.avg fun a => AC.bit (AC.Quad.cell s r u v a)) = AC.Quad.primitiveFactor s / (2 * ↑r) ^ 2
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L27–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L27-L27)
+
+~~~~text
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+~~~~
+
+[原文 PDF 第 15 页 L4–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。在 2r|q 时指定两坐标除 r 后的奇偶性。对 p|(q/r) 逐个排除两坐标都被 rp 整除的情形，精确均值为 ∏(1−p⁻²)/(2r)²，积只取奇素数。非全偶类恰有 content=r，按 content 和奇偶性分组互不重计。每个允许类乘 π² 后至少贡献 4/r。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 15 页 L4–27 原文摘录</summary>
+
+~~~~text
+ 4 | Lemma L4：positive divisor expansion. [PROVED]
+ 5 | 由 cpj (t) = pj 1pj |t − pj−1 1pj−1 |t ，
+ 6 |
+ 7 |                                                                  X
+ 8 |                                                                  a−1
+ 9 |                                                         −2
+10 |                                   K (t) = (1 − p
+11 |                                       pa                     )         p−k 1pk |t + p−a 1pa |t .                          (9)
+12 |                                                                  k=0
+13 |
+14 | 若 Q 为 q 的 odd part，则
+15 |                                 X 1d|T                                          Y
+16 |                  KQ (T ) =                   wq (d),         wq (d) =                       (1 − p−2 ) ∈ [0, 1].
+17 |                                        d
+18 |                                 d|Q                                             p|Q
+19 |                                                                            vp (d)<vp (Q)
+20 |
+21 |
+22 | 把 d ∤ Q 的 coefficient 视为 0。对固定 odd d，沿 qj = j!，
+23 |                                                         Y
+24 |                                            wqj (d) −→             (1 − p−2 ) = 8/π 2 .
+25 |                                                         p odd
+26 |
+27 | 这只是 fixed‑d convergence；不是对全部 divisors 的 uniform statement。
+~~~~
+
+</details>
+
+实例见 `AC.Small.primitive12`、`AC.Small.prices12`。
+
+## F8 · `AC.Quad.cell_content`
+
+[`A303656lean/LayerPrice.lean` L28](A303656lean/LayerPrice.lean#L28)
+
+```lean
+theorem cell_content {r : ℕ} {u v : Bool} {a : Plane q} (hq : 2*r ∣ q.val)
+    (hn : (u,v) ≠ (false,false)) (h : cell (avoid q r) r u v a) : content a = r
+```
+
+```text
+@AC.Quad.cell_content : ∀ {q : ℕ+} {r : ℕ} {u v : Bool} {a : AC.Quad.Plane q},
+  2 * r ∣ ↑q → (u, v) ≠ (false, false) → AC.Quad.cell (AC.Quad.avoid q r) r u v a → AC.Quad.content a = r
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L27–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L27-L27)
+
+~~~~text
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+~~~~
+
+[原文 PDF 第 15 页 L4–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。在 2r|q 时指定两坐标除 r 后的奇偶性。对 p|(q/r) 逐个排除两坐标都被 rp 整除的情形，精确均值为 ∏(1−p⁻²)/(2r)²，积只取奇素数。非全偶类恰有 content=r，按 content 和奇偶性分组互不重计。每个允许类乘 π² 后至少贡献 4/r。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 15 页 L4–27 原文摘录</summary>
+
+~~~~text
+ 4 | Lemma L4：positive divisor expansion. [PROVED]
+ 5 | 由 cpj (t) = pj 1pj |t − pj−1 1pj−1 |t ，
+ 6 |
+ 7 |                                                                  X
+ 8 |                                                                  a−1
+ 9 |                                                         −2
+10 |                                   K (t) = (1 − p
+11 |                                       pa                     )         p−k 1pk |t + p−a 1pa |t .                          (9)
+12 |                                                                  k=0
+13 |
+14 | 若 Q 为 q 的 odd part，则
+15 |                                 X 1d|T                                          Y
+16 |                  KQ (T ) =                   wq (d),         wq (d) =                       (1 − p−2 ) ∈ [0, 1].
+17 |                                        d
+18 |                                 d|Q                                             p|Q
+19 |                                                                            vp (d)<vp (Q)
+20 |
+21 |
+22 | 把 d ∤ Q 的 coefficient 视为 0。对固定 odd d，沿 qj = j!，
+23 |                                                         Y
+24 |                                            wqj (d) −→             (1 − p−2 ) = 8/π 2 .
+25 |                                                         p odd
+26 |
+27 | 这只是 fixed‑d convergence；不是对全部 divisors 的 uniform statement。
+~~~~
+
+</details>
+
+实例见 `AC.Small.primitive12`、`AC.Small.prices12`。
+
+## F8 · `AC.Quad.cell_value`
+
+[`A303656lean/LayerPrice.lean` L55](A303656lean/LayerPrice.lean#L55)
+
+```lean
+theorem cell_value {r : ℕ} (hq : 2*r ∣ q.val) (w : Bool × Bool) :
+    4/(r:ℝ) ≤ avg (fun a : Plane q =>
+      π^2 * (2 * (r:ℝ)) * bit (cell (avoid q r) r w.1 w.2 a))
+```
+
+```text
+@AC.Quad.cell_value : ∀ {q : ℕ+} {r : ℕ},
+  2 * r ∣ ↑q →
+    ∀ (w : Bool × Bool),
+      4 / ↑r ≤ AC.avg fun a => Real.pi ^ 2 * (2 * ↑r) * AC.bit (AC.Quad.cell (AC.Quad.avoid q r) r w.1 w.2 a)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L27–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L27-L27)
+
+~~~~text
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+~~~~
+
+[原文 PDF 第 15 页 L4–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。在 2r|q 时指定两坐标除 r 后的奇偶性。对 p|(q/r) 逐个排除两坐标都被 rp 整除的情形，精确均值为 ∏(1−p⁻²)/(2r)²，积只取奇素数。非全偶类恰有 content=r，按 content 和奇偶性分组互不重计。每个允许类乘 π² 后至少贡献 4/r。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 15 页 L4–27 原文摘录</summary>
+
+~~~~text
+ 4 | Lemma L4：positive divisor expansion. [PROVED]
+ 5 | 由 cpj (t) = pj 1pj |t − pj−1 1pj−1 |t ，
+ 6 |
+ 7 |                                                                  X
+ 8 |                                                                  a−1
+ 9 |                                                         −2
+10 |                                   K (t) = (1 − p
+11 |                                       pa                     )         p−k 1pk |t + p−a 1pa |t .                          (9)
+12 |                                                                  k=0
+13 |
+14 | 若 Q 为 q 的 odd part，则
+15 |                                 X 1d|T                                          Y
+16 |                  KQ (T ) =                   wq (d),         wq (d) =                       (1 − p−2 ) ∈ [0, 1].
+17 |                                        d
+18 |                                 d|Q                                             p|Q
+19 |                                                                            vp (d)<vp (Q)
+20 |
+21 |
+22 | 把 d ∤ Q 的 coefficient 视为 0。对固定 odd d，沿 qj = j!，
+23 |                                                         Y
+24 |                                            wqj (d) −→             (1 − p−2 ) = 8/π 2 .
+25 |                                                         p odd
+26 |
+27 | 这只是 fixed‑d convergence；不是对全部 divisors 的 uniform statement。
+~~~~
+
+</details>
+
+实例见 `AC.Small.primitive12`、`AC.Small.prices12`。
+
+## F8 · `AC.Quad.price_lower`
+
+[`A303656lean/LayerPrice.lean` L85](A303656lean/LayerPrice.lean#L85)
+
+```lean
+theorem price_lower {m r : ℕ} (hq : 2*r ∣ q.val) (s : Finset (Bool × Bool))
+    (hs : ∀ w ∈ s, allowed q m r w) :
+    (s.card:ℝ) * (4 / r) ≤ price q m r
+```
+
+```text
+@AC.Quad.price_lower : ∀ {q : ℕ+} {m r : ℕ},
+  2 * r ∣ ↑q →
+    ∀ (s : Finset (Bool × Bool)), (∀ w ∈ s, AC.Quad.allowed q m r w) → ↑s.card * (4 / ↑r) ≤ AC.Quad.price q m r
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L27–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L27-L27)
+
+~~~~text
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+~~~~
+
+[原文 PDF 第 15 页 L4–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。在 2r|q 时指定两坐标除 r 后的奇偶性。对 p|(q/r) 逐个排除两坐标都被 rp 整除的情形，精确均值为 ∏(1−p⁻²)/(2r)²，积只取奇素数。非全偶类恰有 content=r，按 content 和奇偶性分组互不重计。每个允许类乘 π² 后至少贡献 4/r。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 15 页 L4–27 原文摘录</summary>
+
+~~~~text
+ 4 | Lemma L4：positive divisor expansion. [PROVED]
+ 5 | 由 cpj (t) = pj 1pj |t − pj−1 1pj−1 |t ，
+ 6 |
+ 7 |                                                                  X
+ 8 |                                                                  a−1
+ 9 |                                                         −2
+10 |                                   K (t) = (1 − p
+11 |                                       pa                     )         p−k 1pk |t + p−a 1pa |t .                          (9)
+12 |                                                                  k=0
+13 |
+14 | 若 Q 为 q 的 odd part，则
+15 |                                 X 1d|T                                          Y
+16 |                  KQ (T ) =                   wq (d),         wq (d) =                       (1 − p−2 ) ∈ [0, 1].
+17 |                                        d
+18 |                                 d|Q                                             p|Q
+19 |                                                                            vp (d)<vp (Q)
+20 |
+21 |
+22 | 把 d ∤ Q 的 coefficient 视为 0。对固定 odd d，沿 qj = j!，
+23 |                                                         Y
+24 |                                            wqj (d) −→             (1 − p−2 ) = 8/π 2 .
+25 |                                                         p odd
+26 |
+27 | 这只是 fixed‑d convergence；不是对全部 divisors 的 uniform statement。
+~~~~
+
+</details>
+
+实例见 `AC.Small.primitive12`、`AC.Small.prices12`。
+
+## F8 · `AC.Quad.sum_price`
+
+[`A303656lean/LayerPrice.lean` L108](A303656lean/LayerPrice.lean#L108)
+
+```lean
+theorem sum_price (q : ℕ+) (m : ℕ) (s : Finset ℕ) {x y : ZMod q.val}
+    (he : y - x = (m:ZMod q.val)) :
+    ∑ r ∈ s, price q m r ≤ π^2 * kernel q x y
+```
+
+```text
+AC.Quad.sum_price : ∀ (q : ℕ+) (m : ℕ) (s : Finset ℕ) {x y : ZMod ↑q},
+  y - x = ↑m → ∑ r ∈ s, AC.Quad.price q m r ≤ Real.pi ^ 2 * AC.Quad.kernel q x y
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L27–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L27-L27)
+
+~~~~text
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+~~~~
+
+[原文 PDF 第 15 页 L4–27（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。在 2r|q 时指定两坐标除 r 后的奇偶性。对 p|(q/r) 逐个排除两坐标都被 rp 整除的情形，精确均值为 ∏(1−p⁻²)/(2r)²，积只取奇素数。非全偶类恰有 content=r，按 content 和奇偶性分组互不重计。每个允许类乘 π² 后至少贡献 4/r。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 15 页 L4–27 原文摘录</summary>
+
+~~~~text
+ 4 | Lemma L4：positive divisor expansion. [PROVED]
+ 5 | 由 cpj (t) = pj 1pj |t − pj−1 1pj−1 |t ，
+ 6 |
+ 7 |                                                                  X
+ 8 |                                                                  a−1
+ 9 |                                                         −2
+10 |                                   K (t) = (1 − p
+11 |                                       pa                     )         p−k 1pk |t + p−a 1pa |t .                          (9)
+12 |                                                                  k=0
+13 |
+14 | 若 Q 为 q 的 odd part，则
+15 |                                 X 1d|T                                          Y
+16 |                  KQ (T ) =                   wq (d),         wq (d) =                       (1 − p−2 ) ∈ [0, 1].
+17 |                                        d
+18 |                                 d|Q                                             p|Q
+19 |                                                                            vp (d)<vp (Q)
+20 |
+21 |
+22 | 把 d ∤ Q 的 coefficient 视为 0。对固定 odd d，沿 qj = j!，
+23 |                                                         Y
+24 |                                            wqj (d) −→             (1 − p−2 ) = 8/π 2 .
+25 |                                                         p odd
+26 |
+27 | 这只是 fixed‑d convergence；不是对全部 divisors 的 uniform statement。
+~~~~
+
+</details>
+
+实例见 `AC.Small.primitive12`、`AC.Small.prices12`。
+
+## F8 · `AC.Quad.price_odd`
+
+[`A303656lean/LayerParity.lean` L47](A303656lean/LayerParity.lean#L47)
+
+```lean
+theorem price_odd (hq : 2*r ∣ q.val) (hr : ¬2 ∣ r) (hm : r ∣ m) (ho : ¬2 ∣ m) :
+    8/(r:ℝ) ≤ price q m r
+```
+
+```text
+@AC.Quad.price_odd : ∀ {q : ℕ+} {m r : ℕ}, 2 * r ∣ ↑q → ¬2 ∣ r → r ∣ m → ¬2 ∣ m → 8 / ↑r ≤ AC.Quad.price q m r
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L27–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L27-L27)
+
+~~~~text
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+~~~~
+
+[原文 PDF 第 15 页 L29–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。奇 r|m 时，m 奇取一奇一偶两类，m 偶取两奇一类。偶 r 且 2r|m 时三个非全偶类都允许。分别给出 8/r、4/r、12/r，不要求有限核精确等于极限核。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 15 页 L29–51 原文摘录</summary>
+
+~~~~text
+29 | Lemma L5：2‑adic factor. [PROVED]
+30 | K2a 一致收敛到连续有界函数
+31 |                                               
+32 |                                               
+33 |                                               
+34 |                                               
+35 |                                               
+36 |                                                 1,                        v2 (t) = 0,
+37 |                                       κ2 (t) = 2 − 3 · 2−k ,              v2 (t) = k ≥ 1,                               (10)
+38 |                                               
+39 |                                               
+40 |                                               
+41 |                                               2,                         t = 0 in Z2 .
+42 |
+43 | 具体地 1/2 ≤ κ2 ≤ 2，kK2a − κ2 k∞ ≤ 21−a 。这可直接代入 Ramanujan sums 的三种取值；
+44 | tail 在 t = 0 时最大，按 geometric series 求和。连续性在 t 6= 0 来自 valuation 的 local
+45 | constancy，在 0 来自 2 − 3 · 2−k → 2。
+46 | [PROVED] 对 nonzero ordinary integer t，
+47 |                            Y                                                        Y
+48 |                       π2        Kp∞ (t) = 8κ2 (t)σ−1 (todd ),                  π2           (1 − p−2 ) = 8.
+49 |                             p                                                       p odd
+50 |
+51 | 这与 Chamizo 的 main coefficient 完全一致。
+~~~~
+
+</details>
+
+实例见 `AC.Small.prices12`。
+
+## F8 · `AC.Quad.price_first`
+
+[`A303656lean/LayerParity.lean` L61](A303656lean/LayerParity.lean#L61)
+
+```lean
+theorem price_first (hq : 2*r ∣ q.val) (hr : ¬2 ∣ r) (hm : r ∣ m) (he : 2 ∣ m) :
+    4/(r:ℝ) ≤ price q m r
+```
+
+```text
+@AC.Quad.price_first : ∀ {q : ℕ+} {m r : ℕ}, 2 * r ∣ ↑q → ¬2 ∣ r → r ∣ m → 2 ∣ m → 4 / ↑r ≤ AC.Quad.price q m r
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L27–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L27-L27)
+
+~~~~text
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+~~~~
+
+[原文 PDF 第 15 页 L29–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。奇 r|m 时，m 奇取一奇一偶两类，m 偶取两奇一类。偶 r 且 2r|m 时三个非全偶类都允许。分别给出 8/r、4/r、12/r，不要求有限核精确等于极限核。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 15 页 L29–51 原文摘录</summary>
+
+~~~~text
+29 | Lemma L5：2‑adic factor. [PROVED]
+30 | K2a 一致收敛到连续有界函数
+31 |                                               
+32 |                                               
+33 |                                               
+34 |                                               
+35 |                                               
+36 |                                                 1,                        v2 (t) = 0,
+37 |                                       κ2 (t) = 2 − 3 · 2−k ,              v2 (t) = k ≥ 1,                               (10)
+38 |                                               
+39 |                                               
+40 |                                               
+41 |                                               2,                         t = 0 in Z2 .
+42 |
+43 | 具体地 1/2 ≤ κ2 ≤ 2，kK2a − κ2 k∞ ≤ 21−a 。这可直接代入 Ramanujan sums 的三种取值；
+44 | tail 在 t = 0 时最大，按 geometric series 求和。连续性在 t 6= 0 来自 valuation 的 local
+45 | constancy，在 0 来自 2 − 3 · 2−k → 2。
+46 | [PROVED] 对 nonzero ordinary integer t，
+47 |                            Y                                                        Y
+48 |                       π2        Kp∞ (t) = 8κ2 (t)σ−1 (todd ),                  π2           (1 − p−2 ) = 8.
+49 |                             p                                                       p odd
+50 |
+51 | 这与 Chamizo 的 main coefficient 完全一致。
+~~~~
+
+</details>
+
+实例见 `AC.Small.prices12`。
+
+## F8 · `AC.Quad.price_later`
+
+[`A303656lean/LayerParity.lean` L67](A303656lean/LayerParity.lean#L67)
+
+```lean
+theorem price_later (hq : 2*r ∣ q.val) (hr : 2 ∣ r) (hm : 2*r ∣ m) :
+    12/(r:ℝ) ≤ price q m r
+```
+
+```text
+@AC.Quad.price_later : ∀ {q : ℕ+} {m r : ℕ}, 2 * r ∣ ↑q → 2 ∣ r → 2 * r ∣ m → 12 / ↑r ≤ AC.Quad.price q m r
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L27–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L27-L27)
+
+~~~~text
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+~~~~
+
+[原文 PDF 第 15 页 L29–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。奇 r|m 时，m 奇取一奇一偶两类，m 偶取两奇一类。偶 r 且 2r|m 时三个非全偶类都允许。分别给出 8/r、4/r、12/r，不要求有限核精确等于极限核。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 15 页 L29–51 原文摘录</summary>
+
+~~~~text
+29 | Lemma L5：2‑adic factor. [PROVED]
+30 | K2a 一致收敛到连续有界函数
+31 |                                               
+32 |                                               
+33 |                                               
+34 |                                               
+35 |                                               
+36 |                                                 1,                        v2 (t) = 0,
+37 |                                       κ2 (t) = 2 − 3 · 2−k ,              v2 (t) = k ≥ 1,                               (10)
+38 |                                               
+39 |                                               
+40 |                                               
+41 |                                               2,                         t = 0 in Z2 .
+42 |
+43 | 具体地 1/2 ≤ κ2 ≤ 2，kK2a − κ2 k∞ ≤ 21−a 。这可直接代入 Ramanujan sums 的三种取值；
+44 | tail 在 t = 0 时最大，按 geometric series 求和。连续性在 t 6= 0 来自 valuation 的 local
+45 | constancy，在 0 来自 2 − 3 · 2−k → 2。
+46 | [PROVED] 对 nonzero ordinary integer t，
+47 |                            Y                                                        Y
+48 |                       π2        Kp∞ (t) = 8κ2 (t)σ−1 (todd ),                  π2           (1 − p−2 ) = 8.
+49 |                             p                                                       p odd
+50 |
+51 | 这与 Chamizo 的 main coefficient 完全一致。
+~~~~
+
+</details>
+
+实例见 `AC.Small.prices12`。
+
+## F8 · `AC.Corr.even_sum`
+
+[`A303656lean/PriceSum.lean` L21](A303656lean/PriceSum.lean#L21)
+
+```lean
+theorem even_sum (hd : ¬2 ∣ d) {k : ℕ} (hk : 0 < k)
+    (hq : 2^k*d ∣ q.val) (hm : 2^k*d ∣ m) :
+    (16 - 24/(2:ℝ)^k)/d ≤ ∑ j ∈ range k, price q m (2^j*d)
+```
+
+```text
+@AC.Corr.even_sum : ∀ {q : ℕ+} {d m : ℕ},
+  ¬2 ∣ d →
+    ∀ {k : ℕ},
+      0 < k →
+        2 ^ k * d ∣ ↑q → 2 ^ k * d ∣ m → (16 - 24 / 2 ^ k) / ↑d ≤ ∑ j ∈ Finset.range k, AC.Quad.price q m (2 ^ j * d)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L27–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L27-L27)
+
+~~~~text
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+~~~~
+
+[原文 PDF 第 15 页 L14–45（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。对奇 d|m，按 r=2^j d 分层。若 m 偶，取 k=min(a,v₂(m))，累加得到 (16−24/2^k)/d；奇数直接取 8/d。用 v₂ 恢复 j，注入后求和。有限层统一取下界 (8κ₂−24/2^a)/d。此处只需单向下界，常数 24 允许比文中双向收敛估计多损失末层。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 15 页 L14–45 原文摘录</summary>
+
+~~~~text
+14 | 若 Q 为 q 的 odd part，则
+15 |                                 X 1d|T                                          Y
+16 |                  KQ (T ) =                   wq (d),         wq (d) =                       (1 − p−2 ) ∈ [0, 1].
+17 |                                        d
+18 |                                 d|Q                                             p|Q
+19 |                                                                            vp (d)<vp (Q)
+20 |
+21 |
+22 | 把 d ∤ Q 的 coefficient 视为 0。对固定 odd d，沿 qj = j!，
+23 |                                                         Y
+24 |                                            wqj (d) −→             (1 − p−2 ) = 8/π 2 .
+25 |                                                         p odd
+26 |
+27 | 这只是 fixed‑d convergence；不是对全部 divisors 的 uniform statement。
+28 |
+29 | Lemma L5：2‑adic factor. [PROVED]
+30 | K2a 一致收敛到连续有界函数
+31 |                                               
+32 |                                               
+33 |                                               
+34 |                                               
+35 |                                               
+36 |                                                 1,                        v2 (t) = 0,
+37 |                                       κ2 (t) = 2 − 3 · 2−k ,              v2 (t) = k ≥ 1,                               (10)
+38 |                                               
+39 |                                               
+40 |                                               
+41 |                                               2,                         t = 0 in Z2 .
+42 |
+43 | 具体地 1/2 ≤ κ2 ≤ 2，kK2a − κ2 k∞ ≤ 21−a 。这可直接代入 Ramanujan sums 的三种取值；
+44 | tail 在 t = 0 时最大，按 geometric series 求和。连续性在 t 6= 0 来自 valuation 的 local
+45 | constancy，在 0 来自 2 − 3 · 2−k → 2。
+~~~~
+
+</details>
+
+实例见 `AC.Small.diff12`、`AC.Small.compare12`。
+
+## F8 · `AC.Corr.price_sum`
+
+[`A303656lean/PriceSum.lean` L40](A303656lean/PriceSum.lean#L40)
+
+```lean
+theorem price_sum (ha : 0 < a) (hq : 2^a*d ∣ q.val) (hd : d ∈ oddDiv m) :
+    (8*kappa m - 24/(2:ℝ)^a)/d ≤ ∑ j ∈ range a, price q m (2^j*d)
+```
+
+```text
+@AC.Corr.price_sum : ∀ {q : ℕ+} {d m a : ℕ},
+  0 < a →
+    2 ^ a * d ∣ ↑q →
+      d ∈ AC.Corr.oddDiv m →
+        (8 * AC.Corr.kappa m - 24 / 2 ^ a) / ↑d ≤ ∑ j ∈ Finset.range a, AC.Quad.price q m (2 ^ j * d)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L27–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L27-L27)
+
+~~~~text
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+~~~~
+
+[原文 PDF 第 15 页 L14–45（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。对奇 d|m，按 r=2^j d 分层。若 m 偶，取 k=min(a,v₂(m))，累加得到 (16−24/2^k)/d；奇数直接取 8/d。用 v₂ 恢复 j，注入后求和。有限层统一取下界 (8κ₂−24/2^a)/d。此处只需单向下界，常数 24 允许比文中双向收敛估计多损失末层。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 15 页 L14–45 原文摘录</summary>
+
+~~~~text
+14 | 若 Q 为 q 的 odd part，则
+15 |                                 X 1d|T                                          Y
+16 |                  KQ (T ) =                   wq (d),         wq (d) =                       (1 − p−2 ) ∈ [0, 1].
+17 |                                        d
+18 |                                 d|Q                                             p|Q
+19 |                                                                            vp (d)<vp (Q)
+20 |
+21 |
+22 | 把 d ∤ Q 的 coefficient 视为 0。对固定 odd d，沿 qj = j!，
+23 |                                                         Y
+24 |                                            wqj (d) −→             (1 − p−2 ) = 8/π 2 .
+25 |                                                         p odd
+26 |
+27 | 这只是 fixed‑d convergence；不是对全部 divisors 的 uniform statement。
+28 |
+29 | Lemma L5：2‑adic factor. [PROVED]
+30 | K2a 一致收敛到连续有界函数
+31 |                                               
+32 |                                               
+33 |                                               
+34 |                                               
+35 |                                               
+36 |                                                 1,                        v2 (t) = 0,
+37 |                                       κ2 (t) = 2 − 3 · 2−k ,              v2 (t) = k ≥ 1,                               (10)
+38 |                                               
+39 |                                               
+40 |                                               
+41 |                                               2,                         t = 0 in Z2 .
+42 |
+43 | 具体地 1/2 ≤ κ2 ≤ 2，kK2a − κ2 k∞ ≤ 21−a 。这可直接代入 Ramanujan sums 的三种取值；
+44 | tail 在 t = 0 时最大，按 geometric series 求和。连续性在 t 6= 0 来自 valuation 的 local
+45 | constancy，在 0 来自 2 − 3 · 2−k → 2。
+~~~~
+
+</details>
+
+实例见 `AC.Small.diff12`、`AC.Small.compare12`。
+
+## F8 · `AC.Corr.kernel_head`
+
+[`A303656lean/PriceSum.lean` L93](A303656lean/PriceSum.lean#L93)
+
+```lean
+theorem kernel_head {Y : ℕ} (ha : 0 < a)
+    (hq : ∀ d ∈ smallDiv Y m, 2^a*d ∣ q.val)
+    {x y : ZMod q.val} (he : y - x = (m:ZMod q.val)) :
+    (8*kappa m - 24/(2:ℝ)^a) * headMass Y m ≤ π^2 * kernel q x y
+```
+
+```text
+@AC.Corr.kernel_head : ∀ {q : ℕ+} {m a Y : ℕ},
+  0 < a →
+    (∀ d ∈ AC.Corr.smallDiv Y m, 2 ^ a * d ∣ ↑q) →
+      ∀ {x y : ZMod ↑q},
+        y - x = ↑m → (8 * AC.Corr.kappa m - 24 / 2 ^ a) * AC.Corr.headMass Y m ≤ Real.pi ^ 2 * AC.Quad.kernel q x y
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L27–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L27-L27)
+
+~~~~text
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+~~~~
+
+[原文 PDF 第 15 页 L14–45（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。对奇 d|m，按 r=2^j d 分层。若 m 偶，取 k=min(a,v₂(m))，累加得到 (16−24/2^k)/d；奇数直接取 8/d。用 v₂ 恢复 j，注入后求和。有限层统一取下界 (8κ₂−24/2^a)/d。此处只需单向下界，常数 24 允许比文中双向收敛估计多损失末层。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 15 页 L14–45 原文摘录</summary>
+
+~~~~text
+14 | 若 Q 为 q 的 odd part，则
+15 |                                 X 1d|T                                          Y
+16 |                  KQ (T ) =                   wq (d),         wq (d) =                       (1 − p−2 ) ∈ [0, 1].
+17 |                                        d
+18 |                                 d|Q                                             p|Q
+19 |                                                                            vp (d)<vp (Q)
+20 |
+21 |
+22 | 把 d ∤ Q 的 coefficient 视为 0。对固定 odd d，沿 qj = j!，
+23 |                                                         Y
+24 |                                            wqj (d) −→             (1 − p−2 ) = 8/π 2 .
+25 |                                                         p odd
+26 |
+27 | 这只是 fixed‑d convergence；不是对全部 divisors 的 uniform statement。
+28 |
+29 | Lemma L5：2‑adic factor. [PROVED]
+30 | K2a 一致收敛到连续有界函数
+31 |                                               
+32 |                                               
+33 |                                               
+34 |                                               
+35 |                                               
+36 |                                                 1,                        v2 (t) = 0,
+37 |                                       κ2 (t) = 2 − 3 · 2−k ,              v2 (t) = k ≥ 1,                               (10)
+38 |                                               
+39 |                                               
+40 |                                               
+41 |                                               2,                         t = 0 in Z2 .
+42 |
+43 | 具体地 1/2 ≤ κ2 ≤ 2，kK2a − κ2 k∞ ≤ 21−a 。这可直接代入 Ramanujan sums 的三种取值；
+44 | tail 在 t = 0 时最大，按 geometric series 求和。连续性在 t 6= 0 来自 valuation 的 local
+45 | constancy，在 0 来自 2 − 3 · 2−k → 2。
+~~~~
+
+</details>
+
+实例见 `AC.Small.diff12`、`AC.Small.compare12`。
+
+## F8 · `AC.Corr.loss_limit`
+
+[`A303656lean/KernelComparison.lean` L31](A303656lean/KernelComparison.lean#L31)
+
+```lean
+theorem loss_limit (Y : ℕ) : Tendsto (loss Y) atTop (𝓝 0)
+```
+
+```text
+AC.Corr.loss_limit : ∀ (Y : ℕ), Filter.Tendsto (AC.Corr.loss Y) Filter.atTop (nhds 0)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L27–28](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L27-L28)
+
+~~~~text
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+6. β_q first moments 由 fixed-q lattice count 给出，无需 primes-in-progressions theorem。Martingale norm C 与 integer second moment C 相同，混合矩因此产生 exact variance identity。
+~~~~
+
+[原文 PDF 第 15 页 L43–65（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。选定 Y,a 并固定 q=2^a Y!。在整个有序指数对上保留联合律。对 m>0 有 coeff m≤π²Kq +16 tailMass Y m +24(1+log Y)/2^a。此界连同 kernel_box 足以求上极限，反向由混合矩得到，无需将各素数处的期望分解。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 15 页 L43–65 原文摘录</summary>
+
+~~~~text
+43 | 具体地 1/2 ≤ κ2 ≤ 2，kK2a − κ2 k∞ ≤ 21−a 。这可直接代入 Ramanujan sums 的三种取值；
+44 | tail 在 t = 0 时最大，按 geometric series 求和。连续性在 t 6= 0 来自 valuation 的 local
+45 | constancy，在 0 来自 2 − 3 · 2−k → 2。
+46 | [PROVED] 对 nonzero ordinary integer t，
+47 |                            Y                                                        Y
+48 |                       π2        Kp∞ (t) = 8κ2 (t)σ−1 (todd ),                  π2           (1 − p−2 ) = 8.
+49 |                             p                                                       p odd
+50 |
+51 | 这与 Chamizo 的 main coefficient 完全一致。
+52 |
+53 | L6：实际存在的 prime coupling. [PROVED]
+54 | βq 和 Kq 按 CRT 分解，但 µq 通常不按 primes 独立分解。例如
+55 |
+56 |                                              µ20 = 41 (δ6 + δ8 + δ14 + δ12 ),
+57 |
+58 | 因为 large d 时 5d ≡ 5 (mod 20)，而 3c 均匀遍历 {1, 3, 9, 7}。其 mod‑4 和 mod‑5 marginals
+59 | 的 product 有 8 个 support points，actual joint law 只有 4 个。直接由 β4 = (1, 2, 1, 0) 和
+60 | β5 (0) = 9/5、β5 (a) = 4/5 (a 6= 0)，可得
+61 |                                                                  101 2                          207 2
+62 |                            kf4 k22 = π 2 ,       kf5 k22 =           π ,         kf20 k22 =         π .
+63 |                                                                  100                            200
+64 |                 Q                     Q
+65 | 因此不得把 E             p Kp (T ) 改成           p EKp (T )。主证明始终保留完整 µ ⊗ µ。
+~~~~
+
+</details>
+
+实例见 `AC.Small.diff12`、`AC.Small.compare12`。
+
+## F8 · `AC.Corr.compare_coeff`
+
+[`A303656lean/KernelComparison.lean` L45](A303656lean/KernelComparison.lean#L45)
+
+```lean
+theorem compare_coeff {Y a m : ℕ} (hy : 0 < Y) (ha : 0 < a) (hm : 0 < m)
+    {q : ℕ+} (hq : 2^a * Y.factorial ∣ q.val)
+    {x y : ZMod q.val} (he : y - x = (m:ZMod q.val)) :
+    coeff m ≤ π^2 * kernel q x y + 16 * tailMass Y m + loss Y a
+```
+
+```text
+@AC.Corr.compare_coeff : ∀ {Y a m : ℕ},
+  0 < Y →
+    0 < a →
+      0 < m →
+        ∀ {q : ℕ+},
+          2 ^ a * Y.factorial ∣ ↑q →
+            ∀ {x y : ZMod ↑q},
+              y - x = ↑m →
+                AC.Corr.coeff m ≤ Real.pi ^ 2 * AC.Quad.kernel q x y + 16 * AC.Corr.tailMass Y m + AC.Corr.loss Y a
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L27–28](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L27-L28)
+
+~~~~text
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+6. β_q first moments 由 fixed-q lattice count 给出，无需 primes-in-progressions theorem。Martingale norm C 与 integer second moment C 相同，混合矩因此产生 exact variance identity。
+~~~~
+
+[原文 PDF 第 15 页 L43–65（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。选定 Y,a 并固定 q=2^a Y!。在整个有序指数对上保留联合律。对 m>0 有 coeff m≤π²Kq +16 tailMass Y m +24(1+log Y)/2^a。此界连同 kernel_box 足以求上极限，反向由混合矩得到，无需将各素数处的期望分解。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 15 页 L43–65 原文摘录</summary>
+
+~~~~text
+43 | 具体地 1/2 ≤ κ2 ≤ 2，kK2a − κ2 k∞ ≤ 21−a 。这可直接代入 Ramanujan sums 的三种取值；
+44 | tail 在 t = 0 时最大，按 geometric series 求和。连续性在 t 6= 0 来自 valuation 的 local
+45 | constancy，在 0 来自 2 − 3 · 2−k → 2。
+46 | [PROVED] 对 nonzero ordinary integer t，
+47 |                            Y                                                        Y
+48 |                       π2        Kp∞ (t) = 8κ2 (t)σ−1 (todd ),                  π2           (1 − p−2 ) = 8.
+49 |                             p                                                       p odd
+50 |
+51 | 这与 Chamizo 的 main coefficient 完全一致。
+52 |
+53 | L6：实际存在的 prime coupling. [PROVED]
+54 | βq 和 Kq 按 CRT 分解，但 µq 通常不按 primes 独立分解。例如
+55 |
+56 |                                              µ20 = 41 (δ6 + δ8 + δ14 + δ12 ),
+57 |
+58 | 因为 large d 时 5d ≡ 5 (mod 20)，而 3c 均匀遍历 {1, 3, 9, 7}。其 mod‑4 和 mod‑5 marginals
+59 | 的 product 有 8 个 support points，actual joint law 只有 4 个。直接由 β4 = (1, 2, 1, 0) 和
+60 | β5 (0) = 9/5、β5 (a) = 4/5 (a 6= 0)，可得
+61 |                                                                  101 2                          207 2
+62 |                            kf4 k22 = π 2 ,       kf5 k22 =           π ,         kf20 k22 =         π .
+63 |                                                                  100                            200
+64 |                 Q                     Q
+65 | 因此不得把 E             p Kp (T ) 改成           p EKp (T )。主证明始终保留完整 µ ⊗ µ。
+~~~~
+
+</details>
+
+实例见 `AC.Small.diff12`、`AC.Small.compare12`。
+
+## F8 · `AC.Corr.compare_gap`
+
+[`A303656lean/KernelComparison.lean` L60](A303656lean/KernelComparison.lean#L60)
+
+```lean
+theorem compare_gap {Y a : ℕ} (hy : 0 < Y) (ha : 0 < a)
+    (z : Index × Index) (hne : shift z.1 ≠ shift z.2) :
+    coeff (gap z) ≤ finiteMain (modulus Y a) z + 16 * tailMass Y (gap z) + loss Y a
+```
+
+```text
+@AC.Corr.compare_gap : ∀ {Y a : ℕ},
+  0 < Y →
+    0 < a →
+      ∀ (z : AC.Corr.Index × AC.Corr.Index),
+        AC.Limit.shift z.1 ≠ AC.Limit.shift z.2 →
+          AC.Corr.coeff (AC.Corr.gap z) ≤
+            AC.Corr.finiteMain (AC.Corr.modulus Y a) z + 16 * AC.Corr.tailMass Y (AC.Corr.gap z) + AC.Corr.loss Y a
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L27–28](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L27-L28)
+
+~~~~text
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+6. β_q first moments 由 fixed-q lattice count 给出，无需 primes-in-progressions theorem。Martingale norm C 与 integer second moment C 相同，混合矩因此产生 exact variance identity。
+~~~~
+
+[原文 PDF 第 15 页 L43–65（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。选定 Y,a 并固定 q=2^a Y!。在整个有序指数对上保留联合律。对 m>0 有 coeff m≤π²Kq +16 tailMass Y m +24(1+log Y)/2^a。此界连同 kernel_box 足以求上极限，反向由混合矩得到，无需将各素数处的期望分解。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 15 页 L43–65 原文摘录</summary>
+
+~~~~text
+43 | 具体地 1/2 ≤ κ2 ≤ 2，kK2a − κ2 k∞ ≤ 21−a 。这可直接代入 Ramanujan sums 的三种取值；
+44 | tail 在 t = 0 时最大，按 geometric series 求和。连续性在 t 6= 0 来自 valuation 的 local
+45 | constancy，在 0 来自 2 − 3 · 2−k → 2。
+46 | [PROVED] 对 nonzero ordinary integer t，
+47 |                            Y                                                        Y
+48 |                       π2        Kp∞ (t) = 8κ2 (t)σ−1 (todd ),                  π2           (1 − p−2 ) = 8.
+49 |                             p                                                       p odd
+50 |
+51 | 这与 Chamizo 的 main coefficient 完全一致。
+52 |
+53 | L6：实际存在的 prime coupling. [PROVED]
+54 | βq 和 Kq 按 CRT 分解，但 µq 通常不按 primes 独立分解。例如
+55 |
+56 |                                              µ20 = 41 (δ6 + δ8 + δ14 + δ12 ),
+57 |
+58 | 因为 large d 时 5d ≡ 5 (mod 20)，而 3c 均匀遍历 {1, 3, 9, 7}。其 mod‑4 和 mod‑5 marginals
+59 | 的 product 有 8 个 support points，actual joint law 只有 4 个。直接由 β4 = (1, 2, 1, 0) 和
+60 | β5 (0) = 9/5、β5 (a) = 4/5 (a 6= 0)，可得
+61 |                                                                  101 2                          207 2
+62 |                            kf4 k22 = π 2 ,       kf5 k22 =           π ,         kf20 k22 =         π .
+63 |                                                                  100                            200
+64 |                 Q                     Q
+65 | 因此不得把 E             p Kp (T ) 改成           p EKp (T )。主证明始终保留完整 µ ⊗ µ。
+~~~~
+
+</details>
+
+实例见 `AC.Small.diff12`、`AC.Small.compare12`。
+
+## F8 · `AC.Corr.finiteMain_limit`
+
+[`A303656lean/KernelComparison.lean` L41](A303656lean/KernelComparison.lean#L41)
+
+```lean
+theorem finiteMain_limit (q : ℕ+) :
+    Tendsto (fun X => mean (pairBox X) (finiteMain q)) atTop (𝓝 (second q))
+```
+
+```text
+AC.Corr.finiteMain_limit : ∀ (q : ℕ+),
+  Filter.Tendsto (fun X => AC.Window.mean (AC.Corr.pairBox X) (AC.Corr.finiteMain q)) Filter.atTop
+    (nhds (AC.Limit.second q))
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L27–28](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L27-L28)
+
+~~~~text
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+6. β_q first moments 由 fixed-q lattice count 给出，无需 primes-in-progressions theorem。Martingale norm C 与 integer second moment C 相同，混合矩因此产生 exact variance identity。
+~~~~
+
+[原文 PDF 第 15 页 L43–65（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=15)。选定 Y,a 并固定 q=2^a Y!。在整个有序指数对上保留联合律。对 m>0 有 coeff m≤π²Kq +16 tailMass Y m +24(1+log Y)/2^a。此界连同 kernel_box 足以求上极限，反向由混合矩得到，无需将各素数处的期望分解。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 15 页 L43–65 原文摘录</summary>
+
+~~~~text
+43 | 具体地 1/2 ≤ κ2 ≤ 2，kK2a − κ2 k∞ ≤ 21−a 。这可直接代入 Ramanujan sums 的三种取值；
+44 | tail 在 t = 0 时最大，按 geometric series 求和。连续性在 t 6= 0 来自 valuation 的 local
+45 | constancy，在 0 来自 2 − 3 · 2−k → 2。
+46 | [PROVED] 对 nonzero ordinary integer t，
+47 |                            Y                                                        Y
+48 |                       π2        Kp∞ (t) = 8κ2 (t)σ−1 (todd ),                  π2           (1 − p−2 ) = 8.
+49 |                             p                                                       p odd
+50 |
+51 | 这与 Chamizo 的 main coefficient 完全一致。
+52 |
+53 | L6：实际存在的 prime coupling. [PROVED]
+54 | βq 和 Kq 按 CRT 分解，但 µq 通常不按 primes 独立分解。例如
+55 |
+56 |                                              µ20 = 41 (δ6 + δ8 + δ14 + δ12 ),
+57 |
+58 | 因为 large d 时 5d ≡ 5 (mod 20)，而 3c 均匀遍历 {1, 3, 9, 7}。其 mod‑4 和 mod‑5 marginals
+59 | 的 product 有 8 个 support points，actual joint law 只有 4 个。直接由 β4 = (1, 2, 1, 0) 和
+60 | β5 (0) = 9/5、β5 (a) = 4/5 (a 6= 0)，可得
+61 |                                                                  101 2                          207 2
+62 |                            kf4 k22 = π 2 ,       kf5 k22 =           π ,         kf20 k22 =         π .
+63 |                                                                  100                            200
+64 |                 Q                     Q
+65 | 因此不得把 E             p Kp (T ) 改成           p EKp (T )。主证明始终保留完整 µ ⊗ µ。
+~~~~
+
+</details>
+
+实例见 `AC.Small.diff12`、`AC.Small.compare12`。
+
+## F8 · `AC.Corr.main_bound`
+
+[`A303656lean/MainAverage.lean` L34](A303656lean/MainAverage.lean#L34)
+
+```lean
+theorem main_bound {Y a X : ℕ} (hy : 0 < Y) (ha : 0 < a) (hw : 0 < width 5 X) :
+    mainAvg X ≤ mean (pairBox X) (finiteMain (modulus Y a)) +
+      16 * mean (pairBox X) (fun z => tailMass Y (gap z)) + loss Y a
+```
+
+```text
+@AC.Corr.main_bound : ∀ {Y a X : ℕ},
+  0 < Y →
+    0 < a →
+      0 < AC.Window.width 5 X →
+        AC.Corr.mainAvg X ≤
+          (AC.Window.mean (AC.Corr.pairBox X) (AC.Corr.finiteMain (AC.Corr.modulus Y a)) +
+              16 * AC.Window.mean (AC.Corr.pairBox X) fun z => AC.Corr.tailMass Y (AC.Corr.gap z)) +
+            AC.Corr.loss Y a
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L26–28](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L26-L28)
+
+~~~~text
+4. Empirical congruence error 1/L5 的 tail 处理保持合法顺序：固定 Y,δ，X→∞，再δ↓0，再Y→∞。没有把随δ增长的 divisor bound 常数视为uniform。
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+6. β_q first moments 由 fixed-q lattice count 给出，无需 primes-in-progressions theorem。Martingale norm C 与 integer second moment C 相同，混合矩因此产生 exact variance identity。
+~~~~
+
+[原文 PDF 第 17 页 L50–67（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17) 和 [原文 PDF 第 18 页 L4–24（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)。对零差显式置 coeff 0=0，先选 Y 使经验尾足够小，再选 a 使 loss 足够小，固定模数后让 X→∞。有限投影的二阶矩均不超过 C。此上界无条件。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 17 页 L50–67 原文摘录</summary>
+
+~~~~text
+50 | 对 unequal shifts 使用 Chamizo，normalized sum of errors 为 Oε (X −25/96+ε ) = o(1)，其
+51 | 中固定取 0 < ε < 25/96。因此
+52 |                                        8 X
+53 |                       kZB,X k22,X =     2  κ2 (t)σ−1 (todd ) + o(1).                          (14)
+54 |                                       NX
+55 |                                            t̸=0
+56 |
+57 |
+58 | 要把右边送到(11)，先截 divisor sum 到 fixed Y ，并用 K2a 逼近 κ2 。此时 integrand 是 mod‑
+59 | ulus
+60 |                         2a lcm{d ≤ Y : d odd}
+61 |
+62 | 上的 bounded periodic function，故由 fixed‑modulus shift‑law convergence，其 empir‑
+63 | ical expectation 收敛到 µ ⊗ µ expectation。删除 t = 0 pairs 在这个 fixed truncation 上仅改
+64 |         −1
+65 | 变 OY (NX   )。不能把 infinite divisor sum 先代入 t = 0。
+66 | Divisor tails 由(5)控制；2‑adic replacement 的 error 至多 O(2−a ) 乘上 uniformly bounded
+67 | 的 mean divisor sum。后者由同一个 tail bound 加 finite head 得到。Limiting measure 上
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 18 页 L4–24 原文摘录</summary>
+
+~~~~text
+ 4 | 由(6)作 dominated convergence。于是先固定 Y, a, δ 令 X → ∞，再去掉 δ、divisor cutoff
+ 5 | 和 2‑adic cutoff，可得
+ 6 |                              kZB,X k22,X −→ C.                    (15)
+ 7 | 一种明确的同步顺序是令 a = dlog2 (Y + 2)e，固定 Y, δ 后 X → ∞，再 δ ↓ 0，最后 Y → ∞。没
+ 8 | 有交换 X 与 modulus 的两个 limits。
+ 9 | Step 2: finite local norms converge to the same C. 有限群上的 convolution identity 给出
+10 |
+11 |                               kfq k22 = π 2 Eµ⊗µ Kq (S − S ′ ).                                  (16)
+12 |
+13 | 由 positive expansion，
+14 |
+15 |                          0 ≤ Kq (T ) ≤ 2V (T ),               EV (T ) < ∞.
+16 |
+17 | 对 ν‑a.e. T ，其中 ν 是 S − S ′ 的 law，V (T ) 有限。对每个 fixed divisor 的 coefficient con‑
+18 | vergence，再以 V (T ) 控制 series tail，得到
+19 |                                                      8
+20 |                                   Kj! (T ) −→           κ2 (T )V (T ).
+21 |                                                      π2
+22 | Dominated convergence 因而给出
+23 |                                            kfj! k22 −→ C.                                        (17)
+24 | 这里不假设 Kpa (T ) 随 a pointwise monotone；实际并非总是如此。
+~~~~
+
+</details>
+
+实例见 `AC.Small.finite64`、`AC.Small.mean64`。
+
+## F8 · `AC.Corr.second_le_C`
+
+[`A303656lean/MainAverage.lean` L40](A303656lean/MainAverage.lean#L40)
+
+```lean
+theorem second_le_C (q : ℕ+) : second q ≤ C
+```
+
+```text
+AC.Corr.second_le_C : ∀ (q : ℕ+), AC.Limit.second q ≤ AC.Limit.C
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L26–28](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L26-L28)
+
+~~~~text
+4. Empirical congruence error 1/L5 的 tail 处理保持合法顺序：固定 Y,δ，X→∞，再δ↓0，再Y→∞。没有把随δ增长的 divisor bound 常数视为uniform。
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+6. β_q first moments 由 fixed-q lattice count 给出，无需 primes-in-progressions theorem。Martingale norm C 与 integer second moment C 相同，混合矩因此产生 exact variance identity。
+~~~~
+
+[原文 PDF 第 17 页 L50–67（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17) 和 [原文 PDF 第 18 页 L4–24（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)。对零差显式置 coeff 0=0，先选 Y 使经验尾足够小，再选 a 使 loss 足够小，固定模数后让 X→∞。有限投影的二阶矩均不超过 C。此上界无条件。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 17 页 L50–67 原文摘录</summary>
+
+~~~~text
+50 | 对 unequal shifts 使用 Chamizo，normalized sum of errors 为 Oε (X −25/96+ε ) = o(1)，其
+51 | 中固定取 0 < ε < 25/96。因此
+52 |                                        8 X
+53 |                       kZB,X k22,X =     2  κ2 (t)σ−1 (todd ) + o(1).                          (14)
+54 |                                       NX
+55 |                                            t̸=0
+56 |
+57 |
+58 | 要把右边送到(11)，先截 divisor sum 到 fixed Y ，并用 K2a 逼近 κ2 。此时 integrand 是 mod‑
+59 | ulus
+60 |                         2a lcm{d ≤ Y : d odd}
+61 |
+62 | 上的 bounded periodic function，故由 fixed‑modulus shift‑law convergence，其 empir‑
+63 | ical expectation 收敛到 µ ⊗ µ expectation。删除 t = 0 pairs 在这个 fixed truncation 上仅改
+64 |         −1
+65 | 变 OY (NX   )。不能把 infinite divisor sum 先代入 t = 0。
+66 | Divisor tails 由(5)控制；2‑adic replacement 的 error 至多 O(2−a ) 乘上 uniformly bounded
+67 | 的 mean divisor sum。后者由同一个 tail bound 加 finite head 得到。Limiting measure 上
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 18 页 L4–24 原文摘录</summary>
+
+~~~~text
+ 4 | 由(6)作 dominated convergence。于是先固定 Y, a, δ 令 X → ∞，再去掉 δ、divisor cutoff
+ 5 | 和 2‑adic cutoff，可得
+ 6 |                              kZB,X k22,X −→ C.                    (15)
+ 7 | 一种明确的同步顺序是令 a = dlog2 (Y + 2)e，固定 Y, δ 后 X → ∞，再 δ ↓ 0，最后 Y → ∞。没
+ 8 | 有交换 X 与 modulus 的两个 limits。
+ 9 | Step 2: finite local norms converge to the same C. 有限群上的 convolution identity 给出
+10 |
+11 |                               kfq k22 = π 2 Eµ⊗µ Kq (S − S ′ ).                                  (16)
+12 |
+13 | 由 positive expansion，
+14 |
+15 |                          0 ≤ Kq (T ) ≤ 2V (T ),               EV (T ) < ∞.
+16 |
+17 | 对 ν‑a.e. T ，其中 ν 是 S − S ′ 的 law，V (T ) 有限。对每个 fixed divisor 的 coefficient con‑
+18 | vergence，再以 V (T ) 控制 series tail，得到
+19 |                                                      8
+20 |                                   Kj! (T ) −→           κ2 (T )V (T ).
+21 |                                                      π2
+22 | Dominated convergence 因而给出
+23 |                                            kfj! k22 −→ C.                                        (17)
+24 | 这里不假设 Kpa (T ) 随 a pointwise monotone；实际并非总是如此。
+~~~~
+
+</details>
+
+实例见 `AC.Small.finite64`、`AC.Small.mean64`。
+
+## F8 · `AC.Corr.main_upper`
+
+[`A303656lean/MainAverage.lean` L45](A303656lean/MainAverage.lean#L45)
+
+```lean
+theorem main_upper {b : ℝ} (hb : C < b) : ∀ᶠ X in atTop, mainAvg X < b
+```
+
+```text
+@AC.Corr.main_upper : ∀ {b : ℝ}, AC.Limit.C < b → ∀ᶠ (X : ℕ) in Filter.atTop, AC.Corr.mainAvg X < b
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L26–28](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L26-L28)
+
+~~~~text
+4. Empirical congruence error 1/L5 的 tail 处理保持合法顺序：固定 Y,δ，X→∞，再δ↓0，再Y→∞。没有把随δ增长的 divisor bound 常数视为uniform。
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+6. β_q first moments 由 fixed-q lattice count 给出，无需 primes-in-progressions theorem。Martingale norm C 与 integer second moment C 相同，混合矩因此产生 exact variance identity。
+~~~~
+
+[原文 PDF 第 17 页 L50–67（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17) 和 [原文 PDF 第 18 页 L4–24（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18)。对零差显式置 coeff 0=0，先选 Y 使经验尾足够小，再选 a 使 loss 足够小，固定模数后让 X→∞。有限投影的二阶矩均不超过 C。此上界无条件。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 17 页 L50–67 原文摘录</summary>
+
+~~~~text
+50 | 对 unequal shifts 使用 Chamizo，normalized sum of errors 为 Oε (X −25/96+ε ) = o(1)，其
+51 | 中固定取 0 < ε < 25/96。因此
+52 |                                        8 X
+53 |                       kZB,X k22,X =     2  κ2 (t)σ−1 (todd ) + o(1).                          (14)
+54 |                                       NX
+55 |                                            t̸=0
+56 |
+57 |
+58 | 要把右边送到(11)，先截 divisor sum 到 fixed Y ，并用 K2a 逼近 κ2 。此时 integrand 是 mod‑
+59 | ulus
+60 |                         2a lcm{d ≤ Y : d odd}
+61 |
+62 | 上的 bounded periodic function，故由 fixed‑modulus shift‑law convergence，其 empir‑
+63 | ical expectation 收敛到 µ ⊗ µ expectation。删除 t = 0 pairs 在这个 fixed truncation 上仅改
+64 |         −1
+65 | 变 OY (NX   )。不能把 infinite divisor sum 先代入 t = 0。
+66 | Divisor tails 由(5)控制；2‑adic replacement 的 error 至多 O(2−a ) 乘上 uniformly bounded
+67 | 的 mean divisor sum。后者由同一个 tail bound 加 finite head 得到。Limiting measure 上
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 18 页 L4–24 原文摘录</summary>
+
+~~~~text
+ 4 | 由(6)作 dominated convergence。于是先固定 Y, a, δ 令 X → ∞，再去掉 δ、divisor cutoff
+ 5 | 和 2‑adic cutoff，可得
+ 6 |                              kZB,X k22,X −→ C.                    (15)
+ 7 | 一种明确的同步顺序是令 a = dlog2 (Y + 2)e，固定 Y, δ 后 X → ∞，再 δ ↓ 0，最后 Y → ∞。没
+ 8 | 有交换 X 与 modulus 的两个 limits。
+ 9 | Step 2: finite local norms converge to the same C. 有限群上的 convolution identity 给出
+10 |
+11 |                               kfq k22 = π 2 Eµ⊗µ Kq (S − S ′ ).                                  (16)
+12 |
+13 | 由 positive expansion，
+14 |
+15 |                          0 ≤ Kq (T ) ≤ 2V (T ),               EV (T ) < ∞.
+16 |
+17 | 对 ν‑a.e. T ，其中 ν 是 S − S ′ 的 law，V (T ) 有限。对每个 fixed divisor 的 coefficient con‑
+18 | vergence，再以 V (T ) 控制 series tail，得到
+19 |                                                      8
+20 |                                   Kj! (T ) −→           κ2 (T )V (T ).
+21 |                                                      π2
+22 | Dominated convergence 因而给出
+23 |                                            kfj! k22 −→ C.                                        (17)
+24 | 这里不假设 Kpa (T ) 随 a pointwise monotone；实际并非总是如此。
+~~~~
+
+</details>
+
+实例见 `AC.Small.finite64`、`AC.Small.mean64`。
+
+## F8 · `AC.Corr.avg_error`
+
+[`A303656lean/BoxMoment.lean` L18](A303656lean/BoxMoment.lean#L18)
+
+```lean
+theorem avg_error {X : ℕ} (hw : 0 < width 5 X) {R : ℝ} (hr : 0 ≤ R)
+    (h : ∀ z ∈ unequal X, |value X z - scale X * coeff (gap z)| ≤ R) :
+    |moment X (box X) - scale X * mainAvg X| ≤ tieMass X + R
+```
+
+```text
+@AC.Corr.avg_error : ∀ {X : ℕ},
+  0 < AC.Window.width 5 X →
+    ∀ {R : ℝ},
+      0 ≤ R →
+        (∀ z ∈ AC.Corr.unequal X, |AC.Corr.value X z - AC.Corr.scale X * AC.Corr.coeff (AC.Corr.gap z)| ≤ R) →
+          |AC.Corr.moment X (AC.Window.box X) - AC.Corr.scale X * AC.Corr.mainAvg X| ≤ AC.Corr.tieMass X + R
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L23–24](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L23-L24)
+
+~~~~text
+1. Chamizo 原始来源：https://link.springer.com/article/10.1007/s00009-021-01959-3，Theorem 1.1。精确 main term 为 8κ2(h)σ_{−1}(odd h)，κ2(h)=1 for odd h，κ2(h)=2−3·2^{-v2(h)} for even h。代 θ=7/64，在 1≤h≤x 得 uniform error Oε(x^{71/96+ε})。V 的两个 dyadic endpoints 均为 Θ(X)，且显式满足 h≤lower endpoint，故引用范围合法。
+2. Numerical collisions：3^c(3^u−1)=5^d(5^v−1) 决定 c=v3(5^v−1)、d=v5(3^u−1)。故 L3×L5 rectangle 的 ordered collision count <3M。Diagonal weighted contribution O(log X/M)=o(1)。
+~~~~
+
+[原文 PDF 第 17 页 L35–55（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)。把闭窗口长度修正 scale=(X+1)/X 保留在主项上。全部不等平移平均误差由 rem 控制，等平移用 tieMass。前者只用 uniform A，它在 Corr.specialize 中从 Chamizo2022 推出。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 17 页 L35–55 原文摘录</summary>
+
+~~~~text
+35 | Proof, Step 1: empirical second moment. 先在 inner rectangle 上定义
+36 |
+37 |                                        1      X
+38 |                         ZB,X (n) =                    r2 (n − s(c, d)).
+39 |                                       NX
+40 |                                            (c,d)∈BX
+41 |
+42 |
+43 | 展开其 second moment。第2节的 collision‑energy bound 及 diagonal estimate 给出所有
+44 | equal numerical shifts 的 contribution 为
+45 |                                    \x12       \x13
+46 |                                      log X
+47 |                                  O           = o(1).
+48 |                                       NX
+49 |
+50 | 对 unequal shifts 使用 Chamizo，normalized sum of errors 为 Oε (X −25/96+ε ) = o(1)，其
+51 | 中固定取 0 < ε < 25/96。因此
+52 |                                        8 X
+53 |                       kZB,X k22,X =     2  κ2 (t)σ−1 (todd ) + o(1).                          (14)
+54 |                                       NX
+55 |                                            t̸=0
+~~~~
+
+</details>
+
+实例见 `AC.Small.avg64`、`AC.Small.mean64`、`AC.Small.corr64_off`。
+
+## F8 · `AC.Corr.moment_error`
+
+[`A303656lean/BoxMoment.lean` L43](A303656lean/BoxMoment.lean#L43)
+
+```lean
+theorem moment_error {A : ℝ} (ha : 0 < A) (hu : uniform A) {X : ℕ} (hw : 0 < width 5 X) :
+    |moment X (box X) - scale X * mainAvg X| ≤ tieMass X + rem A X
+```
+
+```text
+@AC.Corr.moment_error : ∀ {A : ℝ},
+  0 < A →
+    AC.Corr.uniform A →
+      ∀ {X : ℕ},
+        0 < AC.Window.width 5 X →
+          |AC.Corr.moment X (AC.Window.box X) - AC.Corr.scale X * AC.Corr.mainAvg X| ≤
+            AC.Corr.tieMass X + AC.Corr.rem A X
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L23–24](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L23-L24)
+
+~~~~text
+1. Chamizo 原始来源：https://link.springer.com/article/10.1007/s00009-021-01959-3，Theorem 1.1。精确 main term 为 8κ2(h)σ_{−1}(odd h)，κ2(h)=1 for odd h，κ2(h)=2−3·2^{-v2(h)} for even h。代 θ=7/64，在 1≤h≤x 得 uniform error Oε(x^{71/96+ε})。V 的两个 dyadic endpoints 均为 Θ(X)，且显式满足 h≤lower endpoint，故引用范围合法。
+2. Numerical collisions：3^c(3^u−1)=5^d(5^v−1) 决定 c=v3(5^v−1)、d=v5(3^u−1)。故 L3×L5 rectangle 的 ordered collision count <3M。Diagonal weighted contribution O(log X/M)=o(1)。
+~~~~
+
+[原文 PDF 第 17 页 L35–55（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)。把闭窗口长度修正 scale=(X+1)/X 保留在主项上。全部不等平移平均误差由 rem 控制，等平移用 tieMass。前者只用 uniform A，它在 Corr.specialize 中从 Chamizo2022 推出。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 17 页 L35–55 原文摘录</summary>
+
+~~~~text
+35 | Proof, Step 1: empirical second moment. 先在 inner rectangle 上定义
+36 |
+37 |                                        1      X
+38 |                         ZB,X (n) =                    r2 (n − s(c, d)).
+39 |                                       NX
+40 |                                            (c,d)∈BX
+41 |
+42 |
+43 | 展开其 second moment。第2节的 collision‑energy bound 及 diagonal estimate 给出所有
+44 | equal numerical shifts 的 contribution 为
+45 |                                    \x12       \x13
+46 |                                      log X
+47 |                                  O           = o(1).
+48 |                                       NX
+49 |
+50 | 对 unequal shifts 使用 Chamizo，normalized sum of errors 为 Oε (X −25/96+ε ) = o(1)，其
+51 | 中固定取 0 < ε < 25/96。因此
+52 |                                        8 X
+53 |                       kZB,X k22,X =     2  κ2 (t)σ−1 (todd ) + o(1).                          (14)
+54 |                                       NX
+55 |                                            t̸=0
+~~~~
+
+</details>
+
+实例见 `AC.Small.avg64`、`AC.Small.mean64`、`AC.Small.corr64_off`。
+
+## F8 · `AC.Corr.box_upper`
+
+[`A303656lean/BoxMoment.lean` L52](A303656lean/BoxMoment.lean#L52)
+
+```lean
+theorem box_upper {A : ℝ} (ha : 0 < A) (hu : uniform A) {b : ℝ} (hb : C < b) :
+    ∀ᶠ X in atTop, moment X (box X) < b
+```
+
+```text
+@AC.Corr.box_upper : ∀ {A : ℝ},
+  0 < A →
+    AC.Corr.uniform A → ∀ {b : ℝ}, AC.Limit.C < b → ∀ᶠ (X : ℕ) in Filter.atTop, AC.Corr.moment X (AC.Window.box X) < b
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L23–24](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L23-L24)
+
+~~~~text
+1. Chamizo 原始来源：https://link.springer.com/article/10.1007/s00009-021-01959-3，Theorem 1.1。精确 main term 为 8κ2(h)σ_{−1}(odd h)，κ2(h)=1 for odd h，κ2(h)=2−3·2^{-v2(h)} for even h。代 θ=7/64，在 1≤h≤x 得 uniform error Oε(x^{71/96+ε})。V 的两个 dyadic endpoints 均为 Θ(X)，且显式满足 h≤lower endpoint，故引用范围合法。
+2. Numerical collisions：3^c(3^u−1)=5^d(5^v−1) 决定 c=v3(5^v−1)、d=v5(3^u−1)。故 L3×L5 rectangle 的 ordered collision count <3M。Diagonal weighted contribution O(log X/M)=o(1)。
+~~~~
+
+[原文 PDF 第 17 页 L35–55（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)。把闭窗口长度修正 scale=(X+1)/X 保留在主项上。全部不等平移平均误差由 rem 控制，等平移用 tieMass。前者只用 uniform A，它在 Corr.specialize 中从 Chamizo2022 推出。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 17 页 L35–55 原文摘录</summary>
+
+~~~~text
+35 | Proof, Step 1: empirical second moment. 先在 inner rectangle 上定义
+36 |
+37 |                                        1      X
+38 |                         ZB,X (n) =                    r2 (n − s(c, d)).
+39 |                                       NX
+40 |                                            (c,d)∈BX
+41 |
+42 |
+43 | 展开其 second moment。第2节的 collision‑energy bound 及 diagonal estimate 给出所有
+44 | equal numerical shifts 的 contribution 为
+45 |                                    \x12       \x13
+46 |                                      log X
+47 |                                  O           = o(1).
+48 |                                       NX
+49 |
+50 | 对 unequal shifts 使用 Chamizo，normalized sum of errors 为 Oε (X −25/96+ε ) = o(1)，其
+51 | 中固定取 0 < ε < 25/96。因此
+52 |                                        8 X
+53 |                       kZB,X k22,X =     2  κ2 (t)σ−1 (todd ) + o(1).                          (14)
+54 |                                       NX
+55 |                                            t̸=0
+~~~~
+
+</details>
+
+实例见 `AC.Small.avg64`、`AC.Small.mean64`、`AC.Small.corr64_off`。
+
+## F8 · `AC.Corr.weighted_bound`
+
+[`A303656lean/WindowSecond.lean` L21](A303656lean/WindowSecond.lean#L21)
+
+```lean
+theorem weighted_bound {X : ℕ} (hw : 0 < width 5 X) {t : ℝ} (ht : 0 < t) :
+    empirical (fun n => (W n)^2) X ≤
+      (1+1/t) * moment X (box X) + (1+t) * moment X (strip X)
+```
+
+```text
+@AC.Corr.weighted_bound : ∀ {X : ℕ},
+  0 < AC.Window.width 5 X →
+    ∀ {t : ℝ},
+      0 < t →
+        AC.Limit.empirical (fun n => AC.Limit.W n ^ 2) X ≤
+          (1 + 1 / t) * AC.Corr.moment X (AC.Window.box X) + (1 + t) * AC.Corr.moment X (AC.Window.strip X)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L29-L29)
+
+~~~~text
+7. Curved domain 与 full D(n) 只有 O(log X) 条额外指数对。每条 shifted r2 的 normalized L² norm O(sqrt(log X))，除以 M≈log²X，Minkowski 给出 O((log X)^−1/2)。这实际控制了weight，不只比较unweighted symmetric difference。
+~~~~
+
+[原文 PDF 第 19 页 L23–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。逐点使用 W 的实际分母、W 非负与两块之和上界。平方时以 t=√L₅ 分配交叉项，边界项 ≤1296D(1+√L₅)/L₅。故任意 b>C 都是充分大窗口的严格上界。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 19 页 L23–59 原文摘录</summary>
+
+~~~~text
+23 | 4.4   Curved domain 与完整 domain 的 weighted transfer
+24 |
+25 | Step 5: weighted domain transfer. 写 h = |HX |、b = h − NX = O(log X)，ge (n) = r2 (n −
+26 | s(e))。由 diagonal bound，每个 s(e) ≤ 2X 都满足
+27 |                                            q
+28 |                                  kge k2,X
+29 |  log X.
+30 |
+31 | 因此 Minkowski 给出
+32 |                                       b
+33 |                    kZX − ZB,X k2,X ≤ 2 max kge k2,X
+34 |  (log X)−1/2 → 0.
+35 |                                       h e
+36 | Rectangle norms 已有界，所以 second moments 和 mixed moments 一并转移，证明 The‑
+37 | orem A。仅说 symmetric difference 占比趋零是不充分的；这里已经实际控制 weights。
+38 | □
+39 |
+40 | Theorem A+ ：single full‑domain sequence. [PROVED]
+41 | 定义
+42 |                                  1         X
+43 |                      W (n) =                         r2 (n − 3c − 5d ),       n > 1.                 (20)
+44 |                                |D(n)|
+45 |                                         (c,d)∈D(n)
+46 |
+47 | 则 W (n) = 0 ⇐⇒ R(n) = 0，且一致于 n ∈ IX 的 domain‑size comparison 与 Minkowski
+48 | 给出
+49 |                         kW − ZX k2,X
+50 |  (log X)−1/2 .                (21)
+51 |
+52 | 具体地，令 B = |D(2X) \ HX |，由 nonnegativity，
+53 |
+54 |                                           B               1               X
+55 |                    |W (n) − ZX (n)| ≤          ZX (n) +                         ge (n).
+56 |                                          |HX |          |HX |
+57 |                                                                   e∈D(2X)\HX
+58 |                                         p
+59 | 第一项的 L2 norm 为 O(1/ log X)；第二项为 O(1/     log X)。因此(12)、(13) 对 W 同样成立。
+~~~~
+
+</details>
+
+实例见 `AC.Small.avg64`、`AC.Small.strip64`。
+
+## F8 · `AC.Corr.W_upper`
+
+[`A303656lean/WindowSecond.lean` L29](A303656lean/WindowSecond.lean#L29)
+
+```lean
+theorem W_upper {A : ℝ} (ha : 0 < A) (hu : uniform A) {b : ℝ} (hb : C < b) :
+    ∀ᶠ X in atTop, empirical (fun n => (W n)^2) X < b
+```
+
+```text
+@AC.Corr.W_upper : ∀ {A : ℝ},
+  0 < A →
+    AC.Corr.uniform A →
+      ∀ {b : ℝ}, AC.Limit.C < b → ∀ᶠ (X : ℕ) in Filter.atTop, AC.Limit.empirical (fun n => AC.Limit.W n ^ 2) X < b
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L29-L29)
+
+~~~~text
+7. Curved domain 与 full D(n) 只有 O(log X) 条额外指数对。每条 shifted r2 的 normalized L² norm O(sqrt(log X))，除以 M≈log²X，Minkowski 给出 O((log X)^−1/2)。这实际控制了weight，不只比较unweighted symmetric difference。
+~~~~
+
+[原文 PDF 第 19 页 L23–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。逐点使用 W 的实际分母、W 非负与两块之和上界。平方时以 t=√L₅ 分配交叉项，边界项 ≤1296D(1+√L₅)/L₅。故任意 b>C 都是充分大窗口的严格上界。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 19 页 L23–59 原文摘录</summary>
+
+~~~~text
+23 | 4.4   Curved domain 与完整 domain 的 weighted transfer
+24 |
+25 | Step 5: weighted domain transfer. 写 h = |HX |、b = h − NX = O(log X)，ge (n) = r2 (n −
+26 | s(e))。由 diagonal bound，每个 s(e) ≤ 2X 都满足
+27 |                                            q
+28 |                                  kge k2,X
+29 |  log X.
+30 |
+31 | 因此 Minkowski 给出
+32 |                                       b
+33 |                    kZX − ZB,X k2,X ≤ 2 max kge k2,X
+34 |  (log X)−1/2 → 0.
+35 |                                       h e
+36 | Rectangle norms 已有界，所以 second moments 和 mixed moments 一并转移，证明 The‑
+37 | orem A。仅说 symmetric difference 占比趋零是不充分的；这里已经实际控制 weights。
+38 | □
+39 |
+40 | Theorem A+ ：single full‑domain sequence. [PROVED]
+41 | 定义
+42 |                                  1         X
+43 |                      W (n) =                         r2 (n − 3c − 5d ),       n > 1.                 (20)
+44 |                                |D(n)|
+45 |                                         (c,d)∈D(n)
+46 |
+47 | 则 W (n) = 0 ⇐⇒ R(n) = 0，且一致于 n ∈ IX 的 domain‑size comparison 与 Minkowski
+48 | 给出
+49 |                         kW − ZX k2,X
+50 |  (log X)−1/2 .                (21)
+51 |
+52 | 具体地，令 B = |D(2X) \ HX |，由 nonnegativity，
+53 |
+54 |                                           B               1               X
+55 |                    |W (n) − ZX (n)| ≤          ZX (n) +                         ge (n).
+56 |                                          |HX |          |HX |
+57 |                                                                   e∈D(2X)\HX
+58 |                                         p
+59 | 第一项的 L2 norm 为 O(1/ log X)；第二项为 O(1/     log X)。因此(12)、(13) 对 W 同样成立。
+~~~~
+
+</details>
+
+实例见 `AC.Small.avg64`、`AC.Small.strip64`。
+
+## F8 · `AC.Limit.mixed_lower`
+
+[`A303656lean/WindowSecond.lean` L52](A303656lean/WindowSecond.lean#L52)
+
+```lean
+theorem mixed_lower (q : ℕ+) (X : ℕ) :
+    2 * empirical (fun n => W n * profile q n) X -
+      empirical (fun n => (profile q n)^2) X ≤ empirical (fun n => (W n)^2) X
+```
+
+```text
+AC.Limit.mixed_lower : ∀ (q : ℕ+) (X : ℕ),
+  2 * AC.Limit.empirical (fun n => AC.Limit.W n * AC.Limit.profile q n) X -
+      AC.Limit.empirical (fun n => AC.Limit.profile q n ^ 2) X ≤
+    AC.Limit.empirical (fun n => AC.Limit.W n ^ 2) X
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L28–28](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L28-L28)
+
+~~~~text
+6. β_q first moments 由 fixed-q lattice count 给出，无需 primes-in-progressions theorem。Martingale norm C 与 integer second moment C 相同，混合矩因此产生 exact variance identity。
+~~~~
+
+[原文 PDF 第 19 页 L4–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。由一阶矩、周期平方均值和平方非负先在固定模数上给出下界，再用 j! 上的二阶矩趋于 C。无外部前提。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 19 页 L4–20 原文摘录</summary>
+
+~~~~text
+ 4 | 对每个 shift s ≤ X/2，在两个 endpoints 相减。Error 对所用全部 shifts 一致；平均 over
+ 5 | shifts 不放大它。于是对每个 residue a mod q，
+ 6 |                                       q X
+ 7 |                                 lim       ZB,X (n) = fq (a).
+ 8 |                                  X    X
+ 9 |                                            n∈IX
+10 |                                           n≡a (q)
+11 |
+12 |
+13 | 这里先固定 q，再令 X → ∞；eventual‑periodic exponent error 为 Oq (L−1   −1
+14 |                                                          3 + L5 )。故
+15 |
+16 |                                 lim EX ZB,X (n)fq (n) = kfq k22 ,
+17 |                                  X
+18 |
+19 | 而 periodicity 给出 EX fq (n)2 → kfq k22 。与(15)合并，展开 square，得到(12) 的 rectangle 版
+20 | 本。
+~~~~
+
+</details>
+
+实例见 `AC.Small.mixed2`。
+
+## F8 · `AC.Limit.W_lower`
+
+[`A303656lean/WindowSecond.lean` L60](A303656lean/WindowSecond.lean#L60)
+
+```lean
+theorem W_lower {b : ℝ} (hb : b < C) :
+    ∀ᶠ X in atTop, b < empirical (fun n => (W n)^2) X
+```
+
+```text
+@AC.Limit.W_lower : ∀ {b : ℝ},
+  b < AC.Limit.C → ∀ᶠ (X : ℕ) in Filter.atTop, b < AC.Limit.empirical (fun n => AC.Limit.W n ^ 2) X
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L28–28](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L28-L28)
+
+~~~~text
+6. β_q first moments 由 fixed-q lattice count 给出，无需 primes-in-progressions theorem。Martingale norm C 与 integer second moment C 相同，混合矩因此产生 exact variance identity。
+~~~~
+
+[原文 PDF 第 19 页 L4–20（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。由一阶矩、周期平方均值和平方非负先在固定模数上给出下界，再用 j! 上的二阶矩趋于 C。无外部前提。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 19 页 L4–20 原文摘录</summary>
+
+~~~~text
+ 4 | 对每个 shift s ≤ X/2，在两个 endpoints 相减。Error 对所用全部 shifts 一致；平均 over
+ 5 | shifts 不放大它。于是对每个 residue a mod q，
+ 6 |                                       q X
+ 7 |                                 lim       ZB,X (n) = fq (a).
+ 8 |                                  X    X
+ 9 |                                            n∈IX
+10 |                                           n≡a (q)
+11 |
+12 |
+13 | 这里先固定 q，再令 X → ∞；eventual‑periodic exponent error 为 Oq (L−1   −1
+14 |                                                          3 + L5 )。故
+15 |
+16 |                                 lim EX ZB,X (n)fq (n) = kfq k22 ,
+17 |                                  X
+18 |
+19 | 而 periodicity 给出 EX fq (n)2 → kfq k22 。与(15)合并，展开 square，得到(12) 的 rectangle 版
+20 | 本。
+~~~~
+
+</details>
+
+实例见 `AC.Small.mixed2`。
+
+## F8 · `AC.Limit.second_of_uniform`
+
+[`A303656lean/WindowSecond.lean` L68](A303656lean/WindowSecond.lean#L68)
+
+```lean
+theorem second_of_uniform {A : ℝ} (ha : 0 < A) (hu : Corr.uniform A) : Second
+```
+
+```text
+@AC.Limit.second_of_uniform : ∀ {A : ℝ}, 0 < A → AC.Corr.uniform A → AC.Limit.Second
+```
+
+[`analysis/wave3/R1/card.md` L17–21](../../../analysis/wave3/R1/card.md#L17-L21)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L23–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L23-L29)
+
+~~~~text
+1. Chamizo 原始来源：https://link.springer.com/article/10.1007/s00009-021-01959-3，Theorem 1.1。精确 main term 为 8κ2(h)σ_{−1}(odd h)，κ2(h)=1 for odd h，κ2(h)=2−3·2^{-v2(h)} for even h。代 θ=7/64，在 1≤h≤x 得 uniform error Oε(x^{71/96+ε})。V 的两个 dyadic endpoints 均为 Θ(X)，且显式满足 h≤lower endpoint，故引用范围合法。
+2. Numerical collisions：3^c(3^u−1)=5^d(5^v−1) 决定 c=v3(5^v−1)、d=v5(3^u−1)。故 L3×L5 rectangle 的 ordered collision count <3M。Diagonal weighted contribution O(log X/M)=o(1)。
+3. 所有 composite divisors（含 prime powers）的 Romanoff series Σ_{(m,5)=1}1/[m ord_m(5)] 收敛。对 ord≤T 的 m，全都整除 Π_{k≤T}(5^k−1)，倒数和 O(log T)，Abel summation 即证。Non-coprime 5-part 可分离为几何级数。
+4. Empirical congruence error 1/L5 的 tail 处理保持合法顺序：固定 Y,δ，X→∞，再δ↓0，再Y→∞。没有把随δ增长的 divisor bound 常数视为uniform。
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+6. β_q first moments 由 fixed-q lattice count 给出，无需 primes-in-progressions theorem。Martingale norm C 与 integer second moment C 相同，混合矩因此产生 exact variance identity。
+7. Curved domain 与 full D(n) 只有 O(log X) 条额外指数对。每条 shifted r2 的 normalized L² norm O(sqrt(log X))，除以 M≈log²X，Minkowski 给出 O((log X)^−1/2)。这实际控制了weight，不只比较unweighted symmetric difference。
+~~~~
+
+[原文 PDF 第 17 页 L26–33（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)、[原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19) 和 [原文 PDF 第 30 页 L30–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。合并上下极限，得到项目原有的 Second，再用 I3_iff_second 与 V_by_moments。First 无条件，统一误差由 Chamizo2022 专门化，未使用 PS02、LP 或任何数值证书。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 17 页 L26–33 原文摘录</summary>
+
+~~~~text
+26 | 则 kf∞ k22 = C。对每个 fixed modulus q，有精确极限
+27 |
+28 |                      lim EX |ZX (n) − fq (n mod q)|2 = C − kfq k22 .                          (12)
+29 |                     X→∞
+30 |
+31 | 因此
+32 |                     lim lim sup EX |ZX (n) − fj! (n mod j!)|2 = 0.                            (13)
+33 |                     j→∞   X→∞
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 19 页 L40–59 原文摘录</summary>
+
+~~~~text
+40 | Theorem A+ ：single full‑domain sequence. [PROVED]
+41 | 定义
+42 |                                  1         X
+43 |                      W (n) =                         r2 (n − 3c − 5d ),       n > 1.                 (20)
+44 |                                |D(n)|
+45 |                                         (c,d)∈D(n)
+46 |
+47 | 则 W (n) = 0 ⇐⇒ R(n) = 0，且一致于 n ∈ IX 的 domain‑size comparison 与 Minkowski
+48 | 给出
+49 |                         kW − ZX k2,X
+50 |  (log X)−1/2 .                (21)
+51 |
+52 | 具体地，令 B = |D(2X) \ HX |，由 nonnegativity，
+53 |
+54 |                                           B               1               X
+55 |                    |W (n) − ZX (n)| ≤          ZX (n) +                         ge (n).
+56 |                                          |HX |          |HX |
+57 |                                                                   e∈D(2X)\HX
+58 |                                         p
+59 | 第一项的 L2 norm 为 O(1/ log X)；第二项为 O(1/     log X)。因此(12)、(13) 对 W 同样成立。
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 30 页 L30–51 原文摘录</summary>
+
+~~~~text
+30 | I2：weak law 与 exceptional upper bound. [PROVED]
+31 | W (n) 在 IX 上的 empirical law weakly converges 到 F 的 Haar law。特别地，
+32 |                                           1
+33 |                                 lim sup     #{n ∈ IX : R(n) = 0} ≤ η.                           (I.4)
+34 |                                   X       X
+35 |
+36 | 更具体地，记 C = kF k22 。对每个 fixed q 和 fixed τ > 0，
+37 |                                                                                    2
+38 |                              1                                     C − kfq k2
+39 |                    lim sup     #{n ∈ IX : R(n) = 0} ≤ H{fq ≤ τ } +            .                (I.4a)
+40 |                      X       X                                        τ2
+41 |
+42 | 证明。 对 bounded Lipschitz function ϕ，固定 q 后，Cauchy–Schwarz 给出
+43 |
+44 |                     |EX ϕ(W ) − EX ϕ(fq )| ≤ (1 + o(1)) Lip(ϕ) kW − fq k2,X .
+45 |                                                       R
+46 | 固定 q 时整数 residue classes equidistribute，因此第二项趋于 ϕ(fq ) dH。先 X → ∞，再沿
+47 | factorial moduli 令 q → ∞，利用 (I.3) 和 fq → F in L2 ，得到 weak convergence。
+48 | 例如用 ϕε (t) = max(0, 1 − t/ε)，有 1W =0 ≤ ϕε (W )。先取 X → ∞，再取 ε ↓ 0，dominated
+49 | convergence 给出 (I.4)。这没有把 shrinking threshold 放进 qualitative L2 estimate。
+50 | (I.4a) 直接来自：在 W = 0, fq > τ 上有 |W − fq |2 > τ 2 ，然后使用 (I.3) 与 finite‑quotient
+51 | equidistribution。
+~~~~
+
+</details>
+
+实例见 `AC.Small.avg64`、`AC.Small.mixed2`、`AC.Small.window120`、`AC.Small.endpoints8`。
+
+## F8 · `AC.Limit.second_of_Chamizo`
+
+[`A303656lean/WindowSecond.lean` L71](A303656lean/WindowSecond.lean#L71)
+
+```lean
+theorem second_of_Chamizo (hc : Corr.Chamizo2022) : Second
+```
+
+```text
+AC.Limit.second_of_Chamizo : AC.Corr.Chamizo2022 → AC.Limit.Second
+```
+
+[`analysis/wave3/R1/card.md` L17–21](../../../analysis/wave3/R1/card.md#L17-L21)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L23–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L23-L29)
+
+~~~~text
+1. Chamizo 原始来源：https://link.springer.com/article/10.1007/s00009-021-01959-3，Theorem 1.1。精确 main term 为 8κ2(h)σ_{−1}(odd h)，κ2(h)=1 for odd h，κ2(h)=2−3·2^{-v2(h)} for even h。代 θ=7/64，在 1≤h≤x 得 uniform error Oε(x^{71/96+ε})。V 的两个 dyadic endpoints 均为 Θ(X)，且显式满足 h≤lower endpoint，故引用范围合法。
+2. Numerical collisions：3^c(3^u−1)=5^d(5^v−1) 决定 c=v3(5^v−1)、d=v5(3^u−1)。故 L3×L5 rectangle 的 ordered collision count <3M。Diagonal weighted contribution O(log X/M)=o(1)。
+3. 所有 composite divisors（含 prime powers）的 Romanoff series Σ_{(m,5)=1}1/[m ord_m(5)] 收敛。对 ord≤T 的 m，全都整除 Π_{k≤T}(5^k−1)，倒数和 O(log T)，Abel summation 即证。Non-coprime 5-part 可分离为几何级数。
+4. Empirical congruence error 1/L5 的 tail 处理保持合法顺序：固定 Y,δ，X→∞，再δ↓0，再Y→∞。没有把随δ增长的 divisor bound 常数视为uniform。
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+6. β_q first moments 由 fixed-q lattice count 给出，无需 primes-in-progressions theorem。Martingale norm C 与 integer second moment C 相同，混合矩因此产生 exact variance identity。
+7. Curved domain 与 full D(n) 只有 O(log X) 条额外指数对。每条 shifted r2 的 normalized L² norm O(sqrt(log X))，除以 M≈log²X，Minkowski 给出 O((log X)^−1/2)。这实际控制了weight，不只比较unweighted symmetric difference。
+~~~~
+
+[原文 PDF 第 17 页 L26–33（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)、[原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19) 和 [原文 PDF 第 30 页 L30–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。合并上下极限，得到项目原有的 Second，再用 I3_iff_second 与 V_by_moments。First 无条件，统一误差由 Chamizo2022 专门化，未使用 PS02、LP 或任何数值证书。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 17 页 L26–33 原文摘录</summary>
+
+~~~~text
+26 | 则 kf∞ k22 = C。对每个 fixed modulus q，有精确极限
+27 |
+28 |                      lim EX |ZX (n) − fq (n mod q)|2 = C − kfq k22 .                          (12)
+29 |                     X→∞
+30 |
+31 | 因此
+32 |                     lim lim sup EX |ZX (n) − fj! (n mod j!)|2 = 0.                            (13)
+33 |                     j→∞   X→∞
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 19 页 L40–59 原文摘录</summary>
+
+~~~~text
+40 | Theorem A+ ：single full‑domain sequence. [PROVED]
+41 | 定义
+42 |                                  1         X
+43 |                      W (n) =                         r2 (n − 3c − 5d ),       n > 1.                 (20)
+44 |                                |D(n)|
+45 |                                         (c,d)∈D(n)
+46 |
+47 | 则 W (n) = 0 ⇐⇒ R(n) = 0，且一致于 n ∈ IX 的 domain‑size comparison 与 Minkowski
+48 | 给出
+49 |                         kW − ZX k2,X
+50 |  (log X)−1/2 .                (21)
+51 |
+52 | 具体地，令 B = |D(2X) \ HX |，由 nonnegativity，
+53 |
+54 |                                           B               1               X
+55 |                    |W (n) − ZX (n)| ≤          ZX (n) +                         ge (n).
+56 |                                          |HX |          |HX |
+57 |                                                                   e∈D(2X)\HX
+58 |                                         p
+59 | 第一项的 L2 norm 为 O(1/ log X)；第二项为 O(1/     log X)。因此(12)、(13) 对 W 同样成立。
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 30 页 L30–51 原文摘录</summary>
+
+~~~~text
+30 | I2：weak law 与 exceptional upper bound. [PROVED]
+31 | W (n) 在 IX 上的 empirical law weakly converges 到 F 的 Haar law。特别地，
+32 |                                           1
+33 |                                 lim sup     #{n ∈ IX : R(n) = 0} ≤ η.                           (I.4)
+34 |                                   X       X
+35 |
+36 | 更具体地，记 C = kF k22 。对每个 fixed q 和 fixed τ > 0，
+37 |                                                                                    2
+38 |                              1                                     C − kfq k2
+39 |                    lim sup     #{n ∈ IX : R(n) = 0} ≤ H{fq ≤ τ } +            .                (I.4a)
+40 |                      X       X                                        τ2
+41 |
+42 | 证明。 对 bounded Lipschitz function ϕ，固定 q 后，Cauchy–Schwarz 给出
+43 |
+44 |                     |EX ϕ(W ) − EX ϕ(fq )| ≤ (1 + o(1)) Lip(ϕ) kW − fq k2,X .
+45 |                                                       R
+46 | 固定 q 时整数 residue classes equidistribute，因此第二项趋于 ϕ(fq ) dH。先 X → ∞，再沿
+47 | factorial moduli 令 q → ∞，利用 (I.3) 和 fq → F in L2 ，得到 weak convergence。
+48 | 例如用 ϕε (t) = max(0, 1 − t/ε)，有 1W =0 ≤ ϕε (W )。先取 X → ∞，再取 ε ↓ 0，dominated
+49 | convergence 给出 (I.4)。这没有把 shrinking threshold 放进 qualitative L2 estimate。
+50 | (I.4a) 直接来自：在 W = 0, fq > τ 上有 |W − fq |2 > τ 2 ，然后使用 (I.3) 与 finite‑quotient
+51 | equidistribution。
+~~~~
+
+</details>
+
+实例见 `AC.Small.avg64`、`AC.Small.mixed2`、`AC.Small.window120`、`AC.Small.endpoints8`。
+
+## F8 · `AC.Limit.I3_of_Chamizo`
+
+[`A303656lean/WindowSecond.lean` L75](A303656lean/WindowSecond.lean#L75)
+
+```lean
+theorem I3_of_Chamizo (hc : Corr.Chamizo2022) : I3
+```
+
+```text
+AC.Limit.I3_of_Chamizo : AC.Corr.Chamizo2022 → AC.Limit.I3
+```
+
+[`analysis/wave3/R1/card.md` L17–21](../../../analysis/wave3/R1/card.md#L17-L21)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L23–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L23-L29)
+
+~~~~text
+1. Chamizo 原始来源：https://link.springer.com/article/10.1007/s00009-021-01959-3，Theorem 1.1。精确 main term 为 8κ2(h)σ_{−1}(odd h)，κ2(h)=1 for odd h，κ2(h)=2−3·2^{-v2(h)} for even h。代 θ=7/64，在 1≤h≤x 得 uniform error Oε(x^{71/96+ε})。V 的两个 dyadic endpoints 均为 Θ(X)，且显式满足 h≤lower endpoint，故引用范围合法。
+2. Numerical collisions：3^c(3^u−1)=5^d(5^v−1) 决定 c=v3(5^v−1)、d=v5(3^u−1)。故 L3×L5 rectangle 的 ordered collision count <3M。Diagonal weighted contribution O(log X/M)=o(1)。
+3. 所有 composite divisors（含 prime powers）的 Romanoff series Σ_{(m,5)=1}1/[m ord_m(5)] 收敛。对 ord≤T 的 m，全都整除 Π_{k≤T}(5^k−1)，倒数和 O(log T)，Abel summation 即证。Non-coprime 5-part 可分离为几何级数。
+4. Empirical congruence error 1/L5 的 tail 处理保持合法顺序：固定 Y,δ，X→∞，再δ↓0，再Y→∞。没有把随δ增长的 divisor bound 常数视为uniform。
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+6. β_q first moments 由 fixed-q lattice count 给出，无需 primes-in-progressions theorem。Martingale norm C 与 integer second moment C 相同，混合矩因此产生 exact variance identity。
+7. Curved domain 与 full D(n) 只有 O(log X) 条额外指数对。每条 shifted r2 的 normalized L² norm O(sqrt(log X))，除以 M≈log²X，Minkowski 给出 O((log X)^−1/2)。这实际控制了weight，不只比较unweighted symmetric difference。
+~~~~
+
+[原文 PDF 第 17 页 L26–33（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)、[原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19) 和 [原文 PDF 第 30 页 L30–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。合并上下极限，得到项目原有的 Second，再用 I3_iff_second 与 V_by_moments。First 无条件，统一误差由 Chamizo2022 专门化，未使用 PS02、LP 或任何数值证书。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 17 页 L26–33 原文摘录</summary>
+
+~~~~text
+26 | 则 kf∞ k22 = C。对每个 fixed modulus q，有精确极限
+27 |
+28 |                      lim EX |ZX (n) − fq (n mod q)|2 = C − kfq k22 .                          (12)
+29 |                     X→∞
+30 |
+31 | 因此
+32 |                     lim lim sup EX |ZX (n) − fj! (n mod j!)|2 = 0.                            (13)
+33 |                     j→∞   X→∞
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 19 页 L40–59 原文摘录</summary>
+
+~~~~text
+40 | Theorem A+ ：single full‑domain sequence. [PROVED]
+41 | 定义
+42 |                                  1         X
+43 |                      W (n) =                         r2 (n − 3c − 5d ),       n > 1.                 (20)
+44 |                                |D(n)|
+45 |                                         (c,d)∈D(n)
+46 |
+47 | 则 W (n) = 0 ⇐⇒ R(n) = 0，且一致于 n ∈ IX 的 domain‑size comparison 与 Minkowski
+48 | 给出
+49 |                         kW − ZX k2,X
+50 |  (log X)−1/2 .                (21)
+51 |
+52 | 具体地，令 B = |D(2X) \ HX |，由 nonnegativity，
+53 |
+54 |                                           B               1               X
+55 |                    |W (n) − ZX (n)| ≤          ZX (n) +                         ge (n).
+56 |                                          |HX |          |HX |
+57 |                                                                   e∈D(2X)\HX
+58 |                                         p
+59 | 第一项的 L2 norm 为 O(1/ log X)；第二项为 O(1/     log X)。因此(12)、(13) 对 W 同样成立。
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 30 页 L30–51 原文摘录</summary>
+
+~~~~text
+30 | I2：weak law 与 exceptional upper bound. [PROVED]
+31 | W (n) 在 IX 上的 empirical law weakly converges 到 F 的 Haar law。特别地，
+32 |                                           1
+33 |                                 lim sup     #{n ∈ IX : R(n) = 0} ≤ η.                           (I.4)
+34 |                                   X       X
+35 |
+36 | 更具体地，记 C = kF k22 。对每个 fixed q 和 fixed τ > 0，
+37 |                                                                                    2
+38 |                              1                                     C − kfq k2
+39 |                    lim sup     #{n ∈ IX : R(n) = 0} ≤ H{fq ≤ τ } +            .                (I.4a)
+40 |                      X       X                                        τ2
+41 |
+42 | 证明。 对 bounded Lipschitz function ϕ，固定 q 后，Cauchy–Schwarz 给出
+43 |
+44 |                     |EX ϕ(W ) − EX ϕ(fq )| ≤ (1 + o(1)) Lip(ϕ) kW − fq k2,X .
+45 |                                                       R
+46 | 固定 q 时整数 residue classes equidistribute，因此第二项趋于 ϕ(fq ) dH。先 X → ∞，再沿
+47 | factorial moduli 令 q → ∞，利用 (I.3) 和 fq → F in L2 ，得到 weak convergence。
+48 | 例如用 ϕε (t) = max(0, 1 − t/ε)，有 1W =0 ≤ ϕε (W )。先取 X → ∞，再取 ε ↓ 0，dominated
+49 | convergence 给出 (I.4)。这没有把 shrinking threshold 放进 qualitative L2 estimate。
+50 | (I.4a) 直接来自：在 W = 0, fq > τ 上有 |W − fq |2 > τ 2 ，然后使用 (I.3) 与 finite‑quotient
+51 | equidistribution。
+~~~~
+
+</details>
+
+实例见 `AC.Small.avg64`、`AC.Small.mixed2`、`AC.Small.window120`、`AC.Small.endpoints8`。
+
+## F8 · `AC.Limit.V_of_Chamizo`
+
+[`A303656lean/WindowSecond.lean` L78](A303656lean/WindowSecond.lean#L78)
+
+```lean
+theorem V_of_Chamizo (hc : Corr.Chamizo2022) : V
+```
+
+```text
+AC.Limit.V_of_Chamizo : AC.Corr.Chamizo2022 → AC.Limit.V
+```
+
+[`analysis/wave3/R1/card.md` L17–21](../../../analysis/wave3/R1/card.md#L17-L21)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L23–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L23-L29)
+
+~~~~text
+1. Chamizo 原始来源：https://link.springer.com/article/10.1007/s00009-021-01959-3，Theorem 1.1。精确 main term 为 8κ2(h)σ_{−1}(odd h)，κ2(h)=1 for odd h，κ2(h)=2−3·2^{-v2(h)} for even h。代 θ=7/64，在 1≤h≤x 得 uniform error Oε(x^{71/96+ε})。V 的两个 dyadic endpoints 均为 Θ(X)，且显式满足 h≤lower endpoint，故引用范围合法。
+2. Numerical collisions：3^c(3^u−1)=5^d(5^v−1) 决定 c=v3(5^v−1)、d=v5(3^u−1)。故 L3×L5 rectangle 的 ordered collision count <3M。Diagonal weighted contribution O(log X/M)=o(1)。
+3. 所有 composite divisors（含 prime powers）的 Romanoff series Σ_{(m,5)=1}1/[m ord_m(5)] 收敛。对 ord≤T 的 m，全都整除 Π_{k≤T}(5^k−1)，倒数和 O(log T)，Abel summation 即证。Non-coprime 5-part 可分离为几何级数。
+4. Empirical congruence error 1/L5 的 tail 处理保持合法顺序：固定 Y,δ，X→∞，再δ↓0，再Y→∞。没有把随δ增长的 divisor bound 常数视为uniform。
+5. β_q compatible；μ_q 由完整 eventual powers 的 joint pushforward 给出 compatible marginals。它通常不按 primes factor。Local autocorrelation kernel 是 β_q 的 Fourier squared magnitude；odd-prime positive divisor expansion 和 2-adic factor与Chamizo main term一致。
+6. β_q first moments 由 fixed-q lattice count 给出，无需 primes-in-progressions theorem。Martingale norm C 与 integer second moment C 相同，混合矩因此产生 exact variance identity。
+7. Curved domain 与 full D(n) 只有 O(log X) 条额外指数对。每条 shifted r2 的 normalized L² norm O(sqrt(log X))，除以 M≈log²X，Minkowski 给出 O((log X)^−1/2)。这实际控制了weight，不只比较unweighted symmetric difference。
+~~~~
+
+[原文 PDF 第 17 页 L26–33（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)、[原文 PDF 第 19 页 L40–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19) 和 [原文 PDF 第 30 页 L30–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。合并上下极限，得到项目原有的 Second，再用 I3_iff_second 与 V_by_moments。First 无条件，统一误差由 Chamizo2022 专门化，未使用 PS02、LP 或任何数值证书。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 17 页 L26–33 原文摘录</summary>
+
+~~~~text
+26 | 则 kf∞ k22 = C。对每个 fixed modulus q，有精确极限
+27 |
+28 |                      lim EX |ZX (n) − fq (n mod q)|2 = C − kfq k22 .                          (12)
+29 |                     X→∞
+30 |
+31 | 因此
+32 |                     lim lim sup EX |ZX (n) − fj! (n mod j!)|2 = 0.                            (13)
+33 |                     j→∞   X→∞
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 19 页 L40–59 原文摘录</summary>
+
+~~~~text
+40 | Theorem A+ ：single full‑domain sequence. [PROVED]
+41 | 定义
+42 |                                  1         X
+43 |                      W (n) =                         r2 (n − 3c − 5d ),       n > 1.                 (20)
+44 |                                |D(n)|
+45 |                                         (c,d)∈D(n)
+46 |
+47 | 则 W (n) = 0 ⇐⇒ R(n) = 0，且一致于 n ∈ IX 的 domain‑size comparison 与 Minkowski
+48 | 给出
+49 |                         kW − ZX k2,X
+50 |  (log X)−1/2 .                (21)
+51 |
+52 | 具体地，令 B = |D(2X) \ HX |，由 nonnegativity，
+53 |
+54 |                                           B               1               X
+55 |                    |W (n) − ZX (n)| ≤          ZX (n) +                         ge (n).
+56 |                                          |HX |          |HX |
+57 |                                                                   e∈D(2X)\HX
+58 |                                         p
+59 | 第一项的 L2 norm 为 O(1/ log X)；第二项为 O(1/     log X)。因此(12)、(13) 对 W 同样成立。
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 30 页 L30–51 原文摘录</summary>
+
+~~~~text
+30 | I2：weak law 与 exceptional upper bound. [PROVED]
+31 | W (n) 在 IX 上的 empirical law weakly converges 到 F 的 Haar law。特别地，
+32 |                                           1
+33 |                                 lim sup     #{n ∈ IX : R(n) = 0} ≤ η.                           (I.4)
+34 |                                   X       X
+35 |
+36 | 更具体地，记 C = kF k22 。对每个 fixed q 和 fixed τ > 0，
+37 |                                                                                    2
+38 |                              1                                     C − kfq k2
+39 |                    lim sup     #{n ∈ IX : R(n) = 0} ≤ H{fq ≤ τ } +            .                (I.4a)
+40 |                      X       X                                        τ2
+41 |
+42 | 证明。 对 bounded Lipschitz function ϕ，固定 q 后，Cauchy–Schwarz 给出
+43 |
+44 |                     |EX ϕ(W ) − EX ϕ(fq )| ≤ (1 + o(1)) Lip(ϕ) kW − fq k2,X .
+45 |                                                       R
+46 | 固定 q 时整数 residue classes equidistribute，因此第二项趋于 ϕ(fq ) dH。先 X → ∞，再沿
+47 | factorial moduli 令 q → ∞，利用 (I.3) 和 fq → F in L2 ，得到 weak convergence。
+48 | 例如用 ϕε (t) = max(0, 1 − t/ε)，有 1W =0 ≤ ϕε (W )。先取 X → ∞，再取 ε ↓ 0，dominated
+49 | convergence 给出 (I.4)。这没有把 shrinking threshold 放进 qualitative L2 estimate。
+50 | (I.4a) 直接来自：在 W = 0, fq > τ 上有 |W − fq |2 > τ 2 ，然后使用 (I.3) 与 finite‑quotient
+51 | equidistribution。
+~~~~
+
+</details>
+
+实例见 `AC.Small.avg64`、`AC.Small.mixed2`、`AC.Small.window120`、`AC.Small.endpoints8`。
+
+## F8 · `AC.Corr.inner_mixed`
+
+[`A303656lean/BoxLimit.lean` L17](A303656lean/BoxLimit.lean#L17)
+
+```lean
+theorem inner_mixed (q : ℕ+) :
+    Tendsto (fun X => empirical (fun n => inner X n * profile q n) X) atTop (𝓝 (second q))
+```
+
+```text
+AC.Corr.inner_mixed : ∀ (q : ℕ+),
+  Filter.Tendsto (fun X => AC.Limit.empirical (fun n => AC.Corr.inner X n * AC.Limit.profile q n) X) Filter.atTop
+    (nhds (AC.Limit.second q))
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L28–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L28-L29)
+
+~~~~text
+6. β_q first moments 由 fixed-q lattice count 给出，无需 primes-in-progressions theorem。Martingale norm C 与 integer second moment C 相同，混合矩因此产生 exact variance identity。
+7. Curved domain 与 full D(n) 只有 O(log X) 条额外指数对。每条 shifted r2 的 normalized L² norm O(sqrt(log X))，除以 M≈log²X，Minkowski 给出 O((log X)^−1/2)。这实际控制了weight，不只比较unweighted symmetric difference。
+~~~~
+
+[原文 PDF 第 17 页 L50–55（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)、[原文 PDF 第 18 页 L4–11（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 和 [原文 PDF 第 19 页 L23–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。V14 给出 (14) 右侧主项的极限，V15 给出内矩形均方极限。V21 以 W 与内矩形直接比较，得到均方差趋零，对应 (21) 和前面矩形替换的合并定性结论。没有声称 (21) 的定量速率。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 17 页 L50–55 原文摘录</summary>
+
+~~~~text
+50 | 对 unequal shifts 使用 Chamizo，normalized sum of errors 为 Oε (X −25/96+ε ) = o(1)，其
+51 | 中固定取 0 < ε < 25/96。因此
+52 |                                        8 X
+53 |                       kZB,X k22,X =     2  κ2 (t)σ−1 (todd ) + o(1).                          (14)
+54 |                                       NX
+55 |                                            t̸=0
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 18 页 L4–11 原文摘录</summary>
+
+~~~~text
+ 4 | 由(6)作 dominated convergence。于是先固定 Y, a, δ 令 X → ∞，再去掉 δ、divisor cutoff
+ 5 | 和 2‑adic cutoff，可得
+ 6 |                              kZB,X k22,X −→ C.                    (15)
+ 7 | 一种明确的同步顺序是令 a = dlog2 (Y + 2)e，固定 Y, δ 后 X → ∞，再 δ ↓ 0，最后 Y → ∞。没
+ 8 | 有交换 X 与 modulus 的两个 limits。
+ 9 | Step 2: finite local norms converge to the same C. 有限群上的 convolution identity 给出
+10 |
+11 |                               kfq k22 = π 2 Eµ⊗µ Kq (S − S ′ ).                                  (16)
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 19 页 L23–59 原文摘录</summary>
+
+~~~~text
+23 | 4.4   Curved domain 与完整 domain 的 weighted transfer
+24 |
+25 | Step 5: weighted domain transfer. 写 h = |HX |、b = h − NX = O(log X)，ge (n) = r2 (n −
+26 | s(e))。由 diagonal bound，每个 s(e) ≤ 2X 都满足
+27 |                                            q
+28 |                                  kge k2,X
+29 |  log X.
+30 |
+31 | 因此 Minkowski 给出
+32 |                                       b
+33 |                    kZX − ZB,X k2,X ≤ 2 max kge k2,X
+34 |  (log X)−1/2 → 0.
+35 |                                       h e
+36 | Rectangle norms 已有界，所以 second moments 和 mixed moments 一并转移，证明 The‑
+37 | orem A。仅说 symmetric difference 占比趋零是不充分的；这里已经实际控制 weights。
+38 | □
+39 |
+40 | Theorem A+ ：single full‑domain sequence. [PROVED]
+41 | 定义
+42 |                                  1         X
+43 |                      W (n) =                         r2 (n − 3c − 5d ),       n > 1.                 (20)
+44 |                                |D(n)|
+45 |                                         (c,d)∈D(n)
+46 |
+47 | 则 W (n) = 0 ⇐⇒ R(n) = 0，且一致于 n ∈ IX 的 domain‑size comparison 与 Minkowski
+48 | 给出
+49 |                         kW − ZX k2,X
+50 |  (log X)−1/2 .                (21)
+51 |
+52 | 具体地，令 B = |D(2X) \ HX |，由 nonnegativity，
+53 |
+54 |                                           B               1               X
+55 |                    |W (n) − ZX (n)| ≤          ZX (n) +                         ge (n).
+56 |                                          |HX |          |HX |
+57 |                                                                   e∈D(2X)\HX
+58 |                                         p
+59 | 第一项的 L2 norm 为 O(1/ log X)；第二项为 O(1/     log X)。因此(12)、(13) 对 W 同样成立。
+~~~~
+
+</details>
+
+实例见 `AC.Small.mean64`、`AC.Small.avg64`、`AC.Small.mixed2`。
+
+## F8 · `AC.Corr.inner_lower`
+
+[`A303656lean/BoxLimit.lean` L29](A303656lean/BoxLimit.lean#L29)
+
+```lean
+theorem inner_lower {b : ℝ} (hb : b < C) : ∀ᶠ X in atTop, b < moment X (box X)
+```
+
+```text
+@AC.Corr.inner_lower : ∀ {b : ℝ}, b < AC.Limit.C → ∀ᶠ (X : ℕ) in Filter.atTop, b < AC.Corr.moment X (AC.Window.box X)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L28–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L28-L29)
+
+~~~~text
+6. β_q first moments 由 fixed-q lattice count 给出，无需 primes-in-progressions theorem。Martingale norm C 与 integer second moment C 相同，混合矩因此产生 exact variance identity。
+7. Curved domain 与 full D(n) 只有 O(log X) 条额外指数对。每条 shifted r2 的 normalized L² norm O(sqrt(log X))，除以 M≈log²X，Minkowski 给出 O((log X)^−1/2)。这实际控制了weight，不只比较unweighted symmetric difference。
+~~~~
+
+[原文 PDF 第 17 页 L50–55（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)、[原文 PDF 第 18 页 L4–11（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 和 [原文 PDF 第 19 页 L23–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。V14 给出 (14) 右侧主项的极限，V15 给出内矩形均方极限。V21 以 W 与内矩形直接比较，得到均方差趋零，对应 (21) 和前面矩形替换的合并定性结论。没有声称 (21) 的定量速率。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 17 页 L50–55 原文摘录</summary>
+
+~~~~text
+50 | 对 unequal shifts 使用 Chamizo，normalized sum of errors 为 Oε (X −25/96+ε ) = o(1)，其
+51 | 中固定取 0 < ε < 25/96。因此
+52 |                                        8 X
+53 |                       kZB,X k22,X =     2  κ2 (t)σ−1 (todd ) + o(1).                          (14)
+54 |                                       NX
+55 |                                            t̸=0
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 18 页 L4–11 原文摘录</summary>
+
+~~~~text
+ 4 | 由(6)作 dominated convergence。于是先固定 Y, a, δ 令 X → ∞，再去掉 δ、divisor cutoff
+ 5 | 和 2‑adic cutoff，可得
+ 6 |                              kZB,X k22,X −→ C.                    (15)
+ 7 | 一种明确的同步顺序是令 a = dlog2 (Y + 2)e，固定 Y, δ 后 X → ∞，再 δ ↓ 0，最后 Y → ∞。没
+ 8 | 有交换 X 与 modulus 的两个 limits。
+ 9 | Step 2: finite local norms converge to the same C. 有限群上的 convolution identity 给出
+10 |
+11 |                               kfq k22 = π 2 Eµ⊗µ Kq (S − S ′ ).                                  (16)
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 19 页 L23–59 原文摘录</summary>
+
+~~~~text
+23 | 4.4   Curved domain 与完整 domain 的 weighted transfer
+24 |
+25 | Step 5: weighted domain transfer. 写 h = |HX |、b = h − NX = O(log X)，ge (n) = r2 (n −
+26 | s(e))。由 diagonal bound，每个 s(e) ≤ 2X 都满足
+27 |                                            q
+28 |                                  kge k2,X
+29 |  log X.
+30 |
+31 | 因此 Minkowski 给出
+32 |                                       b
+33 |                    kZX − ZB,X k2,X ≤ 2 max kge k2,X
+34 |  (log X)−1/2 → 0.
+35 |                                       h e
+36 | Rectangle norms 已有界，所以 second moments 和 mixed moments 一并转移，证明 The‑
+37 | orem A。仅说 symmetric difference 占比趋零是不充分的；这里已经实际控制 weights。
+38 | □
+39 |
+40 | Theorem A+ ：single full‑domain sequence. [PROVED]
+41 | 定义
+42 |                                  1         X
+43 |                      W (n) =                         r2 (n − 3c − 5d ),       n > 1.                 (20)
+44 |                                |D(n)|
+45 |                                         (c,d)∈D(n)
+46 |
+47 | 则 W (n) = 0 ⇐⇒ R(n) = 0，且一致于 n ∈ IX 的 domain‑size comparison 与 Minkowski
+48 | 给出
+49 |                         kW − ZX k2,X
+50 |  (log X)−1/2 .                (21)
+51 |
+52 | 具体地，令 B = |D(2X) \ HX |，由 nonnegativity，
+53 |
+54 |                                           B               1               X
+55 |                    |W (n) − ZX (n)| ≤          ZX (n) +                         ge (n).
+56 |                                          |HX |          |HX |
+57 |                                                                   e∈D(2X)\HX
+58 |                                         p
+59 | 第一项的 L2 norm 为 O(1/ log X)；第二项为 O(1/     log X)。因此(12)、(13) 对 W 同样成立。
+~~~~
+
+</details>
+
+实例见 `AC.Small.mean64`、`AC.Small.avg64`、`AC.Small.mixed2`。
+
+## F8 · `AC.Corr.V14`
+
+[`A303656lean/BoxLimit.lean` L45](A303656lean/BoxLimit.lean#L45)
+
+```lean
+theorem V14 {A : ℝ} (ha : 0 < A) (hu : uniform A) :
+    Tendsto mainAvg atTop (𝓝 C)
+```
+
+```text
+@AC.Corr.V14 : ∀ {A : ℝ}, 0 < A → AC.Corr.uniform A → Filter.Tendsto AC.Corr.mainAvg Filter.atTop (nhds AC.Limit.C)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L28–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L28-L29)
+
+~~~~text
+6. β_q first moments 由 fixed-q lattice count 给出，无需 primes-in-progressions theorem。Martingale norm C 与 integer second moment C 相同，混合矩因此产生 exact variance identity。
+7. Curved domain 与 full D(n) 只有 O(log X) 条额外指数对。每条 shifted r2 的 normalized L² norm O(sqrt(log X))，除以 M≈log²X，Minkowski 给出 O((log X)^−1/2)。这实际控制了weight，不只比较unweighted symmetric difference。
+~~~~
+
+[原文 PDF 第 17 页 L50–55（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)、[原文 PDF 第 18 页 L4–11（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 和 [原文 PDF 第 19 页 L23–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。V14 给出 (14) 右侧主项的极限，V15 给出内矩形均方极限。V21 以 W 与内矩形直接比较，得到均方差趋零，对应 (21) 和前面矩形替换的合并定性结论。没有声称 (21) 的定量速率。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 17 页 L50–55 原文摘录</summary>
+
+~~~~text
+50 | 对 unequal shifts 使用 Chamizo，normalized sum of errors 为 Oε (X −25/96+ε ) = o(1)，其
+51 | 中固定取 0 < ε < 25/96。因此
+52 |                                        8 X
+53 |                       kZB,X k22,X =     2  κ2 (t)σ−1 (todd ) + o(1).                          (14)
+54 |                                       NX
+55 |                                            t̸=0
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 18 页 L4–11 原文摘录</summary>
+
+~~~~text
+ 4 | 由(6)作 dominated convergence。于是先固定 Y, a, δ 令 X → ∞，再去掉 δ、divisor cutoff
+ 5 | 和 2‑adic cutoff，可得
+ 6 |                              kZB,X k22,X −→ C.                    (15)
+ 7 | 一种明确的同步顺序是令 a = dlog2 (Y + 2)e，固定 Y, δ 后 X → ∞，再 δ ↓ 0，最后 Y → ∞。没
+ 8 | 有交换 X 与 modulus 的两个 limits。
+ 9 | Step 2: finite local norms converge to the same C. 有限群上的 convolution identity 给出
+10 |
+11 |                               kfq k22 = π 2 Eµ⊗µ Kq (S − S ′ ).                                  (16)
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 19 页 L23–59 原文摘录</summary>
+
+~~~~text
+23 | 4.4   Curved domain 与完整 domain 的 weighted transfer
+24 |
+25 | Step 5: weighted domain transfer. 写 h = |HX |、b = h − NX = O(log X)，ge (n) = r2 (n −
+26 | s(e))。由 diagonal bound，每个 s(e) ≤ 2X 都满足
+27 |                                            q
+28 |                                  kge k2,X
+29 |  log X.
+30 |
+31 | 因此 Minkowski 给出
+32 |                                       b
+33 |                    kZX − ZB,X k2,X ≤ 2 max kge k2,X
+34 |  (log X)−1/2 → 0.
+35 |                                       h e
+36 | Rectangle norms 已有界，所以 second moments 和 mixed moments 一并转移，证明 The‑
+37 | orem A。仅说 symmetric difference 占比趋零是不充分的；这里已经实际控制 weights。
+38 | □
+39 |
+40 | Theorem A+ ：single full‑domain sequence. [PROVED]
+41 | 定义
+42 |                                  1         X
+43 |                      W (n) =                         r2 (n − 3c − 5d ),       n > 1.                 (20)
+44 |                                |D(n)|
+45 |                                         (c,d)∈D(n)
+46 |
+47 | 则 W (n) = 0 ⇐⇒ R(n) = 0，且一致于 n ∈ IX 的 domain‑size comparison 与 Minkowski
+48 | 给出
+49 |                         kW − ZX k2,X
+50 |  (log X)−1/2 .                (21)
+51 |
+52 | 具体地，令 B = |D(2X) \ HX |，由 nonnegativity，
+53 |
+54 |                                           B               1               X
+55 |                    |W (n) − ZX (n)| ≤          ZX (n) +                         ge (n).
+56 |                                          |HX |          |HX |
+57 |                                                                   e∈D(2X)\HX
+58 |                                         p
+59 | 第一项的 L2 norm 为 O(1/ log X)；第二项为 O(1/     log X)。因此(12)、(13) 对 W 同样成立。
+~~~~
+
+</details>
+
+实例见 `AC.Small.mean64`、`AC.Small.avg64`、`AC.Small.mixed2`。
+
+## F8 · `AC.Corr.V15`
+
+[`A303656lean/BoxLimit.lean` L41](A303656lean/BoxLimit.lean#L41)
+
+```lean
+theorem V15 {A : ℝ} (ha : 0 < A) (hu : uniform A) :
+    Tendsto (fun X => moment X (box X)) atTop (𝓝 C)
+```
+
+```text
+@AC.Corr.V15 : ∀ {A : ℝ},
+  0 < A →
+    AC.Corr.uniform A → Filter.Tendsto (fun X => AC.Corr.moment X (AC.Window.box X)) Filter.atTop (nhds AC.Limit.C)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L28–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L28-L29)
+
+~~~~text
+6. β_q first moments 由 fixed-q lattice count 给出，无需 primes-in-progressions theorem。Martingale norm C 与 integer second moment C 相同，混合矩因此产生 exact variance identity。
+7. Curved domain 与 full D(n) 只有 O(log X) 条额外指数对。每条 shifted r2 的 normalized L² norm O(sqrt(log X))，除以 M≈log²X，Minkowski 给出 O((log X)^−1/2)。这实际控制了weight，不只比较unweighted symmetric difference。
+~~~~
+
+[原文 PDF 第 17 页 L50–55（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)、[原文 PDF 第 18 页 L4–11（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 和 [原文 PDF 第 19 页 L23–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。V14 给出 (14) 右侧主项的极限，V15 给出内矩形均方极限。V21 以 W 与内矩形直接比较，得到均方差趋零，对应 (21) 和前面矩形替换的合并定性结论。没有声称 (21) 的定量速率。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 17 页 L50–55 原文摘录</summary>
+
+~~~~text
+50 | 对 unequal shifts 使用 Chamizo，normalized sum of errors 为 Oε (X −25/96+ε ) = o(1)，其
+51 | 中固定取 0 < ε < 25/96。因此
+52 |                                        8 X
+53 |                       kZB,X k22,X =     2  κ2 (t)σ−1 (todd ) + o(1).                          (14)
+54 |                                       NX
+55 |                                            t̸=0
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 18 页 L4–11 原文摘录</summary>
+
+~~~~text
+ 4 | 由(6)作 dominated convergence。于是先固定 Y, a, δ 令 X → ∞，再去掉 δ、divisor cutoff
+ 5 | 和 2‑adic cutoff，可得
+ 6 |                              kZB,X k22,X −→ C.                    (15)
+ 7 | 一种明确的同步顺序是令 a = dlog2 (Y + 2)e，固定 Y, δ 后 X → ∞，再 δ ↓ 0，最后 Y → ∞。没
+ 8 | 有交换 X 与 modulus 的两个 limits。
+ 9 | Step 2: finite local norms converge to the same C. 有限群上的 convolution identity 给出
+10 |
+11 |                               kfq k22 = π 2 Eµ⊗µ Kq (S − S ′ ).                                  (16)
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 19 页 L23–59 原文摘录</summary>
+
+~~~~text
+23 | 4.4   Curved domain 与完整 domain 的 weighted transfer
+24 |
+25 | Step 5: weighted domain transfer. 写 h = |HX |、b = h − NX = O(log X)，ge (n) = r2 (n −
+26 | s(e))。由 diagonal bound，每个 s(e) ≤ 2X 都满足
+27 |                                            q
+28 |                                  kge k2,X
+29 |  log X.
+30 |
+31 | 因此 Minkowski 给出
+32 |                                       b
+33 |                    kZX − ZB,X k2,X ≤ 2 max kge k2,X
+34 |  (log X)−1/2 → 0.
+35 |                                       h e
+36 | Rectangle norms 已有界，所以 second moments 和 mixed moments 一并转移，证明 The‑
+37 | orem A。仅说 symmetric difference 占比趋零是不充分的；这里已经实际控制 weights。
+38 | □
+39 |
+40 | Theorem A+ ：single full‑domain sequence. [PROVED]
+41 | 定义
+42 |                                  1         X
+43 |                      W (n) =                         r2 (n − 3c − 5d ),       n > 1.                 (20)
+44 |                                |D(n)|
+45 |                                         (c,d)∈D(n)
+46 |
+47 | 则 W (n) = 0 ⇐⇒ R(n) = 0，且一致于 n ∈ IX 的 domain‑size comparison 与 Minkowski
+48 | 给出
+49 |                         kW − ZX k2,X
+50 |  (log X)−1/2 .                (21)
+51 |
+52 | 具体地，令 B = |D(2X) \ HX |，由 nonnegativity，
+53 |
+54 |                                           B               1               X
+55 |                    |W (n) − ZX (n)| ≤          ZX (n) +                         ge (n).
+56 |                                          |HX |          |HX |
+57 |                                                                   e∈D(2X)\HX
+58 |                                         p
+59 | 第一项的 L2 norm 为 O(1/ log X)；第二项为 O(1/     log X)。因此(12)、(13) 对 W 同样成立。
+~~~~
+
+</details>
+
+实例见 `AC.Small.mean64`、`AC.Small.avg64`、`AC.Small.mixed2`。
+
+## F8 · `AC.Corr.V21`
+
+[`A303656lean/BoxLimit.lean` L62](A303656lean/BoxLimit.lean#L62)
+
+```lean
+theorem V21 {A : ℝ} (ha : 0 < A) (hu : uniform A) :
+    Tendsto (fun X => empirical (fun n => (W n-inner X n)^2) X) atTop (𝓝 0)
+```
+
+```text
+@AC.Corr.V21 : ∀ {A : ℝ},
+  0 < A →
+    AC.Corr.uniform A →
+      Filter.Tendsto (fun X => AC.Limit.empirical (fun n => (AC.Limit.W n - AC.Corr.inner X n) ^ 2) X) Filter.atTop
+        (nhds 0)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md` L28–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/v_agent__review.md#L28-L29)
+
+~~~~text
+6. β_q first moments 由 fixed-q lattice count 给出，无需 primes-in-progressions theorem。Martingale norm C 与 integer second moment C 相同，混合矩因此产生 exact variance identity。
+7. Curved domain 与 full D(n) 只有 O(log X) 条额外指数对。每条 shifted r2 的 normalized L² norm O(sqrt(log X))，除以 M≈log²X，Minkowski 给出 O((log X)^−1/2)。这实际控制了weight，不只比较unweighted symmetric difference。
+~~~~
+
+[原文 PDF 第 17 页 L50–55（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=17)、[原文 PDF 第 18 页 L4–11（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=18) 和 [原文 PDF 第 19 页 L23–59（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=19)。V14 给出 (14) 右侧主项的极限，V15 给出内矩形均方极限。V21 以 W 与内矩形直接比较，得到均方差趋零，对应 (21) 和前面矩形替换的合并定性结论。没有声称 (21) 的定量速率。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 17 页 L50–55 原文摘录</summary>
+
+~~~~text
+50 | 对 unequal shifts 使用 Chamizo，normalized sum of errors 为 Oε (X −25/96+ε ) = o(1)，其
+51 | 中固定取 0 < ε < 25/96。因此
+52 |                                        8 X
+53 |                       kZB,X k22,X =     2  κ2 (t)σ−1 (todd ) + o(1).                          (14)
+54 |                                       NX
+55 |                                            t̸=0
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 18 页 L4–11 原文摘录</summary>
+
+~~~~text
+ 4 | 由(6)作 dominated convergence。于是先固定 Y, a, δ 令 X → ∞，再去掉 δ、divisor cutoff
+ 5 | 和 2‑adic cutoff，可得
+ 6 |                              kZB,X k22,X −→ C.                    (15)
+ 7 | 一种明确的同步顺序是令 a = dlog2 (Y + 2)e，固定 Y, δ 后 X → ∞，再 δ ↓ 0，最后 Y → ∞。没
+ 8 | 有交换 X 与 modulus 的两个 limits。
+ 9 | Step 2: finite local norms converge to the same C. 有限群上的 convolution identity 给出
+10 |
+11 |                               kfq k22 = π 2 Eµ⊗µ Kq (S − S ′ ).                                  (16)
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 19 页 L23–59 原文摘录</summary>
+
+~~~~text
+23 | 4.4   Curved domain 与完整 domain 的 weighted transfer
+24 |
+25 | Step 5: weighted domain transfer. 写 h = |HX |、b = h − NX = O(log X)，ge (n) = r2 (n −
+26 | s(e))。由 diagonal bound，每个 s(e) ≤ 2X 都满足
+27 |                                            q
+28 |                                  kge k2,X
+29 |  log X.
+30 |
+31 | 因此 Minkowski 给出
+32 |                                       b
+33 |                    kZX − ZB,X k2,X ≤ 2 max kge k2,X
+34 |  (log X)−1/2 → 0.
+35 |                                       h e
+36 | Rectangle norms 已有界，所以 second moments 和 mixed moments 一并转移，证明 The‑
+37 | orem A。仅说 symmetric difference 占比趋零是不充分的；这里已经实际控制 weights。
+38 | □
+39 |
+40 | Theorem A+ ：single full‑domain sequence. [PROVED]
+41 | 定义
+42 |                                  1         X
+43 |                      W (n) =                         r2 (n − 3c − 5d ),       n > 1.                 (20)
+44 |                                |D(n)|
+45 |                                         (c,d)∈D(n)
+46 |
+47 | 则 W (n) = 0 ⇐⇒ R(n) = 0，且一致于 n ∈ IX 的 domain‑size comparison 与 Minkowski
+48 | 给出
+49 |                         kW − ZX k2,X
+50 |  (log X)−1/2 .                (21)
+51 |
+52 | 具体地，令 B = |D(2X) \ HX |，由 nonnegativity，
+53 |
+54 |                                           B               1               X
+55 |                    |W (n) − ZX (n)| ≤          ZX (n) +                         ge (n).
+56 |                                          |HX |          |HX |
+57 |                                                                   e∈D(2X)\HX
+58 |                                         p
+59 | 第一项的 L2 norm 为 O(1/ log X)；第二项为 O(1/     log X)。因此(12)、(13) 对 W 同样成立。
+~~~~
+
+</details>
+
+实例见 `AC.Small.mean64`、`AC.Small.avg64`、`AC.Small.mixed2`。
+
+## F8 · `AC.Limit.I4a_of_Chamizo`
+
+[`A303656lean/DensityZero.lean` L16](A303656lean/DensityZero.lean#L16)
+
+```lean
+theorem I4a_of_Chamizo (hc : Corr.Chamizo2022) (q : ℕ+) {τ : ℝ} (ht : 0 < τ) :
+    limsup window atTop ≤ H.real (small q τ) + (C - second q) / τ^2
+```
+
+```text
+AC.Limit.I4a_of_Chamizo : AC.Corr.Chamizo2022 →
+  ∀ (q : ℕ+) {τ : ℝ},
+    0 < τ →
+      Filter.limsup AC.Limit.window Filter.atTop ≤
+        AC.Limit.H.real (AC.Limit.small q τ) + (AC.Limit.C - AC.Limit.second q) / τ ^ 2
+```
+
+[`analysis/wave3/R1/card.md` L17–21](../../../analysis/wave3/R1/card.md#L17-L21)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
+~~~~
+
+[原文 PDF 第 30 页 L36–51（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。用 I3_of_Chamizo 与已有 I4a_difference。τ 和 q 均为固定参数，收敛时不移动门槛。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 30 页 L36–51 原文摘录</summary>
+
+~~~~text
+36 | 更具体地，记 C = kF k22 。对每个 fixed q 和 fixed τ > 0，
+37 |                                                                                    2
+38 |                              1                                     C − kfq k2
+39 |                    lim sup     #{n ∈ IX : R(n) = 0} ≤ H{fq ≤ τ } +            .                (I.4a)
+40 |                      X       X                                        τ2
+41 |
+42 | 证明。 对 bounded Lipschitz function ϕ，固定 q 后，Cauchy–Schwarz 给出
+43 |
+44 |                     |EX ϕ(W ) − EX ϕ(fq )| ≤ (1 + o(1)) Lip(ϕ) kW − fq k2,X .
+45 |                                                       R
+46 | 固定 q 时整数 residue classes equidistribute，因此第二项趋于 ϕ(fq ) dH。先 X → ∞，再沿
+47 | factorial moduli 令 q → ∞，利用 (I.3) 和 fq → F in L2 ，得到 weak convergence。
+48 | 例如用 ϕε (t) = max(0, 1 − t/ε)，有 1W =0 ≤ ϕε (W )。先取 X → ∞，再取 ε ↓ 0，dominated
+49 | convergence 给出 (I.4)。这没有把 shrinking threshold 放进 qualitative L2 estimate。
+50 | (I.4a) 直接来自：在 W = 0, fq > τ 上有 |W − fq |2 > τ 2 ，然后使用 (I.3) 与 finite‑quotient
+51 | equidistribution。
+~~~~
+
+</details>
+
+实例见 `AC.Small.threshold120`、`AC.Small.mask_test`、`AC.Small.mixed2`。
+
+## F8 · `AC.Limit.density_zero_of_LP`
+
+[`A303656lean/DensityZero.lean` L20](A303656lean/DensityZero.lean#L20)
+
+```lean
+theorem density_zero_of_LP (hp : Tail.PS02) (hc : Corr.Chamizo2022)
+    (hl : Local.LP) : DensityZero
+```
+
+```text
+AC.Limit.density_zero_of_LP : AC.Tail.PS02 → AC.Corr.Chamizo2022 → AC.Local.LP → AC.Limit.DensityZero
+```
+
+[`analysis/wave3/R2/card.md` L9–10](../../../analysis/wave3/R2/card.md#L9-L10)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+| **Smooth-order input** | **FIXABLE.** Pomerance–Shparlinski’s Theorem 3 has lower endpoint \(\exp\sqrt{\log x\,\log\log x}\). Printed p. 344 gives base 2 and p. 346 supplies the fixed-base extension. A2’s narrower working range suffices. The frozen correction also repairs the supporting shell endpoint and treats bounded \(u\) separately. [Published theorem](https://math.dartmouth.edu/~carlp/PDF/paper128.pdf#page=7) · [Frozen correction](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L54) |
+~~~~
+
+[`analysis/wave3/R1/card.md` L17–21](../../../analysis/wave3/R1/card.md#L17-L21)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
+~~~~
+
+[原文 PDF 第 30 页 L53–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。由 PS02 得到 POS↔LP，由 Chamizo2022 得到 V。按原项目 DensityZero 定义对 [1,N] 除以 N。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 30 页 L53–58 原文摘录</summary>
+
+~~~~text
+53 | I3：R1‑c 的结论. [CONDITIONAL (POS)]
+54 | 若 H(F = 0) = 0，则
+55 |                                  #{n ∈ [X, 2X] : R(n) = 0} = o(X).
+56 |
+57 | 对 dyadic intervals 求和也得到 #{n ≤ N : R(n) = 0} = o(N )。因此 R1‑c 可以接受；该论证不
+58 | 给 effective exceptional‑set rate。
+~~~~
+
+</details>
+
+实例见 `AC.Small.finite_inputs`、`AC.Small.profinite120`、`AC.Small.sparse_window`。
+
+## F8 · `AC.Limit.density_zero_of_NoCover`
+
+[`A303656lean/DensityZero.lean` L24](A303656lean/DensityZero.lean#L24)
+
+```lean
+theorem density_zero_of_NoCover (hp : Tail.PS02) (hc : Corr.Chamizo2022)
+    (hn : NoCover) : DensityZero
+```
+
+```text
+AC.Limit.density_zero_of_NoCover : AC.Tail.PS02 → AC.Corr.Chamizo2022 → AC.NoCover → AC.Limit.DensityZero
+```
+
+[`analysis/wave3/R2/card.md` L9–10](../../../analysis/wave3/R2/card.md#L9-L10)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+| **Smooth-order input** | **FIXABLE.** Pomerance–Shparlinski’s Theorem 3 has lower endpoint \(\exp\sqrt{\log x\,\log\log x}\). Printed p. 344 gives base 2 and p. 346 supplies the fixed-base extension. A2’s narrower working range suffices. The frozen correction also repairs the supporting shell endpoint and treats bounded \(u\) separately. [Published theorem](https://math.dartmouth.edu/~carlp/PDF/paper128.pdf#page=7) · [Frozen correction](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L54) |
+~~~~
+
+[`analysis/wave3/R1/card.md` L17–21](../../../analysis/wave3/R1/card.md#L17-L21)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
+~~~~
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L46–54](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L46-L54)
+
+~~~~text
+Notation: `f_q` is the eventual-power local density profile at level `q`, and
+`f_∞` its profinite limit. LP means `f_q(a) > 0` for every `q` and every
+`a mod q`. POS means `f_∞ > 0` Haar-almost everywhere.
+
+| Step | Statement | Review status |
+|---|---|---|
+| V | `limsup_{X→∞} X⁻¹ #(E ∩ [X, 2X]) ≤ H(f_∞ = 0)`; hence POS ⇒ density(E) = 0 | AI-refereed (wave 3 R1: ACCEPT) |
+| A2 | `{f_∞ = 0} = ∪_q {f_q = 0}` Haar-a.e.; hence POS ⇔ LP | AI-refereed (wave 3 R2: ACCEPT with corrected literature scope; uses Pomerance–Shparlinski smooth orders). Deepest step; human review recommended |
+| P1, forward direction | `f_q(a) = 0` ⇒ some parity class that is not killed by the 2-adic and prime-3 conditions is covered by inert fibres. Hence (N) ⇒ LP, without C21 | PROVED (wave 3 R4: ACCEPT). The single-class converse is **UNJUSTIFIED** (not false); see §2.4 |
+~~~~
+
+[原文 PDF 第 30 页 L53–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。从 (N) 到 LP 仅用原已证正向蕴含，再应用上式。不使用单覆盖类的逆命题。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 30 页 L53–58 原文摘录</summary>
+
+~~~~text
+53 | I3：R1‑c 的结论. [CONDITIONAL (POS)]
+54 | 若 H(F = 0) = 0，则
+55 |                                  #{n ∈ [X, 2X] : R(n) = 0} = o(X).
+56 |
+57 | 对 dyadic intervals 求和也得到 #{n ≤ N : R(n) = 0} = o(N )。因此 R1‑c 可以接受；该论证不
+58 | 给 effective exceptional‑set rate。
+~~~~
+
+</details>
+
+实例见 `AC.Small.finite_inputs`、`AC.Small.restricted_tail`、`AC.Small.panelQ`、`AC.Small.rate32`。
+
+## F8 · `AC.Limit.density_zero`
+
+[`A303656lean/DensityZero.lean` L28](A303656lean/DensityZero.lean#L28)
+
+```lean
+theorem density_zero (hp : Tail.PS02) (hc : Corr.Chamizo2022)
+    (old : OldCertificate) (tail : TailCondition) : DensityZero
+```
+
+```text
+AC.Limit.density_zero : AC.Tail.PS02 → AC.Corr.Chamizo2022 → AC.OldCertificate → AC.TailCondition → AC.Limit.DensityZero
+```
+
+[`analysis/wave3/R2/card.md` L9–10](../../../analysis/wave3/R2/card.md#L9-L10)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+| **Smooth-order input** | **FIXABLE.** Pomerance–Shparlinski’s Theorem 3 has lower endpoint \(\exp\sqrt{\log x\,\log\log x}\). Printed p. 344 gives base 2 and p. 346 supplies the fixed-base extension. A2’s narrower working range suffices. The frozen correction also repairs the supporting shell endpoint and treats bounded \(u\) separately. [Published theorem](https://math.dartmouth.edu/~carlp/PDF/paper128.pdf#page=7) · [Frozen correction](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L54) |
+~~~~
+
+[`analysis/wave3/R1/card.md` L17–21](../../../analysis/wave3/R1/card.md#L17-L21)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
+~~~~
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L458–460](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L458-L460)
+
+~~~~text
+**FINITE COMPUTATION（用同一小素数的轨道收紧旧集）**　在 (14) 中，同样取 $\lambda=0.78$，把小面板各轮的二阶矩进一步用 §9.4 的逐轮证书控制，再用仅含二阶矩与 $A_k$ 的正部不等式。四个 $K_O$ 分别小于 $.388184,.691321,.798137,.570077$，最小余量大于 $.044409$。这些数是 refined_cap.py 的 orbit 参数和 reserve.py 的结果。因而上文的条件命题还有一个稍宽的版本。
+
+**CONDITIONAL**　唯一的额外假设为「对每个只含 $p>10^7$ 的有限惰性素数集 $V$，在 schedule C 下令 $\bar w_p=1/H_p$，仅以 $V$ 的对角线与 $V$ 内有序异素数 pair 按 (9) 计费，所得 $\sum_k\Psi_{V,k}/[4\delta_k(1-\delta_k)]<0.044$。」由 (14)，总坏质量小于 $.798137+.044/.22=.998137<1$，故 (N) 成立。证明对扩展族的所有早期 targets 同时有效。这条假设目前仍然缺失。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/TARGET.md` L46–54](../../../analysis/persistent/n-tail-20261213/TARGET.md#L46-L54)
+
+~~~~text
+ \Psi_{V,k}=\sum_{p\in V\cap R_k}\frac{I(J_p)\bar w_p}{L_p}
+ +\sum_{\substack{p,q\in V\cap R_k\\p\ne q}} I(J_p\cup J_q) C_{pq},\qquad
+ B_V=\sum_{k=1}^n\frac{\Psi_{V,k}}{4\delta_k(1-\delta_k)} .
+$$
+**T · UNRESOLVED**，§10 最后一条 CONDITIONAL 的假设逐字为
+
+> 对每个只含 $p>10^7$ 的有限惰性素数集 $V$，在 schedule C 下令 $\bar w_p=1/H_p$，仅以 $V$ 的对角线与 $V$ 内有序异素数 pair 按 (9) 计费，所得 $\sum_k\Psi_{V,k}/[4\delta_k(1-\delta_k)]<0.044$。
+
+$V=\varnothing$ 费用为零。并入旧面板不会改变任何一项。截断按 $p$ 的值实施，所有 top 均计，包括 $\ell=3$。同轮 pair 在 Haar 上条件于共同低位后计算两个比例的乘积，只对支撑并集付一次 inflation。§§3–4 用全部先前新旧 targets 决定的自适应 $P_{k-1}$，以 (4) 回到 Haar，不在 $P_{k-1}$ 内假设独立。不得丢掉 P-z0 的整线或由 P-proj 误推投影界。
+~~~~
+
+[原文 PDF 第 30 页 L53–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。用 tail_implies_N 将 OldCertificate 和 TailCondition 转成 NoCover。除两项已声明的解析文献输入和这两项既有条件外无其他前提。没有在 Lean 中验算 10⁷ 数值证书。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 30 页 L53–58 原文摘录</summary>
+
+~~~~text
+53 | I3：R1‑c 的结论. [CONDITIONAL (POS)]
+54 | 若 H(F = 0) = 0，则
+55 |                                  #{n ∈ [X, 2X] : R(n) = 0} = o(X).
+56 |
+57 | 对 dyadic intervals 求和也得到 #{n ≤ N : R(n) = 0} = o(N )。因此 R1‑c 可以接受；该论证不
+58 | 给 effective exceptional‑set rate。
+~~~~
+
+</details>
+
+实例见 `AC.Small.finite_inputs`、`AC.Small.restricted_tail`、`AC.Small.avg64`、`AC.Small.sparse_window`。
+
+## F8 · `AC.Tail.ps_bounded`
+
+[`A303656lean/BoundedPS.lean` L19](A303656lean/BoundedPS.lean#L19)
+
+```lean
+theorem ps_bounded {x y U : ℝ} (hy : 1 < y) (hxy : y ≤ x)
+    (hu : log x / log y ≤ U) :
+    ((psPrimes x y).card:ℝ) ≤ 2 / Dickman.rho (U/2) * psMain x y
+```
+
+```text
+@AC.Tail.ps_bounded : ∀ {x y U : ℝ},
+  1 < y →
+    y ≤ x → Real.log x / Real.log y ≤ U → ↑(AC.Tail.psPrimes x y).card ≤ 2 / AC.Dickman.rho (U / 2) * AC.Tail.psMain x y
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L54–57](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L54-L57)
+
+~~~~text
+### 2.2 Theorem 3 的内部参数
+
+先对 \(1\le u\le4\) 使用 trivial bound：连续正函数
+\(u\rho(u/2)/\log(2u)\) 在此 compact interval 上有正下界。
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L7–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L27)
+
+~~~~text
+Primary source 为 Carl Pomerance–Igor E. Shparlinski, *Smooth Orders and Cryptographic Applications*, ANTS-V, LNCS 2369 (2002), 338–348：<https://math.dartmouth.edu/~carlp/PDF/paper128.pdf>。Theorem 3 在 printed p. 344；fixed integer base 扩展在 printed p. 346。原 PDF 已重读，并已用页面截图核对根号跨度。
+
+## 一、可替换原引用的最小段落
+
+固定整数 \(b\ge2\)，令
+
+\[
+ L_b(x,y)=\#\{p\le x:p\nmid b,\ P^+(\operatorname{ord}_p b)\le y\},
+ \qquad u=\frac{\log x}{\log y}.
+\]
+
+Pomerance–Shparlinski Theorem 3（原文先写 \(b=2\)，printed p. 346 明确允许 fixed integer base）给出
+
+\[
+ L_b(x,y)\ll_b \frac{u\rho(u/2)}{\log(2u)}\pi(x),
+ \qquad \exp\!\sqrt{\log x\,\log\log x}\le y\le x.
+ \tag{PS}
+\]
+
+这里根号覆盖整个 \(\log x\,\log\log x\)。若本文仅在较窄的
+\(y\ge\exp(\sqrt{\log x}\,\log\log x)\) 范围使用它，则这个使用仍然有效，但必须称为原定理的 corollary，不能把较窄范围误写成原文范围。所有 \(\ll_b\) 常数只依赖固定的 \(b\)。
+~~~~
+
+在 1<y≤x、log x / log y≤U 上，ρ 的正性及单调性给出 2/ρ(U/2) 的显式统一常数。U=4 时由 ρ(2)=1−log 2 取 7。无需根号条件，包含修正稿所需的整个有界参数区间。没有将固定 U 的常数用于无界 u。
+
+实例见 `AC.Small.ps_endpoint`、`AC.Small.ps_seven`。
+
+## F8 · `AC.Tail.ps_four`
+
+[`A303656lean/BoundedPS.lean` L33](A303656lean/BoundedPS.lean#L33)
+
+```lean
+theorem ps_four {x y : ℝ} (hy : 1 < y) (hxy : y ≤ x) (hu : log x / log y ≤ 4) :
+    ((psPrimes x y).card:ℝ) ≤ 7 * psMain x y
+```
+
+```text
+@AC.Tail.ps_four : ∀ {x y : ℝ},
+  1 < y → y ≤ x → Real.log x / Real.log y ≤ 4 → ↑(AC.Tail.psPrimes x y).card ≤ 7 * AC.Tail.psMain x y
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L54–57](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L54-L57)
+
+~~~~text
+### 2.2 Theorem 3 的内部参数
+
+先对 \(1\le u\le4\) 使用 trivial bound：连续正函数
+\(u\rho(u/2)/\log(2u)\) 在此 compact interval 上有正下界。
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L7–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L27)
+
+~~~~text
+Primary source 为 Carl Pomerance–Igor E. Shparlinski, *Smooth Orders and Cryptographic Applications*, ANTS-V, LNCS 2369 (2002), 338–348：<https://math.dartmouth.edu/~carlp/PDF/paper128.pdf>。Theorem 3 在 printed p. 344；fixed integer base 扩展在 printed p. 346。原 PDF 已重读，并已用页面截图核对根号跨度。
+
+## 一、可替换原引用的最小段落
+
+固定整数 \(b\ge2\)，令
+
+\[
+ L_b(x,y)=\#\{p\le x:p\nmid b,\ P^+(\operatorname{ord}_p b)\le y\},
+ \qquad u=\frac{\log x}{\log y}.
+\]
+
+Pomerance–Shparlinski Theorem 3（原文先写 \(b=2\)，printed p. 346 明确允许 fixed integer base）给出
+
+\[
+ L_b(x,y)\ll_b \frac{u\rho(u/2)}{\log(2u)}\pi(x),
+ \qquad \exp\!\sqrt{\log x\,\log\log x}\le y\le x.
+ \tag{PS}
+\]
+
+这里根号覆盖整个 \(\log x\,\log\log x\)。若本文仅在较窄的
+\(y\ge\exp(\sqrt{\log x}\,\log\log x)\) 范围使用它，则这个使用仍然有效，但必须称为原定理的 corollary，不能把较窄范围误写成原文范围。所有 \(\ll_b\) 常数只依赖固定的 \(b\)。
+~~~~
+
+在 1<y≤x、log x / log y≤U 上，ρ 的正性及单调性给出 2/ρ(U/2) 的显式统一常数。U=4 时由 ρ(2)=1−log 2 取 7。无需根号条件，包含修正稿所需的整个有界参数区间。没有将固定 U 的常数用于无界 u。
+
+实例见 `AC.Small.ps_endpoint`、`AC.Small.ps_seven`。
+
+## F8 · `AC.Tail.Sieve.ramanujan_inner`
+
+[`A303656lean/SieveDiagonal.lean` L49](A303656lean/SieveDiagonal.lean#L49)
+
+```lean
+theorem ramanujan_inner {r s : ℕ} (hr : 0 < r) (hs : 0 < s) :
+    (∑ d ∈ r.divisors, ∑ e ∈ s.divisors,
+      (μ (r/d):ℝ) * (μ (s/e):ℝ) * d.gcd e) =
+    (r.totient:ℝ) * bit (r=s)
+```
+
+```text
+@AC.Tail.Sieve.ramanujan_inner : ∀ {r s : ℕ},
+  0 < r →
+    0 < s →
+      ∑ d ∈ r.divisors,
+          ∑ e ∈ s.divisors, ↑(ArithmeticFunction.moebius (r / d)) * ↑(ArithmeticFunction.moebius (s / e)) * ↑(d.gcd e) =
+        ↑r.totient * AC.bit (r = s)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L29-L29)
+
+~~~~text
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+G5 的初等辅助步骤。使用 Selberg 上界筛的平方权，参照锁定的 Mathlib.NumberTheory.SelbergSieve 中的 lambdaSquared_mainSum_eq_diag_quad_form。对密度 1/d 从头用 Möbius 反演及 φ 的求和公式对角化。这里和以下筛法常数均由 Lean 直接证明，修正稿第 29 行给出所需应用，并无这些常数。
+
+实例见 `AC.Small.diagonal35`。
+
+## F8 · `AC.Tail.Sieve.weight_main`
+
+[`A303656lean/SieveDiagonal.lean` L83](A303656lean/SieveDiagonal.lean#L83)
+
+```lean
+theorem weight_main {r s : ℕ} (hr : Squarefree r) (hs : Squarefree s) :
+    (∑ d ∈ r.divisors, ∑ e ∈ s.divisors,
+      weight r d * weight s e / (d.lcm e:ℝ)) ≤ bit (r=s) / r
+```
+
+```text
+@AC.Tail.Sieve.weight_main : ∀ {r s : ℕ},
+  Squarefree r →
+    Squarefree s →
+      ∑ d ∈ r.divisors, ∑ e ∈ s.divisors, AC.Tail.Sieve.weight r d * AC.Tail.Sieve.weight s e / ↑(d.lcm e) ≤
+        AC.bit (r = s) / ↑r
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L29-L29)
+
+~~~~text
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+G5 的初等辅助步骤。使用 Selberg 上界筛的平方权，参照锁定的 Mathlib.NumberTheory.SelbergSieve 中的 lambdaSquared_mainSum_eq_diag_quad_form。对密度 1/d 从头用 Möbius 反演及 φ 的求和公式对角化。这里和以下筛法常数均由 Lean 直接证明，修正稿第 29 行给出所需应用，并无这些常数。
+
+实例见 `AC.Small.diagonal35`。
+
+## F8 · `AC.Tail.Sieve.discrepancy`
+
+[`A303656lean/SieveProgression.lean` L57](A303656lean/SieveProgression.lean#L57)
+
+```lean
+theorem discrepancy {h d : ℕ} (hd : 0 < d) (hc : h.Coprime d) (N : ℕ) :
+    |(∑ j ∈ range N, bit (d ∣ progression h j)) - (N:ℝ)/d| ≤ 1
+```
+
+```text
+@AC.Tail.Sieve.discrepancy : ∀ {h d : ℕ},
+  0 < d → h.Coprime d → ∀ (N : ℕ), |∑ j ∈ Finset.range N, AC.bit (d ∣ AC.Tail.Sieve.progression h j) - ↑N / ↑d| ≤ 1
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L29-L29)
+
+~~~~text
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+h 与 d 互素时，d∣1+hj 的计数和 N/d 相差至多 1。这里只计 j=0,…,N−1，包含零点。
+
+实例见 `AC.Small.discrepancy15`。
+
+## F8 · `AC.Tail.Sieve.square_sum`
+
+[`A303656lean/SieveQuadratic.lean` L66](A303656lean/SieveQuadratic.lean#L66)
+
+```lean
+theorem square_sum {h z : ℕ} (s : Finset ℕ)
+    (hs : ∀ r ∈ s, Squarefree r ∧ h.Coprime r ∧ r ≤ z) (N : ℕ) :
+    (∑ j ∈ range N, (∑ r ∈ s, row r (progression h j))^2) ≤
+      (N:ℝ)*normalizer s + (z:ℝ)^4
+```
+
+```text
+@AC.Tail.Sieve.square_sum : ∀ {h z : ℕ} (s : Finset ℕ),
+  (∀ r ∈ s, Squarefree r ∧ h.Coprime r ∧ r ≤ z) →
+    ∀ (N : ℕ),
+      ∑ j ∈ Finset.range N, (∑ r ∈ s, AC.Tail.Sieve.row r (AC.Tail.Sieve.progression h j)) ^ 2 ≤
+        ↑N * AC.Tail.Sieve.normalizer s + ↑z ^ 4
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L29-L29)
+
+~~~~text
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+对 squarefree r≤z 且 p∤r 求和。用逐项绝对值和约数个数给出 z⁴ 的余项。去掉 p 的倍数，再以平方倒数和估计非 squarefree 项，得到 G≥log(z+1)/8。
+
+实例见 `AC.Small.sieve13`。
+
+## F8 · `AC.Tail.Sieve.sift_bound`
+
+[`A303656lean/SieveQuadratic.lean` L94](A303656lean/SieveQuadratic.lean#L94)
+
+```lean
+theorem sift_bound {h z N : ℕ} (s : Finset ℕ)
+    (hs : ∀ r ∈ s, Squarefree r ∧ h.Coprime r ∧ r ≤ z)
+    (t : Finset ℕ) (ht : ∀ j ∈ t,
+      j < N ∧ z < progression h j ∧ (progression h j).Prime) :
+    (t.card:ℝ)*normalizer s^2 ≤ (N:ℝ)*normalizer s + (z:ℝ)^4
+```
+
+```text
+@AC.Tail.Sieve.sift_bound : ∀ {h z N : ℕ} (s : Finset ℕ),
+  (∀ r ∈ s, Squarefree r ∧ h.Coprime r ∧ r ≤ z) →
+    ∀ (t : Finset ℕ),
+      (∀ j ∈ t, j < N ∧ z < AC.Tail.Sieve.progression h j ∧ Nat.Prime (AC.Tail.Sieve.progression h j)) →
+        ↑t.card * AC.Tail.Sieve.normalizer s ^ 2 ≤ ↑N * AC.Tail.Sieve.normalizer s + ↑z ^ 4
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L29-L29)
+
+~~~~text
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+对 squarefree r≤z 且 p∤r 求和。用逐项绝对值和约数个数给出 z⁴ 的余项。去掉 p 的倍数，再以平方倒数和估计非 squarefree 项，得到 G≥log(z+1)/8。
+
+实例见 `AC.Small.sieve13`。
+
+## F8 · `AC.Tail.Sieve.levels_bound`
+
+[`A303656lean/SieveMass.lean` L110](A303656lean/SieveMass.lean#L110)
+
+```lean
+theorem levels_bound {p : ℕ} (hp : p.Prime) (z : ℕ) :
+    log ((z:ℝ)+1) ≤ 8 * normalizer (levels p z)
+```
+
+```text
+@AC.Tail.Sieve.levels_bound : ∀ {p : ℕ},
+  Nat.Prime p → ∀ (z : ℕ), Real.log (↑z + 1) ≤ 8 * AC.Tail.Sieve.normalizer (AC.Tail.Sieve.levels p z)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L29-L29)
+
+~~~~text
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+对 squarefree r≤z 且 p∤r 求和。用逐项绝对值和约数个数给出 z⁴ 的余项。去掉 p 的倍数，再以平方倒数和估计非 squarefree 项，得到 G≥log(z+1)/8。
+
+实例见 `AC.Small.sieve13`。
+
+## F8 · `AC.Tail.Sieve.sift_primes`
+
+[`A303656lean/SievePrimes.lean` L21](A303656lean/SievePrimes.lean#L21)
+
+```lean
+theorem sift_primes {p z : ℕ} (hp : p.Prime) (hz : 0 < z) (k N : ℕ)
+    (s : Finset ℕ) (hs : ∀ n ∈ s, n.Prime ∧ (n-1)/p^k < N ∧ p^k ∣ n-1) :
+    (s.card:ℝ) ≤ z + (N:ℝ) / normalizer (levels p z) + (z:ℝ)^4
+```
+
+```text
+@AC.Tail.Sieve.sift_primes : ∀ {p z : ℕ},
+  Nat.Prime p →
+    0 < z →
+      ∀ (k N : ℕ) (s : Finset ℕ),
+        (∀ n ∈ s, Nat.Prime n ∧ (n - 1) / p ^ k < N ∧ p ^ k ∣ n - 1) →
+          ↑s.card ≤ ↑z + ↑N / AC.Tail.Sieve.normalizer (AC.Tail.Sieve.levels p z) + ↑z ^ 4
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L29-L29)
+
+~~~~text
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+用于 p−1 的光滑因子计数。取 z=⌊x^(1/16)⌋，得到 Brun–Titchmarsh 上界所需的素数幂特例。对 1<x、ℓ 素、ℓ^k≤√x 的整段使用同一常数 264，也可对任意子集使用。
+
+实例见 `AC.Small.bt4`、`AC.Small.sieve13`。
+
+## F8 · `AC.Tail.Sieve.prime_progression`
+
+[`A303656lean/SievePrimes.lean` L88](A303656lean/SievePrimes.lean#L88)
+
+```lean
+theorem prime_progression {x : ℝ} (hx : 1 < x) {p : ℕ} (hp : p.Prime)
+    (k : ℕ) (hm : (↑(p^k:ℕ):ℝ) ≤ √x) (s : Finset ℕ)
+    (hs : ∀ n ∈ s, n.Prime ∧ (n:ℝ) ≤ x ∧ p^k ∣ n-1) :
+    (s.card:ℝ) ≤ 264 * x / (↑(p^k:ℕ):ℝ) / log x
+```
+
+```text
+@AC.Tail.Sieve.prime_progression : ∀ {x : ℝ},
+  1 < x →
+    ∀ {p : ℕ},
+      Nat.Prime p →
+        ∀ (k : ℕ),
+          ↑(p ^ k) ≤ √x →
+            ∀ (s : Finset ℕ),
+              (∀ n ∈ s, Nat.Prime n ∧ ↑n ≤ x ∧ p ^ k ∣ n - 1) → ↑s.card ≤ 264 * x / ↑(p ^ k) / Real.log x
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L29-L29)
+
+~~~~text
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+用于 p−1 的光滑因子计数。取 z=⌊x^(1/16)⌋，得到 Brun–Titchmarsh 上界所需的素数幂特例。对 1<x、ℓ 素、ℓ^k≤√x 的整段使用同一常数 264，也可对任意子集使用。
+
+实例见 `AC.Small.bt4`、`AC.Small.sieve13`。
+
+## F8 · `AC.Tail.Sieve.valuation_cap`
+
+[`A303656lean/PowerLevels.lean` L27](A303656lean/PowerLevels.lean#L27)
+
+```lean
+theorem valuation_cap {x : ℝ} {l d : ℕ} (hl : l.Prime) (hm : (l:ℝ) ≤ √x)
+    (hd : 0 < d) (hx : (d:ℝ) ≤ x) :
+    d.factorization l ≤ 3 * min (d.factorization l) (height x l)
+```
+
+```text
+@AC.Tail.Sieve.valuation_cap : ∀ {x : ℝ} {l d : ℕ},
+  Nat.Prime l → ↑l ≤ √x → 0 < d → ↑d ≤ x → d.factorization l ≤ 3 * min (d.factorization l) (AC.Tail.Sieve.height x l)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L29-L29)
+
+~~~~text
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+d∣p−1，ℓ≤√x 为素数，K=⌊log_ℓ⌊√x⌋⌋。由 ℓ^(2(K+1))>x 得 vℓ(d)≤3 min(vℓ(d),K)。因此只需对 ℓ,…,ℓ^K 的等差数列求和，逐项套用 264 界，再用有限几何和 ≤2/ℓ。
+
+实例见 `AC.Small.power17`。
+
+## F8 · `AC.Tail.Sieve.valuation_charge`
+
+[`A303656lean/PowerLevels.lean` L42](A303656lean/PowerLevels.lean#L42)
+
+```lean
+theorem valuation_charge {x : ℝ} {l d p : ℕ} (hl : l.Prime) (hm : (l:ℝ) ≤ √x)
+    (hd : 0 < d) (hx : (d:ℝ) ≤ x) (ht : d ∣ p-1) :
+    (d.factorization l:ℝ) ≤ 3 * occurrences x l p
+```
+
+```text
+@AC.Tail.Sieve.valuation_charge : ∀ {x : ℝ} {l d p : ℕ},
+  Nat.Prime l → ↑l ≤ √x → 0 < d → ↑d ≤ x → d ∣ p - 1 → ↑(d.factorization l) ≤ 3 * AC.Tail.Sieve.occurrences x l p
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L29-L29)
+
+~~~~text
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+d∣p−1，ℓ≤√x 为素数，K=⌊log_ℓ⌊√x⌋⌋。由 ℓ^(2(K+1))>x 得 vℓ(d)≤3 min(vℓ(d),K)。因此只需对 ℓ,…,ℓ^K 的等差数列求和，逐项套用 264 界，再用有限几何和 ≤2/ℓ。
+
+实例见 `AC.Small.power17`。
+
+## F8 · `AC.Tail.Sieve.total_occurrences`
+
+[`A303656lean/PowerLevels.lean` L75](A303656lean/PowerLevels.lean#L75)
+
+```lean
+theorem total_occurrences {x : ℝ} {l : ℕ} (hx : 1 < x) (hl : l.Prime) (hm : (l:ℝ) ≤ √x)
+    (s : Finset ℕ) (hs : ∀ p ∈ s, p.Prime ∧ (p:ℝ) ≤ x) :
+    ∑ p ∈ s, occurrences x l p ≤ 528 * x / log x / l
+```
+
+```text
+@AC.Tail.Sieve.total_occurrences : ∀ {x : ℝ} {l : ℕ},
+  1 < x →
+    Nat.Prime l →
+      ↑l ≤ √x →
+        ∀ (s : Finset ℕ),
+          (∀ p ∈ s, Nat.Prime p ∧ ↑p ≤ x) → ∑ p ∈ s, AC.Tail.Sieve.occurrences x l p ≤ 528 * x / Real.log x / ↑l
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L29-L29)
+
+~~~~text
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+d∣p−1，ℓ≤√x 为素数，K=⌊log_ℓ⌊√x⌋⌋。由 ℓ^(2(K+1))>x 得 vℓ(d)≤3 min(vℓ(d),K)。因此只需对 ℓ,…,ℓ^K 的等差数列求和，逐项套用 264 界，再用有限几何和 ≤2/ℓ。
+
+实例见 `AC.Small.power17`。
+
+## F8 · `AC.Tail.Sieve.smooth_log`
+
+[`A303656lean/PowerLevels.lean` L100](A303656lean/PowerLevels.lean#L100)
+
+```lean
+theorem smooth_log {x : ℝ} {p d y : ℕ} (hy : (y:ℝ) ≤ √x)
+    (hd : 0 < d) (hx : (d:ℝ) ≤ x) (ht : d ∣ p-1)
+    (hs : ∀ l ∈ d.primeFactors, l ≤ y) :
+    log d ≤ ∑ l ∈ Nat.primesLE y, 3 * occurrences x l p * log l
+```
+
+```text
+@AC.Tail.Sieve.smooth_log : ∀ {x : ℝ} {p d y : ℕ},
+  ↑y ≤ √x →
+    0 < d →
+      ↑d ≤ x →
+        d ∣ p - 1 →
+          (∀ l ∈ d.primeFactors, l ≤ y) →
+            Real.log ↑d ≤ ∑ l ∈ y.primesLE, 3 * AC.Tail.Sieve.occurrences x l p * Real.log ↑l
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L29-L29)
+
+~~~~text
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L11–24](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L11-L24)
+
+~~~~text
+固定整数 \(b\ge2\)，令
+
+\[
+ L_b(x,y)=\#\{p\le x:p\nmid b,\ P^+(\operatorname{ord}_p b)\le y\},
+ \qquad u=\frac{\log x}{\log y}.
+\]
+
+Pomerance–Shparlinski Theorem 3（原文先写 \(b=2\)，printed p. 346 明确允许 fixed integer base）给出
+
+\[
+ L_b(x,y)\ll_b \frac{u\rho(u/2)}{\log(2u)}\pi(x),
+ \qquad \exp\!\sqrt{\log x\,\log\log x}\le y\le x.
+ \tag{PS}
+\]
+~~~~
+
+对任意整值选择 d(p)∣p−1，利用乘积的对数展开、截断后的估计、∑_{ℓ≤y} log ℓ/ℓ≤2 log y 逐项求和。对 y≤√x 的光滑 d(p) 得 ∑ log d(p)≤3168 x log y/log x。此处是 (PS) 弱推论所需的初等步骤，无需假设原文中更强的渐近式。
+
+实例见 `AC.Small.log17`、`AC.Small.power17`。
+
+## F8 · `AC.Tail.Sieve.log_moment`
+
+[`A303656lean/PowerLevels.lean` L116](A303656lean/PowerLevels.lean#L116)
+
+```lean
+theorem log_moment {x : ℝ} {y : ℕ} (hx : 1 < x) (hy : (y:ℝ) ≤ √x) (hy' : 0 < y)
+    (s : Finset ℕ) (d : ℕ → ℕ) (hs : ∀ p ∈ s, p.Prime ∧ (p:ℝ) ≤ x ∧
+      0 < d p ∧ d p ∣ p-1 ∧ ∀ l ∈ (d p).primeFactors, l ≤ y) :
+    ∑ p ∈ s, log (d p) ≤ 3168 * x / log x * log y
+```
+
+```text
+@AC.Tail.Sieve.log_moment : ∀ {x : ℝ} {y : ℕ},
+  1 < x →
+    ↑y ≤ √x →
+      0 < y →
+        ∀ (s : Finset ℕ) (d : ℕ → ℕ),
+          (∀ p ∈ s, Nat.Prime p ∧ ↑p ≤ x ∧ 0 < d p ∧ d p ∣ p - 1 ∧ ∀ l ∈ (d p).primeFactors, l ≤ y) →
+            ∑ p ∈ s, Real.log ↑(d p) ≤ 3168 * x / Real.log x * Real.log ↑y
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L29-L29)
+
+~~~~text
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L11–24](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L11-L24)
+
+~~~~text
+固定整数 \(b\ge2\)，令
+
+\[
+ L_b(x,y)=\#\{p\le x:p\nmid b,\ P^+(\operatorname{ord}_p b)\le y\},
+ \qquad u=\frac{\log x}{\log y}.
+\]
+
+Pomerance–Shparlinski Theorem 3（原文先写 \(b=2\)，printed p. 346 明确允许 fixed integer base）给出
+
+\[
+ L_b(x,y)\ll_b \frac{u\rho(u/2)}{\log(2u)}\pi(x),
+ \qquad \exp\!\sqrt{\log x\,\log\log x}\le y\le x.
+ \tag{PS}
+\]
+~~~~
+
+对任意整值选择 d(p)∣p−1，利用乘积的对数展开、截断后的估计、∑_{ℓ≤y} log ℓ/ℓ≤2 log y 逐项求和。对 y≤√x 的光滑 d(p) 得 ∑ log d(p)≤3168 x log y/log x。此处是 (PS) 弱推论所需的初等步骤，无需假设原文中更强的渐近式。
+
+实例见 `AC.Small.log17`、`AC.Small.power17`。
+
+## F8 · `AC.Tail.small_orders`
+
+[`A303656lean/OrderMoment.lean` L28](A303656lean/OrderMoment.lean#L28)
+
+```lean
+theorem small_orders {x y : ℝ} (hx : 0 ≤ x) (s : Finset ℕ)
+    (hs : ∀ p ∈ s, p ∈ psPrimes x y ∧ axis p 5 ≤ orderCut x) :
+    (s.card:ℝ) ≤ 3*√x
+```
+
+```text
+@AC.Tail.small_orders : ∀ {x y : ℝ},
+  0 ≤ x →
+    ∀ (s : Finset ℕ), (∀ p ∈ s, p ∈ AC.Tail.psPrimes x y ∧ AC.Local.axis p 5 ≤ AC.Tail.orderCut x) → ↑s.card ≤ 3 * √x
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L29-L29)
+
+~~~~text
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L88–100](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L88-L100)
+
+~~~~text
+### 3.1 Exact-order harmonic estimate
+
+固定 \(t\ge2\)，把 order 恰为 \(t\) 的 primes 排为 \(p_1<\cdots<p_J\)。因为 \(p_j\equiv1\pmod t\)，所以 \(p_j\ge jt+1\)；又因 \(\prod_jp_j\mid b^t-1\)，所以
+\(J\log(t+1)\le t\log b\)。因此
+
+\[
+ \sum_{\operatorname{ord}_p b=t}\frac1p
+ \le\frac{1+\log(\max(1,J))}{t}
+ \ll_b\frac{\log(2t)}t.
+ \tag{E}
+\]
+
+\(t=1\) 只涉及 \(b-1\) 的有限 prime factors，可另吸收。
+~~~~
+
+底数 5，截断在 ⌊x^(1/4)⌋。小阶的素数乘积整除 ∏(5^t−1)，个数≤3√x。大阶贡献至少 log x/4。分别给出 96 和 12672 的计数常数。
+
+实例见 `AC.Small.cut17`。
+
+## F8 · `AC.Tail.small_charge`
+
+[`A303656lean/OrderMoment.lean` L46](A303656lean/OrderMoment.lean#L46)
+
+```lean
+theorem small_charge {x y : ℝ} (hx : 1 < x) (hy : 2 ≤ y) (s : Finset ℕ)
+    (hs : ∀ p ∈ s, p ∈ psPrimes x y ∧ axis p 5 ≤ orderCut x) :
+    (s.card:ℝ) * (log x)^2 ≤ 96*x*log y
+```
+
+```text
+@AC.Tail.small_charge : ∀ {x y : ℝ},
+  1 < x →
+    2 ≤ y →
+      ∀ (s : Finset ℕ),
+        (∀ p ∈ s, p ∈ AC.Tail.psPrimes x y ∧ AC.Local.axis p 5 ≤ AC.Tail.orderCut x) →
+          ↑s.card * Real.log x ^ 2 ≤ 96 * x * Real.log y
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L29-L29)
+
+~~~~text
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L88–100](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L88-L100)
+
+~~~~text
+### 3.1 Exact-order harmonic estimate
+
+固定 \(t\ge2\)，把 order 恰为 \(t\) 的 primes 排为 \(p_1<\cdots<p_J\)。因为 \(p_j\equiv1\pmod t\)，所以 \(p_j\ge jt+1\)；又因 \(\prod_jp_j\mid b^t-1\)，所以
+\(J\log(t+1)\le t\log b\)。因此
+
+\[
+ \sum_{\operatorname{ord}_p b=t}\frac1p
+ \le\frac{1+\log(\max(1,J))}{t}
+ \ll_b\frac{\log(2t)}t.
+ \tag{E}
+\]
+
+\(t=1\) 只涉及 \(b-1\) 的有限 prime factors，可另吸收。
+~~~~
+
+底数 5，截断在 ⌊x^(1/4)⌋。小阶的素数乘积整除 ∏(5^t−1)，个数≤3√x。大阶贡献至少 log x/4。分别给出 96 和 12672 的计数常数。
+
+实例见 `AC.Small.cut17`。
+
+## F8 · `AC.Tail.large_charge`
+
+[`A303656lean/OrderMoment.lean` L61](A303656lean/OrderMoment.lean#L61)
+
+```lean
+theorem large_charge {x y : ℝ} (hx : 1 < x) (hy : 2 ≤ y) (hm : y ≤ √x) (s : Finset ℕ)
+    (hs : ∀ p ∈ s, p ∈ psPrimes x y ∧ orderCut x < axis p 5) :
+    (s.card:ℝ) * (log x)^2 ≤ 12672*x*log y
+```
+
+```text
+@AC.Tail.large_charge : ∀ {x y : ℝ},
+  1 < x →
+    2 ≤ y →
+      y ≤ √x →
+        ∀ (s : Finset ℕ),
+          (∀ p ∈ s, p ∈ AC.Tail.psPrimes x y ∧ AC.Tail.orderCut x < AC.Local.axis p 5) →
+            ↑s.card * Real.log x ^ 2 ≤ 12672 * x * Real.log y
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L29–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L29-L29)
+
+~~~~text
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L88–100](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L88-L100)
+
+~~~~text
+### 3.1 Exact-order harmonic estimate
+
+固定 \(t\ge2\)，把 order 恰为 \(t\) 的 primes 排为 \(p_1<\cdots<p_J\)。因为 \(p_j\equiv1\pmod t\)，所以 \(p_j\ge jt+1\)；又因 \(\prod_jp_j\mid b^t-1\)，所以
+\(J\log(t+1)\le t\log b\)。因此
+
+\[
+ \sum_{\operatorname{ord}_p b=t}\frac1p
+ \le\frac{1+\log(\max(1,J))}{t}
+ \ll_b\frac{\log(2t)}t.
+ \tag{E}
+\]
+
+\(t=1\) 只涉及 \(b-1\) 的有限 prime factors，可另吸收。
+~~~~
+
+底数 5，截断在 ⌊x^(1/4)⌋。小阶的素数乘积整除 ∏(5^t−1)，个数≤3√x。大阶贡献至少 log x/4。分别给出 96 和 12672 的计数常数。
+
+实例见 `AC.Small.cut17`。
+
+## F8 · `AC.Tail.weak_count`
+
+[`A303656lean/OrderMoment.lean` L86](A303656lean/OrderMoment.lean#L86)
+
+```lean
+theorem weak_count {x y : ℝ} (hy : 2 ≤ y) (hxy : y ≤ x) :
+    ((psPrimes x y).card:ℝ) ≤ 12800 * x * log y / (log x)^2
+```
+
+```text
+@AC.Tail.weak_count : ∀ {x y : ℝ},
+  2 ≤ y → y ≤ x → ↑(AC.Tail.psPrimes x y).card ≤ 12800 * x * Real.log y / Real.log x ^ 2
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L7–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L29)
+
+~~~~text
+Primary source 为 Carl Pomerance–Igor E. Shparlinski, *Smooth Orders and Cryptographic Applications*, ANTS-V, LNCS 2369 (2002), 338–348：<https://math.dartmouth.edu/~carlp/PDF/paper128.pdf>。Theorem 3 在 printed p. 344；fixed integer base 扩展在 printed p. 346。原 PDF 已重读，并已用页面截图核对根号跨度。
+
+## 一、可替换原引用的最小段落
+
+固定整数 \(b\ge2\)，令
+
+\[
+ L_b(x,y)=\#\{p\le x:p\nmid b,\ P^+(\operatorname{ord}_p b)\le y\},
+ \qquad u=\frac{\log x}{\log y}.
+\]
+
+Pomerance–Shparlinski Theorem 3（原文先写 \(b=2\)，printed p. 346 明确允许 fixed integer base）给出
+
+\[
+ L_b(x,y)\ll_b \frac{u\rho(u/2)}{\log(2u)}\pi(x),
+ \qquad \exp\!\sqrt{\log x\,\log\log x}\le y\le x.
+ \tag{PS}
+\]
+
+这里根号覆盖整个 \(\log x\,\log\log x\)。若本文仅在较窄的
+\(y\ge\exp(\sqrt{\log x}\,\log\log x)\) 范围使用它，则这个使用仍然有效，但必须称为原定理的 corollary，不能把较窄范围误写成原文范围。所有 \(\ll_b\) 常数只依赖固定的 \(b\)。
+
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L78–86](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L78-L86)
+
+~~~~text
+## 三、uniform harmonic tail 的完整常数检查
+
+目标为
+
+\[
+ M_b(y)=\sum_{\substack{p>y,\ p\nmid b\\P^+(\operatorname{ord}_p b)\le y}}\frac1p\ll_b1
+ \qquad(y\ge2).
+ \tag{H}
+\]
+~~~~
+
+对 2≤y≤x 的全部实参数无条件证明 L₅(x,y)≤12800 x log y/(log x)²。y≤√x 时使用上述两段并以 ⌊y⌋ 计素数，y>√x 时直接用 Chebyshev 上界。只声称所需的弱界，未得到完整 Dickman 因子。
+
+实例见 `AC.Small.ps17`、`AC.Small.log17`、`AC.Small.cut17`。
+
+## F8 · `AC.Tail.weak_of_bound`
+
+[`A303656lean/WeakPS.lean` L27](A303656lean/WeakPS.lean#L27)
+
+```lean
+theorem weak_of_bound {A x₀ : ℝ} (ha : 0 < A) (h : PSBound A x₀) :
+    WeakBound A x₀
+```
+
+```text
+@AC.Tail.weak_of_bound : ∀ {A x₀ : ℝ}, 0 < A → AC.Tail.PSBound A x₀ → AC.Tail.WeakBound A x₀
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L7–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L27)
+
+~~~~text
+Primary source 为 Carl Pomerance–Igor E. Shparlinski, *Smooth Orders and Cryptographic Applications*, ANTS-V, LNCS 2369 (2002), 338–348：<https://math.dartmouth.edu/~carlp/PDF/paper128.pdf>。Theorem 3 在 printed p. 344；fixed integer base 扩展在 printed p. 346。原 PDF 已重读，并已用页面截图核对根号跨度。
+
+## 一、可替换原引用的最小段落
+
+固定整数 \(b\ge2\)，令
+
+\[
+ L_b(x,y)=\#\{p\le x:p\nmid b,\ P^+(\operatorname{ord}_p b)\le y\},
+ \qquad u=\frac{\log x}{\log y}.
+\]
+
+Pomerance–Shparlinski Theorem 3（原文先写 \(b=2\)，printed p. 346 明确允许 fixed integer base）给出
+
+\[
+ L_b(x,y)\ll_b \frac{u\rho(u/2)}{\log(2u)}\pi(x),
+ \qquad \exp\!\sqrt{\log x\,\log\log x}\le y\le x.
+ \tag{PS}
+\]
+
+这里根号覆盖整个 \(\log x\,\log\log x\)。若本文仅在较窄的
+\(y\ge\exp(\sqrt{\log x}\,\log\log x)\) 范围使用它，则这个使用仍然有效，但必须称为原定理的 corollary，不能把较窄范围误写成原文范围。所有 \(\ll_b\) 常数只依赖固定的 \(b\)。
+~~~~
+
+[原文 PDF 第 8 页 L56–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。在修正范围内保持 A 和 x₀，使用已证 psMain_upper。ρ 的二次衰减来自延迟方程，π(x)≤8x/log x 来自 Mathlib 的 Chebyshev 界。推出 H_PS 无额外输入。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 8 页 L56–66 原文摘录</summary>
+
+~~~~text
+56 | PROVED. 引理 8：smooth‑order primes 的 harmonic tail 一致有界
+57 |
+58 | 对固定 b ≥ 2，存在 Kb < ∞，使所有 y ≥ 2 满足
+59 |                                                           X           1
+60 |                                         Mb (y) :=                       ≤ Kb .                                      (9)
+61 |                                                                       p
+62 |                                                         p>y, p-b
+63 |                                                      P + (ordp b)≤y
+64 |
+65 |
+66 | 约定 P + (1) = 1。
+~~~~
+
+</details>
+
+实例见 `AC.Small.ps_seven`、`AC.Small.weak_instance`。
+
+## F8 · `AC.Tail.H_PS_of_PS02`
+
+[`A303656lean/WeakPS.lean` L33](A303656lean/WeakPS.lean#L33)
+
+```lean
+theorem H_PS_of_PS02 (h : PS02) : H_PS
+```
+
+```text
+AC.Tail.H_PS_of_PS02 : AC.Tail.PS02 → AC.Tail.H_PS
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L7–27](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L27)
+
+~~~~text
+Primary source 为 Carl Pomerance–Igor E. Shparlinski, *Smooth Orders and Cryptographic Applications*, ANTS-V, LNCS 2369 (2002), 338–348：<https://math.dartmouth.edu/~carlp/PDF/paper128.pdf>。Theorem 3 在 printed p. 344；fixed integer base 扩展在 printed p. 346。原 PDF 已重读，并已用页面截图核对根号跨度。
+
+## 一、可替换原引用的最小段落
+
+固定整数 \(b\ge2\)，令
+
+\[
+ L_b(x,y)=\#\{p\le x:p\nmid b,\ P^+(\operatorname{ord}_p b)\le y\},
+ \qquad u=\frac{\log x}{\log y}.
+\]
+
+Pomerance–Shparlinski Theorem 3（原文先写 \(b=2\)，printed p. 346 明确允许 fixed integer base）给出
+
+\[
+ L_b(x,y)\ll_b \frac{u\rho(u/2)}{\log(2u)}\pi(x),
+ \qquad \exp\!\sqrt{\log x\,\log\log x}\le y\le x.
+ \tag{PS}
+\]
+
+这里根号覆盖整个 \(\log x\,\log\log x\)。若本文仅在较窄的
+\(y\ge\exp(\sqrt{\log x}\,\log\log x)\) 范围使用它，则这个使用仍然有效，但必须称为原定理的 corollary，不能把较窄范围误写成原文范围。所有 \(\ll_b\) 常数只依赖固定的 \(b\)。
+~~~~
+
+[原文 PDF 第 8 页 L56–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。在修正范围内保持 A 和 x₀，使用已证 psMain_upper。ρ 的二次衰减来自延迟方程，π(x)≤8x/log x 来自 Mathlib 的 Chebyshev 界。推出 H_PS 无额外输入。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 8 页 L56–66 原文摘录</summary>
+
+~~~~text
+56 | PROVED. 引理 8：smooth‑order primes 的 harmonic tail 一致有界
+57 |
+58 | 对固定 b ≥ 2，存在 Kb < ∞，使所有 y ≥ 2 满足
+59 |                                                           X           1
+60 |                                         Mb (y) :=                       ≤ Kb .                                      (9)
+61 |                                                                       p
+62 |                                                         p>y, p-b
+63 |                                                      P + (ordp b)≤y
+64 |
+65 |
+66 | 约定 P + (1) = 1。
+~~~~
+
+</details>
+
+实例见 `AC.Small.ps_seven`、`AC.Small.weak_instance`。
+
+## F8 · `AC.Tail.weak_near`
+
+[`A303656lean/PSRange.lean` L157](A303656lean/PSRange.lean#L157)
+
+```lean
+theorem weak_near {A x₀ L : ℝ} {n : ℕ} (ha : 0 < A) (hps : WeakBound A x₀)
+    (hL : exp 10 ≤ L) (hn : exp L = ↑(n+5:ℕ)) (hx : x₀ ≤ exp L)
+    (s : Finset ℕ) (hs : ∀ p ∈ s, goodPrime n p ∧ log p ≤ 8*L*log L) :
+    ∑ p ∈ s, 1/(p:ℝ) ≤ 768 * A
+```
+
+```text
+@AC.Tail.weak_near : ∀ {A x₀ L : ℝ} {n : ℕ},
+  0 < A →
+    AC.Tail.WeakBound A x₀ →
+      Real.exp 10 ≤ L →
+        Real.exp L = ↑(n + 5) →
+          x₀ ≤ Real.exp L →
+            ∀ (s : Finset ℕ),
+              (∀ p ∈ s, AC.Tail.goodPrime n p ∧ Real.log ↑p ≤ 8 * L * Real.log L) → ∑ p ∈ s, 1 / ↑p ≤ 768 * A
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L78–86](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L78-L86)
+
+~~~~text
+## 三、uniform harmonic tail 的完整常数检查
+
+目标为
+
+\[
+ M_b(y)=\sum_{\substack{p>y,\ p\nmid b\\P^+(\operatorname{ord}_p b)\le y}}\frac1p\ll_b1
+ \qquad(y\ge2).
+ \tag{H}
+\]
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L102–126](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L102-L126)
+
+~~~~text
+### 3.2 PS 的实际合法截断
+
+对充分大的 \(y\)，令 \(L=\log y\) 和
+
+\[
+ X_0=y^{8\log\log y}=\exp(8L\log L).
+\]
+
+PS 的实际 range 在整个 \(y\le x\le X_0\) 成立，因为
+
+\[
+ \log X_0\log\log X_0
+ =8L\log L\cdot\log(8L\log L)=o(L^2).
+\]
+
+因此 (PS)、\(\pi(x)\ll x/\log x\) 与 partial summation 给出
+
+\[
+ \sum_{\substack{y<p\le X_0\\P^+(\operatorname{ord}_p b)\le y}}\frac1p
+ \ll_b1+\int_y^{X_0}\rho\!\left(\frac{\log t}{2L}\right)\frac{dt}{tL}
+ \le O_b(1)+2\int_{1/2}^{\infty}\rho(v)\,dv
+ \ll_b1.
+\]
+
+最后的积分有限，例如 \(n\rho(n)\le\rho(n-1)\) 递推给出 factorial decay。
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L154–163](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L154-L163)
+
+~~~~text
+因为 \(\ell^{1-s}\le e\) 且 \(1-\ell^{-s}\ge1-2^{-1/2}\)。用 \(Z_y(1)\ll L\)，在长度 \(1/L\) 的区间积分可得 \(Z_y(\sigma)\ll L\)，进而 \(-Z_y'(\sigma)\ll L^2\)。Rankin 因而给出
+
+\[
+ \sum_{\substack{t>\sqrt{X_0}\\P^+(t)\le y}}\frac{\log(2t)}t
+ \le X_0^{-\varepsilon/2}
+ \sum_{P^+(t)\le y}\frac{\log(2t)}{t^\sigma}
+ \ll L^{-4}L^2=L^{-2}.
+\]
+
+这证明 (H) 对大 \(y\) 一致成立。Bounded \(y\) 只有有限多个 smooth-prime sets；各自有限 Euler product 在 \(s=1\) 的值和 derivative 均有限，再用 (E) 即可统一吸收。没有把 finite-range PS estimate 直接延伸至全部 \(p\)。
+~~~~
+
+[`analysis/wave3/R2/card.md` L9–10](../../../analysis/wave3/R2/card.md#L9-L10)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+| **Smooth-order input** | **FIXABLE.** Pomerance–Shparlinski’s Theorem 3 has lower endpoint \(\exp\sqrt{\log x\,\log\log x}\). Printed p. 344 gives base 2 and p. 346 supplies the fixed-base extension. A2’s narrower working range suffices. The frozen correction also repairs the supporting shell endpoint and treats bounded \(u\) separately. [Published theorem](https://math.dartmouth.edu/~carlp/PDF/paper128.pdf#page=7) · [Frozen correction](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L54) |
+~~~~
+
+[原文 PDF 第 9 页 L14–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。将 (PS) 用到的一步单独抽出。只在修正范围内假设 WeakBound，保留 G1 的合法截断、Rankin 远端及小参数锚点。原有 PS02 版本由 weak_of_bound 得到，陈述不变。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L14–32 原文摘录</summary>
+
+~~~~text
+14 | 第二步：文献范围内的区间。 对充分大的 y，取
+15 |                                    X0 = y 8 log log y .
+16 |  p                                 p
+17 | 有 log X0 log log X0 = o(log y)。 函数 log t log log t 最终单调，故 (7) 对所有 y ≤ t ≤ X0 同
+18 | 时成立。由 (8)、 π(t)
+19 |  t/ log t 与 partial summation，
+20 |                           X              Z X0
+21 |                                 1               ϱ(log t/(2 log y))
+22 |
+23 | b 1 +                           dt
+24 |                                 p         y             t log y
+25 |                          y<p≤X0
+26 |                       P + (ordp b)≤y
+27 |                                                           Z ∞             !
+28 |                                        ≤ Cb       1+2           ϱ(v) dv       < ∞.
+29 |                                                           1/2
+30 |                                                           Ru
+31 | 所用 Dickman integrability 可从单调性和 uϱ(u) =                    u−1 ϱ(v) dv ≤ ϱ(u − 1) 推出 ϱ(k) ≤ 1/k!。至
+32 | 此仍只使用了 finite‑range theorem。
+~~~~
+
+</details>
+
+实例见 `AC.Small.weak_instance`、`AC.Small.band7`、`AC.Small.far257`、`AC.Small.support120`。
+
+## F8 · `AC.Tail.primeTail_of_weak`
+
+[`A303656lean/LemmaEight.lean` L76](A303656lean/LemmaEight.lean#L76)
+
+```lean
+theorem primeTail_of_weak {A x₀ : ℝ} (ha : 0 < A) (hps : WeakBound A x₀) :
+    PrimeTail (witnessB A x₀)
+```
+
+```text
+@AC.Tail.primeTail_of_weak : ∀ {A x₀ : ℝ}, 0 < A → AC.Tail.WeakBound A x₀ → AC.Tail.PrimeTail (AC.Tail.witnessB A x₀)
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L78–86](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L78-L86)
+
+~~~~text
+## 三、uniform harmonic tail 的完整常数检查
+
+目标为
+
+\[
+ M_b(y)=\sum_{\substack{p>y,\ p\nmid b\\P^+(\operatorname{ord}_p b)\le y}}\frac1p\ll_b1
+ \qquad(y\ge2).
+ \tag{H}
+\]
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L102–126](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L102-L126)
+
+~~~~text
+### 3.2 PS 的实际合法截断
+
+对充分大的 \(y\)，令 \(L=\log y\) 和
+
+\[
+ X_0=y^{8\log\log y}=\exp(8L\log L).
+\]
+
+PS 的实际 range 在整个 \(y\le x\le X_0\) 成立，因为
+
+\[
+ \log X_0\log\log X_0
+ =8L\log L\cdot\log(8L\log L)=o(L^2).
+\]
+
+因此 (PS)、\(\pi(x)\ll x/\log x\) 与 partial summation 给出
+
+\[
+ \sum_{\substack{y<p\le X_0\\P^+(\operatorname{ord}_p b)\le y}}\frac1p
+ \ll_b1+\int_y^{X_0}\rho\!\left(\frac{\log t}{2L}\right)\frac{dt}{tL}
+ \le O_b(1)+2\int_{1/2}^{\infty}\rho(v)\,dv
+ \ll_b1.
+\]
+
+最后的积分有限，例如 \(n\rho(n)\le\rho(n-1)\) 递推给出 factorial decay。
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L154–163](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L154-L163)
+
+~~~~text
+因为 \(\ell^{1-s}\le e\) 且 \(1-\ell^{-s}\ge1-2^{-1/2}\)。用 \(Z_y(1)\ll L\)，在长度 \(1/L\) 的区间积分可得 \(Z_y(\sigma)\ll L\)，进而 \(-Z_y'(\sigma)\ll L^2\)。Rankin 因而给出
+
+\[
+ \sum_{\substack{t>\sqrt{X_0}\\P^+(t)\le y}}\frac{\log(2t)}t
+ \le X_0^{-\varepsilon/2}
+ \sum_{P^+(t)\le y}\frac{\log(2t)}{t^\sigma}
+ \ll L^{-4}L^2=L^{-2}.
+\]
+
+这证明 (H) 对大 \(y\) 一致成立。Bounded \(y\) 只有有限多个 smooth-prime sets；各自有限 Euler product 在 \(s=1\) 的值和 derivative 均有限，再用 (E) 即可统一吸收。没有把 finite-range PS estimate 直接延伸至全部 \(p\)。
+~~~~
+
+[`analysis/wave3/R2/card.md` L9–10](../../../analysis/wave3/R2/card.md#L9-L10)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+| **Smooth-order input** | **FIXABLE.** Pomerance–Shparlinski’s Theorem 3 has lower endpoint \(\exp\sqrt{\log x\,\log\log x}\). Printed p. 344 gives base 2 and p. 346 supplies the fixed-base extension. A2’s narrower working range suffices. The frozen correction also repairs the supporting shell endpoint and treats bounded \(u\) separately. [Published theorem](https://math.dartmouth.edu/~carlp/PDF/paper128.pdf#page=7) · [Frozen correction](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L54) |
+~~~~
+
+[原文 PDF 第 9 页 L14–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。将 (PS) 用到的一步单独抽出。只在修正范围内假设 WeakBound，保留 G1 的合法截断、Rankin 远端及小参数锚点。原有 PS02 版本由 weak_of_bound 得到，陈述不变。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L14–32 原文摘录</summary>
+
+~~~~text
+14 | 第二步：文献范围内的区间。 对充分大的 y，取
+15 |                                    X0 = y 8 log log y .
+16 |  p                                 p
+17 | 有 log X0 log log X0 = o(log y)。 函数 log t log log t 最终单调，故 (7) 对所有 y ≤ t ≤ X0 同
+18 | 时成立。由 (8)、 π(t)
+19 |  t/ log t 与 partial summation，
+20 |                           X              Z X0
+21 |                                 1               ϱ(log t/(2 log y))
+22 |
+23 | b 1 +                           dt
+24 |                                 p         y             t log y
+25 |                          y<p≤X0
+26 |                       P + (ordp b)≤y
+27 |                                                           Z ∞             !
+28 |                                        ≤ Cb       1+2           ϱ(v) dv       < ∞.
+29 |                                                           1/2
+30 |                                                           Ru
+31 | 所用 Dickman integrability 可从单调性和 uϱ(u) =                    u−1 ϱ(v) dv ≤ ϱ(u − 1) 推出 ϱ(k) ≤ 1/k!。至
+32 | 此仍只使用了 finite‑range theorem。
+~~~~
+
+</details>
+
+实例见 `AC.Small.weak_instance`、`AC.Small.band7`、`AC.Small.far257`、`AC.Small.support120`。
+
+## F8 · `AC.Tail.primeTail_of_H_PS`
+
+[`A303656lean/LemmaEight.lean` L102](A303656lean/LemmaEight.lean#L102)
+
+```lean
+theorem primeTail_of_H_PS (h : H_PS) : ∃ B, PrimeTail B
+```
+
+```text
+AC.Tail.primeTail_of_H_PS : AC.Tail.H_PS → ∃ B, AC.Tail.PrimeTail B
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L78–86](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L78-L86)
+
+~~~~text
+## 三、uniform harmonic tail 的完整常数检查
+
+目标为
+
+\[
+ M_b(y)=\sum_{\substack{p>y,\ p\nmid b\\P^+(\operatorname{ord}_p b)\le y}}\frac1p\ll_b1
+ \qquad(y\ge2).
+ \tag{H}
+\]
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L102–126](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L102-L126)
+
+~~~~text
+### 3.2 PS 的实际合法截断
+
+对充分大的 \(y\)，令 \(L=\log y\) 和
+
+\[
+ X_0=y^{8\log\log y}=\exp(8L\log L).
+\]
+
+PS 的实际 range 在整个 \(y\le x\le X_0\) 成立，因为
+
+\[
+ \log X_0\log\log X_0
+ =8L\log L\cdot\log(8L\log L)=o(L^2).
+\]
+
+因此 (PS)、\(\pi(x)\ll x/\log x\) 与 partial summation 给出
+
+\[
+ \sum_{\substack{y<p\le X_0\\P^+(\operatorname{ord}_p b)\le y}}\frac1p
+ \ll_b1+\int_y^{X_0}\rho\!\left(\frac{\log t}{2L}\right)\frac{dt}{tL}
+ \le O_b(1)+2\int_{1/2}^{\infty}\rho(v)\,dv
+ \ll_b1.
+\]
+
+最后的积分有限，例如 \(n\rho(n)\le\rho(n-1)\) 递推给出 factorial decay。
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L154–163](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L154-L163)
+
+~~~~text
+因为 \(\ell^{1-s}\le e\) 且 \(1-\ell^{-s}\ge1-2^{-1/2}\)。用 \(Z_y(1)\ll L\)，在长度 \(1/L\) 的区间积分可得 \(Z_y(\sigma)\ll L\)，进而 \(-Z_y'(\sigma)\ll L^2\)。Rankin 因而给出
+
+\[
+ \sum_{\substack{t>\sqrt{X_0}\\P^+(t)\le y}}\frac{\log(2t)}t
+ \le X_0^{-\varepsilon/2}
+ \sum_{P^+(t)\le y}\frac{\log(2t)}{t^\sigma}
+ \ll L^{-4}L^2=L^{-2}.
+\]
+
+这证明 (H) 对大 \(y\) 一致成立。Bounded \(y\) 只有有限多个 smooth-prime sets；各自有限 Euler product 在 \(s=1\) 的值和 derivative 均有限，再用 (E) 即可统一吸收。没有把 finite-range PS estimate 直接延伸至全部 \(p\)。
+~~~~
+
+[`analysis/wave3/R2/card.md` L9–10](../../../analysis/wave3/R2/card.md#L9-L10)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+| **Smooth-order input** | **FIXABLE.** Pomerance–Shparlinski’s Theorem 3 has lower endpoint \(\exp\sqrt{\log x\,\log\log x}\). Printed p. 344 gives base 2 and p. 346 supplies the fixed-base extension. A2’s narrower working range suffices. The frozen correction also repairs the supporting shell endpoint and treats bounded \(u\) separately. [Published theorem](https://math.dartmouth.edu/~carlp/PDF/paper128.pdf#page=7) · [Frozen correction](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L54) |
+~~~~
+
+[原文 PDF 第 9 页 L14–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。将 (PS) 用到的一步单独抽出。只在修正范围内假设 WeakBound，保留 G1 的合法截断、Rankin 远端及小参数锚点。原有 PS02 版本由 weak_of_bound 得到，陈述不变。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L14–32 原文摘录</summary>
+
+~~~~text
+14 | 第二步：文献范围内的区间。 对充分大的 y，取
+15 |                                    X0 = y 8 log log y .
+16 |  p                                 p
+17 | 有 log X0 log log X0 = o(log y)。 函数 log t log log t 最终单调，故 (7) 对所有 y ≤ t ≤ X0 同
+18 | 时成立。由 (8)、 π(t)
+19 |  t/ log t 与 partial summation，
+20 |                           X              Z X0
+21 |                                 1               ϱ(log t/(2 log y))
+22 |
+23 | b 1 +                           dt
+24 |                                 p         y             t log y
+25 |                          y<p≤X0
+26 |                       P + (ordp b)≤y
+27 |                                                           Z ∞             !
+28 |                                        ≤ Cb       1+2           ϱ(v) dv       < ∞.
+29 |                                                           1/2
+30 |                                                           Ru
+31 | 所用 Dickman integrability 可从单调性和 uϱ(u) =                    u−1 ϱ(v) dv ≤ ϱ(u − 1) 推出 ϱ(k) ≤ 1/k!。至
+32 | 此仍只使用了 finite‑range theorem。
+~~~~
+
+</details>
+
+实例见 `AC.Small.weak_instance`、`AC.Small.band7`、`AC.Small.far257`、`AC.Small.support120`。
+
+## F8 · `AC.Tail.A2_of_H_PS`
+
+[`A303656lean/LemmaEight.lean` L106](A303656lean/LemmaEight.lean#L106)
+
+```lean
+theorem A2_of_H_PS (h : H_PS) : A2
+```
+
+```text
+AC.Tail.A2_of_H_PS : AC.Tail.H_PS → AC.Limit.A2
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L78–86](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L78-L86)
+
+~~~~text
+## 三、uniform harmonic tail 的完整常数检查
+
+目标为
+
+\[
+ M_b(y)=\sum_{\substack{p>y,\ p\nmid b\\P^+(\operatorname{ord}_p b)\le y}}\frac1p\ll_b1
+ \qquad(y\ge2).
+ \tag{H}
+\]
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L102–126](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L102-L126)
+
+~~~~text
+### 3.2 PS 的实际合法截断
+
+对充分大的 \(y\)，令 \(L=\log y\) 和
+
+\[
+ X_0=y^{8\log\log y}=\exp(8L\log L).
+\]
+
+PS 的实际 range 在整个 \(y\le x\le X_0\) 成立，因为
+
+\[
+ \log X_0\log\log X_0
+ =8L\log L\cdot\log(8L\log L)=o(L^2).
+\]
+
+因此 (PS)、\(\pi(x)\ll x/\log x\) 与 partial summation 给出
+
+\[
+ \sum_{\substack{y<p\le X_0\\P^+(\operatorname{ord}_p b)\le y}}\frac1p
+ \ll_b1+\int_y^{X_0}\rho\!\left(\frac{\log t}{2L}\right)\frac{dt}{tL}
+ \le O_b(1)+2\int_{1/2}^{\infty}\rho(v)\,dv
+ \ll_b1.
+\]
+
+最后的积分有限，例如 \(n\rho(n)\le\rho(n-1)\) 递推给出 factorial decay。
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L154–163](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L154-L163)
+
+~~~~text
+因为 \(\ell^{1-s}\le e\) 且 \(1-\ell^{-s}\ge1-2^{-1/2}\)。用 \(Z_y(1)\ll L\)，在长度 \(1/L\) 的区间积分可得 \(Z_y(\sigma)\ll L\)，进而 \(-Z_y'(\sigma)\ll L^2\)。Rankin 因而给出
+
+\[
+ \sum_{\substack{t>\sqrt{X_0}\\P^+(t)\le y}}\frac{\log(2t)}t
+ \le X_0^{-\varepsilon/2}
+ \sum_{P^+(t)\le y}\frac{\log(2t)}{t^\sigma}
+ \ll L^{-4}L^2=L^{-2}.
+\]
+
+这证明 (H) 对大 \(y\) 一致成立。Bounded \(y\) 只有有限多个 smooth-prime sets；各自有限 Euler product 在 \(s=1\) 的值和 derivative 均有限，再用 (E) 即可统一吸收。没有把 finite-range PS estimate 直接延伸至全部 \(p\)。
+~~~~
+
+[`analysis/wave3/R2/card.md` L9–10](../../../analysis/wave3/R2/card.md#L9-L10)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+| **Smooth-order input** | **FIXABLE.** Pomerance–Shparlinski’s Theorem 3 has lower endpoint \(\exp\sqrt{\log x\,\log\log x}\). Printed p. 344 gives base 2 and p. 346 supplies the fixed-base extension. A2’s narrower working range suffices. The frozen correction also repairs the supporting shell endpoint and treats bounded \(u\) separately. [Published theorem](https://math.dartmouth.edu/~carlp/PDF/paper128.pdf#page=7) · [Frozen correction](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L54) |
+~~~~
+
+[原文 PDF 第 9 页 L14–32（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=9)。将 (PS) 用到的一步单独抽出。只在修正范围内假设 WeakBound，保留 G1 的合法截断、Rankin 远端及小参数锚点。原有 PS02 版本由 weak_of_bound 得到，陈述不变。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 9 页 L14–32 原文摘录</summary>
+
+~~~~text
+14 | 第二步：文献范围内的区间。 对充分大的 y，取
+15 |                                    X0 = y 8 log log y .
+16 |  p                                 p
+17 | 有 log X0 log log X0 = o(log y)。 函数 log t log log t 最终单调，故 (7) 对所有 y ≤ t ≤ X0 同
+18 | 时成立。由 (8)、 π(t)
+19 |  t/ log t 与 partial summation，
+20 |                           X              Z X0
+21 |                                 1               ϱ(log t/(2 log y))
+22 |
+23 | b 1 +                           dt
+24 |                                 p         y             t log y
+25 |                          y<p≤X0
+26 |                       P + (ordp b)≤y
+27 |                                                           Z ∞             !
+28 |                                        ≤ Cb       1+2           ϱ(v) dv       < ∞.
+29 |                                                           1/2
+30 |                                                           Ru
+31 | 所用 Dickman integrability 可从单调性和 uϱ(u) =                    u−1 ϱ(v) dv ≤ ϱ(u − 1) 推出 ϱ(k) ≤ 1/k!。至
+32 | 此仍只使用了 finite‑range theorem。
+~~~~
+
+</details>
+
+实例见 `AC.Small.weak_instance`、`AC.Small.band7`、`AC.Small.far257`、`AC.Small.support120`。
+
+## F8 · `AC.Tail.weak_bound`
+
+[`A303656lean/UnconditionalA2.lean` L21](A303656lean/UnconditionalA2.lean#L21)
+
+```lean
+theorem weak_bound : WeakBound 50 2
+```
+
+```text
+AC.Tail.weak_bound : AC.Tail.WeakBound 50 2
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L7–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L29)
+
+~~~~text
+Primary source 为 Carl Pomerance–Igor E. Shparlinski, *Smooth Orders and Cryptographic Applications*, ANTS-V, LNCS 2369 (2002), 338–348：<https://math.dartmouth.edu/~carlp/PDF/paper128.pdf>。Theorem 3 在 printed p. 344；fixed integer base 扩展在 printed p. 346。原 PDF 已重读，并已用页面截图核对根号跨度。
+
+## 一、可替换原引用的最小段落
+
+固定整数 \(b\ge2\)，令
+
+\[
+ L_b(x,y)=\#\{p\le x:p\nmid b,\ P^+(\operatorname{ord}_p b)\le y\},
+ \qquad u=\frac{\log x}{\log y}.
+\]
+
+Pomerance–Shparlinski Theorem 3（原文先写 \(b=2\)，printed p. 346 明确允许 fixed integer base）给出
+
+\[
+ L_b(x,y)\ll_b \frac{u\rho(u/2)}{\log(2u)}\pi(x),
+ \qquad \exp\!\sqrt{\log x\,\log\log x}\le y\le x.
+ \tag{PS}
+\]
+
+这里根号覆盖整个 \(\log x\,\log\log x\)。若本文仅在较窄的
+\(y\ge\exp(\sqrt{\log x}\,\log\log x)\) 范围使用它，则这个使用仍然有效，但必须称为原定理的 corollary，不能把较窄范围误写成原文范围。所有 \(\ll_b\) 常数只依赖固定的 \(b\)。
+
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L78–86](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L78-L86)
+
+~~~~text
+## 三、uniform harmonic tail 的完整常数检查
+
+目标为
+
+\[
+ M_b(y)=\sum_{\substack{p>y,\ p\nmid b\\P^+(\operatorname{ord}_p b)\le y}}\frac1p\ll_b1
+ \qquad(y\ge2).
+ \tag{H}
+\]
+~~~~
+
+已证的全参数弱界给出 A=50、x₀=2。它只证明 H_PS。当 u 不受限时，这个上界没有给出完整 (PS) 的 Dickman 衰减。
+
+实例见 `AC.Small.weak_instance`、`AC.Small.log17`。
+
+## F8 · `AC.Tail.H_PS_proved`
+
+[`A303656lean/UnconditionalA2.lean` L25](A303656lean/UnconditionalA2.lean#L25)
+
+```lean
+theorem H_PS_proved : H_PS
+```
+
+```text
+AC.Tail.H_PS_proved : AC.Tail.H_PS
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L7–29](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L29)
+
+~~~~text
+Primary source 为 Carl Pomerance–Igor E. Shparlinski, *Smooth Orders and Cryptographic Applications*, ANTS-V, LNCS 2369 (2002), 338–348：<https://math.dartmouth.edu/~carlp/PDF/paper128.pdf>。Theorem 3 在 printed p. 344；fixed integer base 扩展在 printed p. 346。原 PDF 已重读，并已用页面截图核对根号跨度。
+
+## 一、可替换原引用的最小段落
+
+固定整数 \(b\ge2\)，令
+
+\[
+ L_b(x,y)=\#\{p\le x:p\nmid b,\ P^+(\operatorname{ord}_p b)\le y\},
+ \qquad u=\frac{\log x}{\log y}.
+\]
+
+Pomerance–Shparlinski Theorem 3（原文先写 \(b=2\)，printed p. 346 明确允许 fixed integer base）给出
+
+\[
+ L_b(x,y)\ll_b \frac{u\rho(u/2)}{\log(2u)}\pi(x),
+ \qquad \exp\!\sqrt{\log x\,\log\log x}\le y\le x.
+ \tag{PS}
+\]
+
+这里根号覆盖整个 \(\log x\,\log\log x\)。若本文仅在较窄的
+\(y\ge\exp(\sqrt{\log x}\,\log\log x)\) 范围使用它，则这个使用仍然有效，但必须称为原定理的 corollary，不能把较窄范围误写成原文范围。所有 \(\ll_b\) 常数只依赖固定的 \(b\)。
+
+固定 base 扩展的实质也可直接核对：若 \(\operatorname{ord}_p b=t\)，则这些不同 primes 的乘积整除 \(b^t-1\)，从而其个数为 \(O_b(t)\)。PS Theorem 3 proof 中唯一涉及 base 2 的 small-order counting 因此原样成立；其余使用的是 \(p-1\) 的 smooth divisor estimates。
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L78–86](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L78-L86)
+
+~~~~text
+## 三、uniform harmonic tail 的完整常数检查
+
+目标为
+
+\[
+ M_b(y)=\sum_{\substack{p>y,\ p\nmid b\\P^+(\operatorname{ord}_p b)\le y}}\frac1p\ll_b1
+ \qquad(y\ge2).
+ \tag{H}
+\]
+~~~~
+
+已证的全参数弱界给出 A=50、x₀=2。它只证明 H_PS。当 u 不受限时，这个上界没有给出完整 (PS) 的 Dickman 衰减。
+
+实例见 `AC.Small.weak_instance`、`AC.Small.log17`。
+
+## F8 · `AC.Tail.all_bands`
+
+[`A303656lean/UnconditionalA2.lean` L28](A303656lean/UnconditionalA2.lean#L28)
+
+```lean
+theorem all_bands {L : ℝ} {n k : ℕ} (hl : 0 < L) (hn : exp L = ↑(n+5:ℕ))
+    (s : Finset ℕ) (hs : ∀ p ∈ s, goodPrime n p ∧ shell L p = k) :
+    ∑ p ∈ s, 1/(p:ℝ) ≤ 38400 * gap L k
+```
+
+```text
+@AC.Tail.all_bands : ∀ {L : ℝ} {n k : ℕ},
+  0 < L →
+    Real.exp L = ↑(n + 5) →
+      ∀ (s : Finset ℕ),
+        (∀ p ∈ s, AC.Tail.goodPrime n p ∧ AC.Tail.shell L p = k) → ∑ p ∈ s, 1 / ↑p ≤ 38400 * AC.Tail.gap L k
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L78–86](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L78-L86)
+
+~~~~text
+## 三、uniform harmonic tail 的完整常数检查
+
+目标为
+
+\[
+ M_b(y)=\sum_{\substack{p>y,\ p\nmid b\\P^+(\operatorname{ord}_p b)\le y}}\frac1p\ll_b1
+ \qquad(y\ge2).
+ \tag{H}
+\]
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L119–126](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L119-L126)
+
+~~~~text
+\[
+ \sum_{\substack{y<p\le X_0\\P^+(\operatorname{ord}_p b)\le y}}\frac1p
+ \ll_b1+\int_y^{X_0}\rho\!\left(\frac{\log t}{2L}\right)\frac{dt}{tL}
+ \le O_b(1)+2\int_{1/2}^{\infty}\rho(v)\,dv
+ \ll_b1.
+\]
+
+最后的积分有限，例如 \(n\rho(n)\le\rho(n-1)\) 递推给出 factorial decay。
+~~~~
+
+[原文 PDF 第 8 页 L56–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。在 G5 独立证明的全参数界下，无须 X₀ 截断。对 y=n+5、L=log y，按 k=⌊log p−L⌋ 分组，每组至多 38400·(L/(L+k)−L/(L+k+1))。有限和望远镜给出原版 PrimeTail 38400。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 8 页 L56–66 原文摘录</summary>
+
+~~~~text
+56 | PROVED. 引理 8：smooth‑order primes 的 harmonic tail 一致有界
+57 |
+58 | 对固定 b ≥ 2，存在 Kb < ∞，使所有 y ≥ 2 满足
+59 |                                                           X           1
+60 |                                         Mb (y) :=                       ≤ Kb .                                      (9)
+61 |                                                                       p
+62 |                                                         p>y, p-b
+63 |                                                      P + (ordp b)≤y
+64 |
+65 |
+66 | 约定 P + (1) = 1。
+~~~~
+
+</details>
+
+实例见 `AC.Small.checked_tail`、`AC.Small.cut17`。
+
+## F8 · `AC.Tail.primeTail`
+
+[`A303656lean/UnconditionalA2.lean` L38](A303656lean/UnconditionalA2.lean#L38)
+
+```lean
+theorem primeTail : PrimeTail 38400
+```
+
+```text
+AC.Tail.primeTail : AC.Tail.PrimeTail 38400
+```
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L78–86](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L78-L86)
+
+~~~~text
+## 三、uniform harmonic tail 的完整常数检查
+
+目标为
+
+\[
+ M_b(y)=\sum_{\substack{p>y,\ p\nmid b\\P^+(\operatorname{ord}_p b)\le y}}\frac1p\ll_b1
+ \qquad(y\ge2).
+ \tag{H}
+\]
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L119–126](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L119-L126)
+
+~~~~text
+\[
+ \sum_{\substack{y<p\le X_0\\P^+(\operatorname{ord}_p b)\le y}}\frac1p
+ \ll_b1+\int_y^{X_0}\rho\!\left(\frac{\log t}{2L}\right)\frac{dt}{tL}
+ \le O_b(1)+2\int_{1/2}^{\infty}\rho(v)\,dv
+ \ll_b1.
+\]
+
+最后的积分有限，例如 \(n\rho(n)\le\rho(n-1)\) 递推给出 factorial decay。
+~~~~
+
+[原文 PDF 第 8 页 L56–66（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=8)。在 G5 独立证明的全参数界下，无须 X₀ 截断。对 y=n+5、L=log y，按 k=⌊log p−L⌋ 分组，每组至多 38400·(L/(L+k)−L/(L+k+1))。有限和望远镜给出原版 PrimeTail 38400。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 8 页 L56–66 原文摘录</summary>
+
+~~~~text
+56 | PROVED. 引理 8：smooth‑order primes 的 harmonic tail 一致有界
+57 |
+58 | 对固定 b ≥ 2，存在 Kb < ∞，使所有 y ≥ 2 满足
+59 |                                                           X           1
+60 |                                         Mb (y) :=                       ≤ Kb .                                      (9)
+61 |                                                                       p
+62 |                                                         p>y, p-b
+63 |                                                      P + (ordp b)≤y
+64 |
+65 |
+66 | 约定 P + (1) = 1。
+~~~~
+
+</details>
+
+实例见 `AC.Small.checked_tail`、`AC.Small.cut17`。
+
+## F8 · `AC.Tail.A2_unconditional`
+
+[`A303656lean/UnconditionalA2.lean` L51](A303656lean/UnconditionalA2.lean#L51)
+
+```lean
+theorem A2_unconditional : A2
+```
+
+```text
+AC.Tail.A2_unconditional : AC.Limit.A2
+```
+
+[`analysis/wave3/R2/card.md` L9–10](../../../analysis/wave3/R2/card.md#L9-L10)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+| **Smooth-order input** | **FIXABLE.** Pomerance–Shparlinski’s Theorem 3 has lower endpoint \(\exp\sqrt{\log x\,\log\log x}\). Printed p. 344 gives base 2 and p. 346 supplies the fixed-base extension. A2’s narrower working range suffices. The frozen correction also repairs the supporting shell endpoint and treats bounded \(u\) separately. [Published theorem](https://math.dartmouth.edu/~carlp/PDF/paper128.pdf#page=7) · [Frozen correction](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L54) |
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L78–86](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L78-L86)
+
+~~~~text
+## 三、uniform harmonic tail 的完整常数检查
+
+目标为
+
+\[
+ M_b(y)=\sum_{\substack{p>y,\ p\nmid b\\P^+(\operatorname{ord}_p b)\le y}}\frac1p\ll_b1
+ \qquad(y\ge2).
+ \tag{H}
+\]
+~~~~
+
+[原文 PDF 第 12 页 L36–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12) 和 [原文 PDF 第 13 页 L31–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。沿原 T9 至 A2 的命题，不改收敛代表、零集或 Haar 测度。去掉光滑阶输入后得到无条件 A2、POS↔LP 和支撑集上两个方向的绝对连续性。没有断言 POS 或 LP。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 12 页 L36–49 原文摘录</summary>
+
+~~~~text
+36 | PROVED. 定理 12：没有 finite‑prime 层看不见的正测零集
+37 |
+38 |                                          [
+39 |                        {F = 0} =             {F≤P = 0}        mod H‑null.                  (19)
+40 |                                      P ≥5
+41 |
+42 |                            T
+43 | 证明。 置 A = {F > 0}、B =          P ≥5 {F≤P > 0}。 非负性给 A ⊂ B modulo null sets。定理 11
+44 | 给
+45 |                                EH [1A | FP ] ≥ C0−1 1{F≤P >0} .
+46 | 这里只需整数 P ≥ 5，所以所有 exceptional null sets 的并仍为 null。 FP 增大生成 G 的全部
+47 | Borel sigma‑field，Lévy upward theorem 给 EH [1A | FP ] → 1A a.e.。 在 B 上，左侧每一步
+48 | 至少为 C0−1 ，故其极限不可能为 0。 所以 B ⊂ A modulo null，得证。 此处常数独立于 P 是关
+49 | 键；只有每个固定 P 的有限界并不够。                                                        □
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 13 页 L31–42 原文摘录</summary>
+
+~~~~text
+31 | PROVED. 主定理 A 的完成
+32 |
+33 | 对 P = {p : p ≤ P }，命题 13 把定理 12 的每个零集变成 finite quotient zero‑cylinders。反
+34 | 向，若 Fq (a) = 0，取 P 含 q 的所有 prime factors，则 非负 continuous function F≤P 在该
+35 | cylinder 上的积分为 0，故在其中处处为 0。 因此
+36 |                       [             [
+37 |                          {F≤P = 0} = {Fq (x mod q) = 0}.
+38 |                            P               q
+39 |
+40 | 每个右侧 cylinder 是 open 且 ρ‑null，所以在 supp ρ 之外。 反过来，support 外的点有一个
+41 | ρ‑null finite cylinder 邻域，故属于右侧。 配合 (19) 得 (1)。 最后，G \ K open；非空 open set
+42 | 的 Haar measure 严格正， 所以 H(G \ K) = 0 当且仅当 K = G，得到 (2)。                 □
+~~~~
+
+</details>
+
+实例见 `AC.Small.support120`、`AC.Small.weak_instance`、`AC.Small.checked_tail`。
+
+## F8 · `AC.Tail.POS_iff_LP_unconditional`
+
+[`A303656lean/UnconditionalA2.lean` L54](A303656lean/UnconditionalA2.lean#L54)
+
+```lean
+theorem POS_iff_LP_unconditional : POS ↔ LP
+```
+
+```text
+AC.Tail.POS_iff_LP_unconditional : AC.Limit.POS ↔ AC.Local.LP
+```
+
+[`analysis/wave3/R2/card.md` L9–10](../../../analysis/wave3/R2/card.md#L9-L10)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+| **Smooth-order input** | **FIXABLE.** Pomerance–Shparlinski’s Theorem 3 has lower endpoint \(\exp\sqrt{\log x\,\log\log x}\). Printed p. 344 gives base 2 and p. 346 supplies the fixed-base extension. A2’s narrower working range suffices. The frozen correction also repairs the supporting shell endpoint and treats bounded \(u\) separately. [Published theorem](https://math.dartmouth.edu/~carlp/PDF/paper128.pdf#page=7) · [Frozen correction](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L54) |
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L78–86](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L78-L86)
+
+~~~~text
+## 三、uniform harmonic tail 的完整常数检查
+
+目标为
+
+\[
+ M_b(y)=\sum_{\substack{p>y,\ p\nmid b\\P^+(\operatorname{ord}_p b)\le y}}\frac1p\ll_b1
+ \qquad(y\ge2).
+ \tag{H}
+\]
+~~~~
+
+[原文 PDF 第 12 页 L36–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12) 和 [原文 PDF 第 13 页 L31–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。沿原 T9 至 A2 的命题，不改收敛代表、零集或 Haar 测度。去掉光滑阶输入后得到无条件 A2、POS↔LP 和支撑集上两个方向的绝对连续性。没有断言 POS 或 LP。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 12 页 L36–49 原文摘录</summary>
+
+~~~~text
+36 | PROVED. 定理 12：没有 finite‑prime 层看不见的正测零集
+37 |
+38 |                                          [
+39 |                        {F = 0} =             {F≤P = 0}        mod H‑null.                  (19)
+40 |                                      P ≥5
+41 |
+42 |                            T
+43 | 证明。 置 A = {F > 0}、B =          P ≥5 {F≤P > 0}。 非负性给 A ⊂ B modulo null sets。定理 11
+44 | 给
+45 |                                EH [1A | FP ] ≥ C0−1 1{F≤P >0} .
+46 | 这里只需整数 P ≥ 5，所以所有 exceptional null sets 的并仍为 null。 FP 增大生成 G 的全部
+47 | Borel sigma‑field，Lévy upward theorem 给 EH [1A | FP ] → 1A a.e.。 在 B 上，左侧每一步
+48 | 至少为 C0−1 ，故其极限不可能为 0。 所以 B ⊂ A modulo null，得证。 此处常数独立于 P 是关
+49 | 键；只有每个固定 P 的有限界并不够。                                                        □
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 13 页 L31–42 原文摘录</summary>
+
+~~~~text
+31 | PROVED. 主定理 A 的完成
+32 |
+33 | 对 P = {p : p ≤ P }，命题 13 把定理 12 的每个零集变成 finite quotient zero‑cylinders。反
+34 | 向，若 Fq (a) = 0，取 P 含 q 的所有 prime factors，则 非负 continuous function F≤P 在该
+35 | cylinder 上的积分为 0，故在其中处处为 0。 因此
+36 |                       [             [
+37 |                          {F≤P = 0} = {Fq (x mod q) = 0}.
+38 |                            P               q
+39 |
+40 | 每个右侧 cylinder 是 open 且 ρ‑null，所以在 supp ρ 之外。 反过来，support 外的点有一个
+41 | ρ‑null finite cylinder 邻域，故属于右侧。 配合 (19) 得 (1)。 最后，G \ K open；非空 open set
+42 | 的 Haar measure 严格正， 所以 H(G \ K) = 0 当且仅当 K = G，得到 (2)。                 □
+~~~~
+
+</details>
+
+实例见 `AC.Small.support120`、`AC.Small.weak_instance`、`AC.Small.checked_tail`。
+
+## F8 · `AC.Tail.support_equiv`
+
+[`A303656lean/UnconditionalA2.lean` L59](A303656lean/UnconditionalA2.lean#L59)
+
+```lean
+theorem support_equiv : H.restrict K ≪ rho ∧ rho ≪ H.restrict K
+```
+
+```text
+AC.Tail.support_equiv : (AC.Limit.H.restrict AC.Limit.K).AbsolutelyContinuous AC.Limit.rho ∧
+  AC.Limit.rho.AbsolutelyContinuous (AC.Limit.H.restrict AC.Limit.K)
+```
+
+[`analysis/wave3/R2/card.md` L9–10](../../../analysis/wave3/R2/card.md#L9-L10)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+| **Smooth-order input** | **FIXABLE.** Pomerance–Shparlinski’s Theorem 3 has lower endpoint \(\exp\sqrt{\log x\,\log\log x}\). Printed p. 344 gives base 2 and p. 346 supplies the fixed-base extension. A2’s narrower working range suffices. The frozen correction also repairs the supporting shell endpoint and treats bounded \(u\) separately. [Published theorem](https://math.dartmouth.edu/~carlp/PDF/paper128.pdf#page=7) · [Frozen correction](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L54) |
+~~~~
+
+[`analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md` L78–86](../../../analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L78-L86)
+
+~~~~text
+## 三、uniform harmonic tail 的完整常数检查
+
+目标为
+
+\[
+ M_b(y)=\sum_{\substack{p>y,\ p\nmid b\\P^+(\operatorname{ord}_p b)\le y}}\frac1p\ll_b1
+ \qquad(y\ge2).
+ \tag{H}
+\]
+~~~~
+
+[原文 PDF 第 12 页 L36–49（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=12) 和 [原文 PDF 第 13 页 L31–42（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=13)。沿原 T9 至 A2 的命题，不改收敛代表、零集或 Haar 测度。去掉光滑阶输入后得到无条件 A2、POS↔LP 和支撑集上两个方向的绝对连续性。没有断言 POS 或 LP。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 12 页 L36–49 原文摘录</summary>
+
+~~~~text
+36 | PROVED. 定理 12：没有 finite‑prime 层看不见的正测零集
+37 |
+38 |                                          [
+39 |                        {F = 0} =             {F≤P = 0}        mod H‑null.                  (19)
+40 |                                      P ≥5
+41 |
+42 |                            T
+43 | 证明。 置 A = {F > 0}、B =          P ≥5 {F≤P > 0}。 非负性给 A ⊂ B modulo null sets。定理 11
+44 | 给
+45 |                                EH [1A | FP ] ≥ C0−1 1{F≤P >0} .
+46 | 这里只需整数 P ≥ 5，所以所有 exceptional null sets 的并仍为 null。 FP 增大生成 G 的全部
+47 | Borel sigma‑field，Lévy upward theorem 给 EH [1A | FP ] → 1A a.e.。 在 B 上，左侧每一步
+48 | 至少为 C0−1 ，故其极限不可能为 0。 所以 B ⊂ A modulo null，得证。 此处常数独立于 P 是关
+49 | 键；只有每个固定 P 的有限界并不够。                                                        □
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf 第 13 页 L31–42 原文摘录</summary>
+
+~~~~text
+31 | PROVED. 主定理 A 的完成
+32 |
+33 | 对 P = {p : p ≤ P }，命题 13 把定理 12 的每个零集变成 finite quotient zero‑cylinders。反
+34 | 向，若 Fq (a) = 0，取 P 含 q 的所有 prime factors，则 非负 continuous function F≤P 在该
+35 | cylinder 上的积分为 0，故在其中处处为 0。 因此
+36 |                       [             [
+37 |                          {F≤P = 0} = {Fq (x mod q) = 0}.
+38 |                            P               q
+39 |
+40 | 每个右侧 cylinder 是 open 且 ρ‑null，所以在 supp ρ 之外。 反过来，support 外的点有一个
+41 | ρ‑null finite cylinder 邻域，故属于右侧。 配合 (19) 得 (1)。 最后，G \ K open；非空 open set
+42 | 的 Haar measure 严格正， 所以 H(G \ K) = 0 当且仅当 K = G，得到 (2)。                 □
+~~~~
+
+</details>
+
+实例见 `AC.Small.support120`、`AC.Small.weak_instance`、`AC.Small.checked_tail`。
+
+## F8 · `AC.density_zero_of_uniform`
+
+[`A303656lean/AlmostAll.lean` L14](A303656lean/AlmostAll.lean#L14)
+
+```lean
+theorem density_zero_of_uniform {A : ℝ} (ha : 0 < A) (hu : Corr.uniform A)
+    (hl : Local.LP) : Limit.DensityZero
+```
+
+```text
+@AC.density_zero_of_uniform : ∀ {A : ℝ}, 0 < A → AC.Corr.uniform A → AC.Local.LP → AC.Limit.DensityZero
+```
+
+[`analysis/wave3/R2/card.md` L9–10](../../../analysis/wave3/R2/card.md#L9-L10)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+| **Smooth-order input** | **FIXABLE.** Pomerance–Shparlinski’s Theorem 3 has lower endpoint \(\exp\sqrt{\log x\,\log\log x}\). Printed p. 344 gives base 2 and p. 346 supplies the fixed-base extension. A2’s narrower working range suffices. The frozen correction also repairs the supporting shell endpoint and treats bounded \(u\) separately. [Published theorem](https://math.dartmouth.edu/~carlp/PDF/paper128.pdf#page=7) · [Frozen correction](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L54) |
+~~~~
+
+[`analysis/wave3/R1/card.md` L17–21](../../../analysis/wave3/R1/card.md#L17-L21)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
+~~~~
+
+[原文 PDF 第 7 页 L13–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7) 和 [原文 PDF 第 30 页 L53–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。第一式可直接用 1≤m≤x 的 x^(3/4) 误差，第二式由 Chamizo2022 导出这个界。只另需 Local.LP，不再使用 PS02。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 7 页 L13–58 原文摘录</summary>
+
+~~~~text
+13 | 2.1   Chamizo 原文：main term 与全部四个 ranges
+14 |
+15 | E1：已发表的 uniform correlation theorem. [PROVED]
+16 | 沿用 Chamizo 的 notation，令 m ∈ Z>0 、2k k m，
+17 |                                  X
+18 |                        S(x, m) =      r2 (t)r2 (t + m),
+19 |                                             0≤t≤x
+20 |
+21 | 并令                                                               \x10m\x11 x
+22 |                           E(x, m) = S(x, m) − 8 2k+1 − 3 σ                    .
+23 |                                                                      2k   m
+24 | 论文将 Hecke eigenvalue exponent 定义为
+25 |
+26 |                                θ = inf{t ≥ 0 : |λj (m)| = O(mt )},
+27 |
+28 | 其中 λj (m) 采用该文的 Maass–Hecke normalization。 其 Theorem 1.1 给出的四段 estimate
+29 | 是：对每个 ε > 0，
+30 |                           
+31 |                           
+32 |                            x2/3 ,          m3/2+3θ ≤ x,
+33 |                           
+34 |                           
+35 |                           
+36 |                           
+37 |                           m(1+2θ)/4 x1/2 , m3/2−θ ≤ x < m3/2+3θ ,
+38 |               −ε
+39 |              m E(x, m)
+40 | ε                                           (E1)
+41 |                           
+42 |                              2θ/3 x2/3 ,     ≤       3/2−θ ,
+43 |                           
+44 |                            m               m   x < m
+45 |                           
+46 |                           
+47 |                            (1+2θ)/3 1/3
+48 |                             m          x , x < m.
+49 |
+50 | 这里的 implied constant 不依赖于变动的 x, m。 本报告只在 x ≥ 1、事实上 x \x10 X → ∞
+51 | 时调用它。 论文 Lemma 2.3 给出 unconditional θ ≤ 7/64，且 Theorem 1.1 之后说明可
+52 | 用这个 admissible upper exponent 代入。[1] 这里严格沿用 (1.3)、Lemma 2.3 的 spectral
+53 | convention； 7/64 bound 不把 spectral expansion 中另列的 constant eigenfunction 包含
+54 |                                      √
+55 | 进去，后者的 eigenvalue 为 λ0 (m) = σ(m)/ m。本报告无需重新证明 spectral expansion。
+56 | 原文 §2 把 S(x, m) 与满足 c2 + d2 ≤ x 的 quadruple count 对应，因而包含原点的 convention
+57 | 如上。若选择从 t = 1 开始定义 S，须减去 r2 (m)；本报告随后使用的两端 difference 会将该项
+58 | 恰好抵消。
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 30 页 L53–58 原文摘录</summary>
+
+~~~~text
+53 | I3：R1‑c 的结论. [CONDITIONAL (POS)]
+54 | 若 H(F = 0) = 0，则
+55 |                                  #{n ∈ [X, 2X] : R(n) = 0} = o(X).
+56 |
+57 | 对 dyadic intervals 求和也得到 #{n ≤ N : R(n) = 0} = o(N )。因此 R1‑c 可以接受；该论证不
+58 | 给 effective exceptional‑set rate。
+~~~~
+
+</details>
+
+实例见 `AC.Small.almost_inputs`、`AC.Small.support120`、`AC.Small.mixed2`、`AC.Small.sparse_window`。
+
+## F8 · `AC.density_zero_of_LP`
+
+[`A303656lean/AlmostAll.lean` L20](A303656lean/AlmostAll.lean#L20)
+
+```lean
+theorem density_zero_of_LP (hc : Corr.Chamizo2022) (hl : Local.LP) :
+    Limit.DensityZero
+```
+
+```text
+AC.density_zero_of_LP : AC.Corr.Chamizo2022 → AC.Local.LP → AC.Limit.DensityZero
+```
+
+[`analysis/wave3/R2/card.md` L9–10](../../../analysis/wave3/R2/card.md#L9-L10)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+| **Smooth-order input** | **FIXABLE.** Pomerance–Shparlinski’s Theorem 3 has lower endpoint \(\exp\sqrt{\log x\,\log\log x}\). Printed p. 344 gives base 2 and p. 346 supplies the fixed-base extension. A2’s narrower working range suffices. The frozen correction also repairs the supporting shell endpoint and treats bounded \(u\) separately. [Published theorem](https://math.dartmouth.edu/~carlp/PDF/paper128.pdf#page=7) · [Frozen correction](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L54) |
+~~~~
+
+[`analysis/wave3/R1/card.md` L17–21](../../../analysis/wave3/R1/card.md#L17-L21)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
+~~~~
+
+[原文 PDF 第 7 页 L13–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=7) 和 [原文 PDF 第 30 页 L53–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。第一式可直接用 1≤m≤x 的 x^(3/4) 误差，第二式由 Chamizo2022 导出这个界。只另需 Local.LP，不再使用 PS02。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 7 页 L13–58 原文摘录</summary>
+
+~~~~text
+13 | 2.1   Chamizo 原文：main term 与全部四个 ranges
+14 |
+15 | E1：已发表的 uniform correlation theorem. [PROVED]
+16 | 沿用 Chamizo 的 notation，令 m ∈ Z>0 、2k k m，
+17 |                                  X
+18 |                        S(x, m) =      r2 (t)r2 (t + m),
+19 |                                             0≤t≤x
+20 |
+21 | 并令                                                               \x10m\x11 x
+22 |                           E(x, m) = S(x, m) − 8 2k+1 − 3 σ                    .
+23 |                                                                      2k   m
+24 | 论文将 Hecke eigenvalue exponent 定义为
+25 |
+26 |                                θ = inf{t ≥ 0 : |λj (m)| = O(mt )},
+27 |
+28 | 其中 λj (m) 采用该文的 Maass–Hecke normalization。 其 Theorem 1.1 给出的四段 estimate
+29 | 是：对每个 ε > 0，
+30 |                           
+31 |                           
+32 |                            x2/3 ,          m3/2+3θ ≤ x,
+33 |                           
+34 |                           
+35 |                           
+36 |                           
+37 |                           m(1+2θ)/4 x1/2 , m3/2−θ ≤ x < m3/2+3θ ,
+38 |               −ε
+39 |              m E(x, m)
+40 | ε                                           (E1)
+41 |                           
+42 |                              2θ/3 x2/3 ,     ≤       3/2−θ ,
+43 |                           
+44 |                            m               m   x < m
+45 |                           
+46 |                           
+47 |                            (1+2θ)/3 1/3
+48 |                             m          x , x < m.
+49 |
+50 | 这里的 implied constant 不依赖于变动的 x, m。 本报告只在 x ≥ 1、事实上 x \x10 X → ∞
+51 | 时调用它。 论文 Lemma 2.3 给出 unconditional θ ≤ 7/64，且 Theorem 1.1 之后说明可
+52 | 用这个 admissible upper exponent 代入。[1] 这里严格沿用 (1.3)、Lemma 2.3 的 spectral
+53 | convention； 7/64 bound 不把 spectral expansion 中另列的 constant eigenfunction 包含
+54 |                                      √
+55 | 进去，后者的 eigenvalue 为 λ0 (m) = σ(m)/ m。本报告无需重新证明 spectral expansion。
+56 | 原文 §2 把 S(x, m) 与满足 c2 + d2 ≤ x 的 quadruple count 对应，因而包含原点的 convention
+57 | 如上。若选择从 t = 1 开始定义 S，须减去 r2 (m)；本报告随后使用的两端 difference 会将该项
+58 | 恰好抵消。
+~~~~
+
+</details>
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 30 页 L53–58 原文摘录</summary>
+
+~~~~text
+53 | I3：R1‑c 的结论. [CONDITIONAL (POS)]
+54 | 若 H(F = 0) = 0，则
+55 |                                  #{n ∈ [X, 2X] : R(n) = 0} = o(X).
+56 |
+57 | 对 dyadic intervals 求和也得到 #{n ≤ N : R(n) = 0} = o(N )。因此 R1‑c 可以接受；该论证不
+58 | 给 effective exceptional‑set rate。
+~~~~
+
+</details>
+
+实例见 `AC.Small.almost_inputs`、`AC.Small.support120`、`AC.Small.mixed2`、`AC.Small.sparse_window`。
+
+## F8 · `AC.density_zero_of_NoCover`
+
+[`A303656lean/AlmostAll.lean` L25](A303656lean/AlmostAll.lean#L25)
+
+```lean
+theorem density_zero_of_NoCover (hc : Corr.Chamizo2022) (hn : NoCover) :
+    Limit.DensityZero
+```
+
+```text
+AC.density_zero_of_NoCover : AC.Corr.Chamizo2022 → AC.NoCover → AC.Limit.DensityZero
+```
+
+[`analysis/wave4/_seed/01_PROBLEM_DOSSIER.md` L46–54](../../../analysis/wave4/_seed/01_PROBLEM_DOSSIER.md#L46-L54)
+
+~~~~text
+Notation: `f_q` is the eventual-power local density profile at level `q`, and
+`f_∞` its profinite limit. LP means `f_q(a) > 0` for every `q` and every
+`a mod q`. POS means `f_∞ > 0` Haar-almost everywhere.
+
+| Step | Statement | Review status |
+|---|---|---|
+| V | `limsup_{X→∞} X⁻¹ #(E ∩ [X, 2X]) ≤ H(f_∞ = 0)`; hence POS ⇒ density(E) = 0 | AI-refereed (wave 3 R1: ACCEPT) |
+| A2 | `{f_∞ = 0} = ∪_q {f_q = 0}` Haar-a.e.; hence POS ⇔ LP | AI-refereed (wave 3 R2: ACCEPT with corrected literature scope; uses Pomerance–Shparlinski smooth orders). Deepest step; human review recommended |
+| P1, forward direction | `f_q(a) = 0` ⇒ some parity class that is not killed by the 2-adic and prime-3 conditions is covered by inert fibres. Hence (N) ⇒ LP, without C21 | PROVED (wave 3 R4: ACCEPT). The single-class converse is **UNJUSTIFIED** (not false); see §2.4 |
+~~~~
+
+[`analysis/wave3/R2/card.md` L9–10](../../../analysis/wave3/R2/card.md#L9-L10)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+| **Smooth-order input** | **FIXABLE.** Pomerance–Shparlinski’s Theorem 3 has lower endpoint \(\exp\sqrt{\log x\,\log\log x}\). Printed p. 344 gives base 2 and p. 346 supplies the fixed-base extension. A2’s narrower working range suffices. The frozen correction also repairs the supporting shell endpoint and treats bounded \(u\) separately. [Published theorem](https://math.dartmouth.edu/~carlp/PDF/paper128.pdf#page=7) · [Frozen correction](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L54) |
+~~~~
+
+[`analysis/wave3/R1/card.md` L17–21](../../../analysis/wave3/R1/card.md#L17-L21)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
+~~~~
+
+[原文 PDF 第 30 页 L53–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。调用已有 N_implies_LP，给出只要 Chamizo2022 与 NoCover 的版本。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 30 页 L53–58 原文摘录</summary>
+
+~~~~text
+53 | I3：R1‑c 的结论. [CONDITIONAL (POS)]
+54 | 若 H(F = 0) = 0，则
+55 |                                  #{n ∈ [X, 2X] : R(n) = 0} = o(X).
+56 |
+57 | 对 dyadic intervals 求和也得到 #{n ≤ N : R(n) = 0} = o(N )。因此 R1‑c 可以接受；该论证不
+58 | 给 effective exceptional‑set rate。
+~~~~
+
+</details>
+
+实例见 `AC.Small.almost_inputs`、`AC.Small.panelQ`、`AC.Small.rate32`。
+
+## F8 · `AC.density_zero`
+
+[`A303656lean/AlmostAll.lean` L29](A303656lean/AlmostAll.lean#L29)
+
+```lean
+theorem density_zero (hc : Corr.Chamizo2022) (old : OldCertificate)
+    (tail : TailCondition) : Limit.DensityZero
+```
+
+```text
+AC.density_zero : AC.Corr.Chamizo2022 → AC.OldCertificate → AC.TailCondition → AC.Limit.DensityZero
+```
+
+[`analysis/wave3/R2/card.md` L9–10](../../../analysis/wave3/R2/card.md#L9-L10)
+
+~~~~text
+| **A2 zero set and POS iff LP** | **VERIFIED.** Let \(H\) be Haar probability on \(\widehat{\mathbb Z}\), \(\rho=FH\) the eventual output law, \(K=\operatorname{supp}\rho\), and \(F_q(r)=q\rho(r+q\widehat{\mathbb Z})\). Then \(\bigcup_q\{F_q=0\}=K^c\) **pointwise**, while \(\{F=0\}=K^c\) **\(H\)-almost everywhere**. Hence \(H(F=0)=0\iff K=\widehat{\mathbb Z}\iff\forall q\ge1\,\forall r\bmod q,\ F_q(r)>0\). The relative conditional second moment detects a.e. zeros on finitely many **complete prime coordinates**. Proposition 13 supplies the separate finite-precision step by proving local constancy of each such marginal. [A2, Theorems 10–12 and Proposition 13](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_a2_report.pdf#page=11) |
+| **Smooth-order input** | **FIXABLE.** Pomerance–Shparlinski’s Theorem 3 has lower endpoint \(\exp\sqrt{\log x\,\log\log x}\). Printed p. 344 gives base 2 and p. 346 supplies the fixed-base extension. A2’s narrower working range suffices. The frozen correction also repairs the supporting shell endpoint and treats bounded \(u\) separately. [Published theorem](https://math.dartmouth.edu/~carlp/PDF/paper128.pdf#page=7) · [Frozen correction](https://github.com/Samsen879/a303656/blob/21ca85cc4eb2058ea165ceedabeb60425532a54d/analysis/triage_wave_2026_11_14/source/triage_packet/proofs/a2_agent__ps02_minimal_correction.md#L7-L54) |
+~~~~
+
+[`analysis/wave3/R1/card.md` L17–21](../../../analysis/wave3/R1/card.md#L17-L21)
+
+~~~~text
+**V scope and (Q.15).** The accepted source is the reconstruction on frozen main `21ca85cc4eb2058ea165ceedabeb60425532a54d`. V uses **integer** \(X\), the **closed** window \([X,2X]\cap\mathbb Z\), and denominator \(X\) for its \(X+1\) terms. It proves
+\[
+\limsup_{X\to\infty}X^{-1}\#(E\cap[X,2X])\le\lambda(f_\infty=0).
+\]
+Thus \(f_\infty>0\) Haar-almost everywhere suffices for density one. For \(u=\log\log X\), \(Y=\lfloor u/(16\log2)\rfloor\), and \(q_X=2^{\lceil\log_2Y\rceil}\operatorname{lcm}\{d\le Y:d\text{ odd}\}\), (Q.15) gives
+~~~~
+
+[`analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md` L458–460](../../../analysis/wave4/rounds/R01/S1-A-D-CRIT/report.md#L458-L460)
+
+~~~~text
+**FINITE COMPUTATION（用同一小素数的轨道收紧旧集）**　在 (14) 中，同样取 $\lambda=0.78$，把小面板各轮的二阶矩进一步用 §9.4 的逐轮证书控制，再用仅含二阶矩与 $A_k$ 的正部不等式。四个 $K_O$ 分别小于 $.388184,.691321,.798137,.570077$，最小余量大于 $.044409$。这些数是 refined_cap.py 的 orbit 参数和 reserve.py 的结果。因而上文的条件命题还有一个稍宽的版本。
+
+**CONDITIONAL**　唯一的额外假设为「对每个只含 $p>10^7$ 的有限惰性素数集 $V$，在 schedule C 下令 $\bar w_p=1/H_p$，仅以 $V$ 的对角线与 $V$ 内有序异素数 pair 按 (9) 计费，所得 $\sum_k\Psi_{V,k}/[4\delta_k(1-\delta_k)]<0.044$。」由 (14)，总坏质量小于 $.798137+.044/.22=.998137<1$，故 (N) 成立。证明对扩展族的所有早期 targets 同时有效。这条假设目前仍然缺失。
+~~~~
+
+[`analysis/persistent/n-tail-20261213/TARGET.md` L46–54](../../../analysis/persistent/n-tail-20261213/TARGET.md#L46-L54)
+
+~~~~text
+ \Psi_{V,k}=\sum_{p\in V\cap R_k}\frac{I(J_p)\bar w_p}{L_p}
+ +\sum_{\substack{p,q\in V\cap R_k\\p\ne q}} I(J_p\cup J_q) C_{pq},\qquad
+ B_V=\sum_{k=1}^n\frac{\Psi_{V,k}}{4\delta_k(1-\delta_k)} .
+$$
+**T · UNRESOLVED**，§10 最后一条 CONDITIONAL 的假设逐字为
+
+> 对每个只含 $p>10^7$ 的有限惰性素数集 $V$，在 schedule C 下令 $\bar w_p=1/H_p$，仅以 $V$ 的对角线与 $V$ 内有序异素数 pair 按 (9) 计费，所得 $\sum_k\Psi_{V,k}/[4\delta_k(1-\delta_k)]<0.044$。
+
+$V=\varnothing$ 费用为零。并入旧面板不会改变任何一项。截断按 $p$ 的值实施，所有 top 均计，包括 $\ell=3$。同轮 pair 在 Haar 上条件于共同低位后计算两个比例的乘积，只对支撑并集付一次 inflation。§§3–4 用全部先前新旧 targets 决定的自适应 $P_{k-1}$，以 (4) 回到 Haar，不在 $P_{k-1}$ 内假设独立。不得丢掉 P-z0 的整线或由 P-proj 误推投影界。
+~~~~
+
+[原文 PDF 第 30 页 L53–58（按 pdftotext -layout 逐页计行）](../../../analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf#page=30)。最少文献输入版本。仅 Chamizo2022、OldCertificate、TailCondition 三项。使用原 tail_implies_N。没有将 0.892035 当成 0.798137，也没有假设 LP 已知。
+
+<details><summary>analysis/triage_wave_2026_11_14/source/full_reports/a303656_lane_v_audit_20261112.pdf 第 30 页 L53–58 原文摘录</summary>
+
+~~~~text
+53 | I3：R1‑c 的结论. [CONDITIONAL (POS)]
+54 | 若 H(F = 0) = 0，则
+55 |                                  #{n ∈ [X, 2X] : R(n) = 0} = o(X).
+56 |
+57 | 对 dyadic intervals 求和也得到 #{n ≤ N : R(n) = 0} = o(N )。因此 R1‑c 可以接受；该论证不
+58 | 给 effective exceptional‑set rate。
+~~~~
+
+</details>
+
+实例见 `AC.Small.almost_inputs`、`AC.Small.restricted_tail`、`AC.Small.avg64`、`AC.Small.sparse_window`。
+
+### G1 · 一致常数的构造
+
+见 (PS) 修正稿第 78–163 行及上面逐项摘录。令 L=log y。在 L≥exp(10)、y≥x₀ 时，合法范围给出 768A，远端分别给出 3 和 3648 exp(28)。对任何其余 y=n+5，先支付截止到 anchor x₀+5 的全整数倒数和，再把光滑条件放宽到 max n (anchor x₀)+5。由此见 B 不依赖 n 或所选有限素数集。B 的表达式依赖 PS02 的未知常数，不给出其数值证书。
+
+`A303656lean/PSRange.lean` [L56](A303656lean/PSRange.lean#L56)、[L58](A303656lean/PSRange.lean#L58)、[L79](A303656lean/PSRange.lean#L79)
+
+```lean
+def shell (L : ℝ) (p : ℕ) := ⌊log p - L⌋₊
+
+def gap (L : ℝ) (k : ℕ) : ℝ := L/(L+k) - L/(L+(↑(k+1:ℕ):ℝ))
+
+def goodPrime (n p : ℕ) := p.Prime ∧ n+5 < p ∧ Smooth n (axis p 5)
+```
+
+`A303656lean/Tilt.lean` [L15](A303656lean/Tilt.lean#L15)、[L17](A303656lean/Tilt.lean#L17)、[L19](A303656lean/Tilt.lean#L19)、[L22](A303656lean/Tilt.lean#L22)
+
+```lean
+def tilt (L : ℝ) (d : ℕ) : ℝ := exp (log d / (2*L)) / d
+
+def mass (L : ℝ) (N : ℕ) := ∑ d ∈ N.divisors, tilt L d
+
+def tiltVal (L : ℝ) (N p : ℕ) :=
+  ∑ d ∈ N.divisors, (d.factorization p:ℝ) * tilt L d
+
+def tiltLog (L : ℝ) (N : ℕ) := ∑ d ∈ N.divisors, log d * tilt L d
+```
+
+`A303656lean/LemmaEight.lean` [L35](A303656lean/LemmaEight.lean#L35)、[L72](A303656lean/LemmaEight.lean#L72)、[L74](A303656lean/LemmaEight.lean#L74)
+
+```lean
+def largeCharge (A : ℝ) := 768 * A + (3 + 3648 * exp 28)
+
+def anchor (x₀ : ℝ) : ℕ := ⌈max x₀ (exp (exp 10))⌉₊
+
+def witnessB (A x₀ : ℝ) := 1 + log (↑(anchor x₀+5:ℕ)) + largeCharge A
+```
+
+### G2 · 圆盘、指数矩形与完整窗口
+
+沿用 Weight、Periodic、VMoments 中的原定义。L₃、L₅ 在下列实现中记为 width 3 X、width 5 X。原点的贡献由 move 的非严格分支和 r₂(0)=1 保留。令 a、q 固定，内层平移产生的归一化误差至多 (2 err q X + π)/X，外层贡献上界为外层点数除以内层点数再乘 (2π + err q X/X)。两者都趋于 0。无需额外未证输入。
+
+`A303656lean/Tiles.lean` [L23](A303656lean/Tiles.lean#L23)、[L25](A303656lean/Tiles.lean#L25)、[L29](A303656lean/Tiles.lean#L29)、[L33](A303656lean/Tiles.lean#L33)
+
+```lean
+def points (Y : ℕ) := (range (Y+1)).biUnion pairs
+
+def coset (q : ℕ+) (a : Residues q) (Y : ℕ) := (points Y).filter fun u => reduce q u = a
+
+def tile (q : ℕ+) (u : Lattice) : Set ℂ :=
+  Complex.measurableEquivRealProd ⁻¹'
+    (Set.Ico (u.1:ℝ) (u.1+q.val) ×ˢ Set.Ico (u.2:ℝ) (u.2+q.val))
+
+def tiles (q : ℕ+) (a : Residues q) (Y : ℕ) := ⋃ u ∈ coset q a Y, tile q u
+```
+
+`A303656lean/DiskCount.lean` [L18](A303656lean/DiskCount.lean#L18)、[L58](A303656lean/DiskCount.lean#L58)
+
+```lean
+def err (q : ℕ+) (X : ℕ) := π * (4*q.val*√(2*(X:ℝ)) + 4*(q.val:ℝ)^2)
+
+def countTo (q : ℕ+) (b : ZMod q.val) (Y : ℕ) :=
+  ∑ m ∈ range (Y+1), (r2 m:ℝ)*bit ((m:ZMod q.val)=b)
+```
+
+`A303656lean/Rectangles.lean` [L15](A303656lean/Rectangles.lean#L15)、[L16](A303656lean/Rectangles.lean#L16)、[L17](A303656lean/Rectangles.lean#L17)、[L18](A303656lean/Rectangles.lean#L18)
+
+```lean
+def width (b X : ℕ) := Nat.log b (2*X) - 2
+
+def box (X : ℕ) := range (width 3 X) ×ˢ range (width 5 X)
+
+def frame (X : ℕ) := range (width 3 X + 3) ×ˢ range (width 5 X + 3)
+
+def strip (X : ℕ) := frame X \ box X
+```
+
+`A303656lean/WindowLaw.lean` [L18](A303656lean/WindowLaw.lean#L18)、[L35](A303656lean/WindowLaw.lean#L35)
+
+```lean
+def mean (s : Finset α) (f : α → ℝ) : ℝ := (∑ x ∈ s, f x)/s.card
+
+def Matches [Fintype β] (s : ℕ → Finset α) (u : α → U) (v : β → U) : Prop :=
+  ∀ f : U → ℝ, Tendsto (fun X => mean (s X) (fun a => f (u a))) atTop
+    (𝓝 (avg (fun b => f (v b))))
+```
+
+`A303656lean/ShiftWindow.lean` [L16](A303656lean/ShiftWindow.lean#L16)、[L20](A303656lean/ShiftWindow.lean#L20)、[L103](A303656lean/ShiftWindow.lean#L103)、[L105](A303656lean/ShiftWindow.lean#L105)
+
+```lean
+def move (s n : ℕ) : ℝ := if s ≤ n then (r2 (n-s):ℝ) else 0
+
+def progSum (q : ℕ+) (a : ZMod q.val) (X s : ℕ) :=
+  ∑ n ∈ Icc X (2*X), progression (move s) q a n
+
+def row (q : ℕ+) (a : ZMod q.val) (X : ℕ) (t : ℕ × ℕ) :=
+  progSum q a X (shift t) / X
+
+def boxFirst (q : ℕ+) (a : ZMod q.val) (X : ℕ) := mean (box X) (row q a X)
+```
+
+`A303656lean/WindowFirst.lean` [L16](A303656lean/WindowFirst.lean#L16)、[L18](A303656lean/WindowFirst.lean#L18)
+
+```lean
+def num (s : Finset (ℕ × ℕ)) (n : ℕ) := ∑ t ∈ s, move (shift t) n
+
+def block (s : Finset (ℕ × ℕ)) (X n : ℕ) := num s n / (box X).card
+```
+
+### G3 · 唯一的平移相关文献输入
+
+F. Chamizo, *The Additive Problem for the Number of Representations as a Sum of Two Squares*, Mediterr. J. Math. 19 (2022), Article 44, 17 pp., [DOI](https://doi.org/10.1007/s00009-021-01959-3)，Theorem 1.1 和 Lemma 2.3，§2 的计数约定。上面 (E1) 的逐页转录来自 V audit PDF 第 7 页（印刷第 6 页），见 Corr.E3 一节。公式保留全部分支，θ 代 7/64，(3/2+3θ,3/2−θ)=(117/64,89/64)，另三指数 (1+2θ)/4、2θ/3、(1+2θ)/3 分别为 39/128、7/96、13/32。仅取 x≥1 的整数端点，m 是任意正整数，≪_ε 展开为与 x、m 无关的 A。S 从 t=0 计起，即使两个前缀都从 t=1 计，相关差也不变。另核对了 [L 报告附录 C §2](../../triage_wave_2026_11_14/source/full_reports/A303656_L_Research_Report_2026-11-14.md#L657-L677) 的主项。其 §3 的 Corollary 1.5 分段更细，不作为输入。受网络范围限制，未独立打开 Springer 正式版，不能将审查稿的转录称作本次独立抄录。
+
+为便于逐符号核对，下列公式按 V audit 第 7 页 (E1) 的版面重排。上面的 PDF 文本层摘录保留原来的拼写及行号。取 $m=2^k m_0$、$m_0$ 为奇数、$r_2(0)=1$，令
+
+$$
+S(x,m)=\sum_{0\le t\le x}r_2(t)r_2(t+m),\qquad E(x,m)=S(x,m)-8\left|2^{k+1}-3\right|\sigma(m_0)\frac{x}{m}.
+$$
+
+$$
+m^{-\varepsilon}|E(x,m)|\ll_{\varepsilon}
+\begin{cases}
+x^{2/3} & m^{3/2+3\theta}\le x,\\
+m^{(1+2\theta)/4} x^{1/2} & m^{3/2-\theta}\le x<m^{3/2+3\theta},\\
+m^{2\theta/3} x^{2/3} & m\le x<m^{3/2-\theta},\\
+m^{(1+2\theta)/3} x^{1/3} & x<m.
+\end{cases}
+$$
+
+式中 $\ll_\varepsilon$ 按绝对值解释。每个 $\varepsilon>0$ 只取一个常数，四支共用。$x,m$ 在 Lean 中均为正整数。第 4 支在闭窗口的证明中不会调用。
+
+`A303656lean/Chamizo.lean` [L16](A303656lean/Chamizo.lean#L16)、[L18](A303656lean/Chamizo.lean#L18)、[L22](A303656lean/Chamizo.lean#L22)、[L25](A303656lean/Chamizo.lean#L25)、[L29](A303656lean/Chamizo.lean#L29)、[L41](A303656lean/Chamizo.lean#L41)、[L45](A303656lean/Chamizo.lean#L45)、[L48](A303656lean/Chamizo.lean#L48)、[L50](A303656lean/Chamizo.lean#L50)
+
+```lean
+def S (x m : ℕ) := ∑ t ∈ range (x+1), (r2 t:ℝ) * r2 (t+m)
+
+def sigma (u : ℕ) := ∑ d ∈ u.divisors, (d:ℝ)
+
+def coeff (m : ℕ) :=
+  8 * |(2:ℝ)^(m.factorization 2 + 1) - 3| * sigma (ordCompl[2] m) / m
+
+def E (x m : ℕ) := S x m - (x:ℝ)*coeff m
+
+def branches (x m : ℝ) :=
+  if m ^ (117/64:ℝ) ≤ x then x ^ (2/3:ℝ)
+  else if m ^ (89/64:ℝ) ≤ x then m ^ (39/128:ℝ) * x ^ (1/2:ℝ)
+  else if m ≤ x then m ^ (7/96:ℝ) * x ^ (2/3:ℝ)
+  else m ^ (13/32:ℝ) * x ^ (1/3:ℝ)
+
+def Chamizo2022 : Prop :=
+  ∀ ε : ℝ, 0 < ε → ∃ A : ℝ, 0 < A ∧ ∀ x m : ℕ, 1 ≤ x → 1 ≤ m →
+    (m:ℝ) ^ (-ε) * |E x m| ≤ A * branches x m
+
+def kappa (m : ℕ) : ℝ :=
+  if m.factorization 2 = 0 then 1 else 2 - 3/(2:ℝ)^(m.factorization 2)
+
+def oddDiv (m : ℕ) := m.divisors.filter fun d => ¬2 ∣ d
+
+def oddMass (m : ℕ) := ∑ d ∈ oddDiv m, 1/(d:ℝ)
+```
+
+`A303656lean/CorrRange.lean` [L52](A303656lean/CorrRange.lean#L52)、[L60](A303656lean/CorrRange.lean#L60)、[L62](A303656lean/CorrRange.lean#L62)、[L64](A303656lean/CorrRange.lean#L64)
+
+```lean
+def uniform (A : ℝ) : Prop :=
+  ∀ x m : ℕ, 1 ≤ m → m ≤ x → |E x m| ≤ A * (x:ℝ)^(3/4:ℝ)
+
+def corr (X s t : ℕ) := empirical (fun n => move s n * move t n) X
+
+def scale (X : ℕ) : ℝ := ((X:ℝ)+1)/X
+
+def rem (A : ℝ) (X : ℕ) := 2*A*(2*(X:ℝ))^(3/4:ℝ) / X
+```
+
+### G3 · 等平移的计数和外层均方
+
+V 的 (D1) 与 (D6) 只用上界。等范数方程用整数计数证明，不需要 Borwein–Choi。V 的 (D7)、(D8) 用正差决定两个低指数。D 是本实现的通用上界常数。没有假设非平凡碰撞仅有平移 28。
+
+`A303656lean/ProductPairs.lean` [L18](A303656lean/ProductPairs.lean#L18)、[L22](A303656lean/ProductPairs.lean#L22)、[L29](A303656lean/ProductPairs.lean#L29)
+
+```lean
+def chart (H u : ℕ) : Finset (Four ℕ) :=
+  ((range (u+1)) ×ˢ (range (H/u+1) ×ˢ range (H/u+1))).image
+    (fun z => ((z.2.1*u,z.2.1*z.1),(z.2.2*z.1,z.2.2*u)))
+
+def half (H : ℕ) := (Icc 1 H).biUnion (chart H)
+
+def cover (H : ℕ) := (half H ∪ (half H).image swap) ∪ trivialPairs H
+```
+
+`A303656lean/NormPairs.lean` [L22](A303656lean/NormPairs.lean#L22)、[L25](A303656lean/NormPairs.lean#L25)
+
+```lean
+def mat (z : Four ℤ) : Four ℤ :=
+  ((z.1.1-z.2.1,z.1.2-z.2.2),(z.1.1+z.2.1,z.1.2+z.2.2))
+
+def twins (Y : ℕ) := (range (Y+1)).biUnion (fun m => pairs m ×ˢ pairs m)
+```
+
+`A303656lean/CorrDiagonal.lean` [L16](A303656lean/CorrDiagonal.lean#L16)、[L70](A303656lean/CorrDiagonal.lean#L70)、[L72](A303656lean/CorrDiagonal.lean#L72)
+
+```lean
+def D := 2560 * (1 + log 2 + 4*log 5)
+
+def value (X : ℕ) (z : (ℕ × ℕ) × (ℕ × ℕ)) := corr X (shift z.1) (shift z.2)
+
+def moment (X : ℕ) (s : Finset (ℕ × ℕ)) := empirical (fun n => (block s X n)^2) X
+```
+
+`A303656lean/ShiftTies.lean` [L17](A303656lean/ShiftTies.lean#L17)、[L19](A303656lean/ShiftTies.lean#L19)、[L21](A303656lean/ShiftTies.lean#L21)、[L23](A303656lean/ShiftTies.lean#L23)、[L87](A303656lean/ShiftTies.lean#L87)
+
+```lean
+def pairBox (X : ℕ) := box X ×ˢ box X
+
+def ties (X : ℕ) := (pairBox X).filter fun z => shift z.1 = shift z.2
+
+def unequal (X : ℕ) := (pairBox X).filter fun z => shift z.1 ≠ shift z.2
+
+def reconstruct (z : Index) : Index × Index :=
+  let c := (5^z.2-1 : ℕ).factorization 3
+  let d := (3^z.1-1 : ℕ).factorization 5
+  ((c,d+z.2),(c+z.1,d))
+
+def tieMass (X : ℕ) := (∑ z ∈ ties X, value X z) / ((box X).card:ℝ)^2
+```
+
+### G3c · V 的除数尾
+
+V audit PDF 第 12–13 页 T2–T4。仅取奇除数，用 exp(√k) 分界并对较大除数用已证的对数矩界。没有增加假设。
+
+`A303656lean/ShiftCongruence.lean` [L45](A303656lean/ShiftCongruence.lean#L45)
+
+```lean
+def gap (z : Index × Index) := Nat.dist (shift z.1) (shift z.2)
+```
+
+`A303656lean/DivisorHorizon.lean` [L15](A303656lean/DivisorHorizon.lean#L15)、[L17](A303656lean/DivisorHorizon.lean#L17)
+
+```lean
+def budget (k : ℕ) := 2 * log k + 4 * log 5
+
+def largeErr (k : ℕ) := 2 * (10 + 8 * budget k) * budget k / √k
+```
+
+`A303656lean/CorrTail.lean` [L14](A303656lean/CorrTail.lean#L14)、[L16](A303656lean/CorrTail.lean#L16)、[L18](A303656lean/CorrTail.lean#L18)、[L20](A303656lean/CorrTail.lean#L20)
+
+```lean
+def tailDiv (Y m : ℕ) := (oddDiv m).filter fun d => Y < d
+
+def tailMass (Y m : ℕ) := ∑ d ∈ tailDiv Y m, 1/(d:ℝ)
+
+def middle (Y k : ℕ) := Icc (Y+1) ⌊exp (√k)⌋₊
+
+def leftover (Y : ℕ) := (∑' d, term5 d) - ∑ d ∈ range (Y+1), term5 d
+```
+
+### G3d · 有限核的公因子分组
+
+V audit PDF 第 14–15 页 L3–L5。沿用 Quad.kernel 和范数差的有限线性化。这里只取证明二阶矩上界需要的正项。
+
+`A303656lean/OddBasel.lean` [L16](A303656lean/OddBasel.lean#L16)、[L18](A303656lean/OddBasel.lean#L18)
+
+```lean
+def primitiveFactor (s : Finset ℕ) := ∏ p ∈ s, (1 - 1/(p:ℝ)^2)
+
+def sifted (s : Finset ℕ) (n : ℕ) : ℝ :=
+  if ∀ p ∈ s, ¬p ∣ n then 1/(n:ℝ)^2 else 0
+```
+
+`A303656lean/PrimitiveClass.lean` [L19](A303656lean/PrimitiveClass.lean#L19)、[L21](A303656lean/PrimitiveClass.lean#L21)、[L23](A303656lean/PrimitiveClass.lean#L23)
+
+```lean
+def tag (r : ℕ) (b : Bool) (x : ℕ) : Prop := r ∣ x ∧ (2*r ∣ x ↔ b = false)
+
+def both (r : ℕ) (a : Plane q) : Prop := r ∣ a.1.val ∧ r ∣ a.2.val
+
+def cell (s : Finset ℕ) (r : ℕ) (u v : Bool) (a : Plane q) : Prop :=
+  tag r u a.1.val ∧ tag r v a.2.val ∧ ∀ p ∈ s, ¬ both (r*p) a
+```
+
+`A303656lean/LayerPrice.lean` [L17](A303656lean/LayerPrice.lean#L17)、[L19](A303656lean/LayerPrice.lean#L19)、[L22](A303656lean/LayerPrice.lean#L22)、[L81](A303656lean/LayerPrice.lean#L81)
+
+```lean
+def avoid (q : ℕ+) (r : ℕ) := (q.val/r).primeFactors.erase 2
+
+def portion (q : ℕ+) (m r : ℕ) (a : Plane q) :=
+  bit (content a = r) * (π^2 * (q.val * entry a (m:ZMod q.val)))
+
+def price (q : ℕ+) (m r : ℕ) := avg (portion q m r)
+
+def allowed (q : ℕ+) (m r : ℕ) (w : Bool × Bool) : Prop :=
+  w ≠ (false,false) ∧ ∀ a : Plane q, cell (avoid q r) r w.1 w.2 a →
+    m ≡ a.1.val^2 + a.2.val^2 [MOD 2*r]
+```
+
+### G3d · 截断主项
+
+V audit PDF 第 15 页 L4–L5。先固定奇除数界 Y 和二进截断 a，再对模数 2^a Y! 应用 kernel_box。
+
+`A303656lean/PriceSum.lean` [L73](A303656lean/PriceSum.lean#L73)、[L75](A303656lean/PriceSum.lean#L75)、[L77](A303656lean/PriceSum.lean#L77)
+
+```lean
+def smallDiv (Y m : ℕ) := (oddDiv m).filter fun d => d ≤ Y
+
+def headMass (Y m : ℕ) := ∑ d ∈ smallDiv Y m, 1/(d:ℝ)
+
+def layerIndex (z : ℕ × ℕ) := 2^z.2*z.1
+```
+
+`A303656lean/KernelComparison.lean` [L14](A303656lean/KernelComparison.lean#L14)、[L16](A303656lean/KernelComparison.lean#L16)、[L18](A303656lean/KernelComparison.lean#L18)
+
+```lean
+def modulus (Y a : ℕ) : ℕ+ := ⟨2^a * Y.factorial,by positivity⟩
+
+def loss (Y a : ℕ) := 24/(2:ℝ)^a * (1 + log Y)
+
+def finiteMain (q : ℕ+) (z : Index × Index) :=
+  π^2 * kernel q (shift z.1) (shift z.2)
+```
+
+### G3e · 主项与均方极限
+
+V audit §4、§7。C 仍取项目定义的 f∞ 平方积分。mainAvg 对零差赋零，实际等平移相关另计。
+
+`A303656lean/MainAverage.lean` [L15](A303656lean/MainAverage.lean#L15)
+
+```lean
+def mainAvg (X : ℕ) := mean (pairBox X) (fun z => coeff (gap z))
+```
+
+`A303656lean/BoxLimit.lean` [L15](A303656lean/BoxLimit.lean#L15)
+
+```lean
+def inner (X : ℕ) := block (box X) X
+```
+
+### G5 · 素数幂模数的等差数列
+
+为核对引理 8 弱计数界中的素数条件，只需在模数 ℓ^k≤√x 时筛 1+ℓ^k j。采用 Selberg 上界筛的标准平方权恒等式。相关资料见锁定版 Mathlib/NumberTheory/SelbergSieve.lean 第 13–34 行及该文件列出的 Heath-Brown, Lectures on sieves。下列权的二次型主项为 ∑ μ²(r)φ(r)/r²≤G，G=∑1/r。每个内积的误差至多 z²。任取 squarefree 水平时先得 |S|G²≤NG+z⁴。对选定的 levels 另证 G≥1 和 log(z+1)≤8G，最后支付小素数与截断余项。没有假设 Brun–Titchmarsh 或任何筛余项。
+
+`A303656lean/SieveDiagonal.lean` [L68](A303656lean/SieveDiagonal.lean#L68)
+
+```lean
+def weight (r d : ℕ) : ℝ := (μ r:ℝ) / r * (μ (r/d):ℝ) * d
+```
+
+`A303656lean/SieveProgression.lean` [L14](A303656lean/SieveProgression.lean#L14)
+
+```lean
+def progression (h j : ℕ) := h * j + 1
+```
+
+`A303656lean/SieveQuadratic.lean` [L15](A303656lean/SieveQuadratic.lean#L15)、[L64](A303656lean/SieveQuadratic.lean#L64)
+
+```lean
+def row (r n : ℕ) := ∑ d ∈ r.divisors, weight r d * bit (d ∣ n)
+
+def normalizer (s : Finset ℕ) := ∑ r ∈ s, 1/(r:ℝ)
+```
+
+`A303656lean/SieveMass.lean` [L15](A303656lean/SieveMass.lean#L15)、[L17](A303656lean/SieveMass.lean#L17)
+
+```lean
+def units (p z : ℕ) := (Icc 1 z).filter fun n => ¬p ∣ n
+
+def levels (p z : ℕ) := (units p z).filter Squarefree
+```
+
+`A303656lean/SievePrimes.lean` [L56](A303656lean/SievePrimes.lean#L56)
+
+```lean
+def depth (x : ℝ) := ⌊x^(1/16:ℝ)⌋₊
+```
+
+### G5 · 用有限对数和得到弱计数界
+
+沿用修正稿第 29 行的两部分。令 d(p)=ordₚ5。除 p=5 外，d(p)∣p−1。在 y≤√x 的分支，对每个 ℓ≤y 截断至 height x ℓ，余项由 3 倍已计次数覆盖。log_moment 的系数 3168=3·264·2·2。log d(p)>log x/4 的部分给出 12672，小阶部分由 log²x≤16√x 和 log y≥1/2 得到 96。两项合并取 12800。y>√x 时用 π(x)≤8x/log x 即够。该界只代替引理 8 使用的弱推论。正式的 (PS) 记号和下端不变。
+
+`A303656lean/PowerLevels.lean` [L16](A303656lean/PowerLevels.lean#L16)、[L18](A303656lean/PowerLevels.lean#L18)
+
+```lean
+def height (x : ℝ) (l : ℕ) := Nat.log l ⌊√x⌋₊
+
+def occurrences (x : ℝ) (l p : ℕ) :=
+  ∑ j ∈ range (height x l), bit (l^(j+1) ∣ p-1)
+```
+
+`A303656lean/OrderMoment.lean` [L16](A303656lean/OrderMoment.lean#L16)
+
+```lean
+def orderCut (x : ℝ) := ⌊x^(1/4:ℝ)⌋₊
+```
+
+### G5 · H_PS 与最终结论的前提
+
+修正稿 (PS) 的原文见 H_PS_of_PS02 一项。(PS) 经 Dickman.decay 和以 Chebyshev.pi_le_log4_mul_div 证明的 pi_upper 得到 psMain_upper，再由 weak_of_bound 保留原起点和隐常数，得到下面的 WeakBound。H_PS 的全称参数仍在修正范围内。primeTail_of_weak 证明这一弱命题已经足够。另一路由 weak_count 对实数 2≤y≤x 取绝对系数 12800=50·256，既能证明 H_PS，也能直接给出各段统一估计，得 B=38400。以上步骤全由 Lean 证明。主入口 AC.density_zero 仍需 Chamizo2022、OldCertificate 和 TailCondition。G4 的 AC.Limit.density_zero 保留 PS02 参数以供比对。
+
+`A303656lean/WeakPS.lean` [L18](A303656lean/WeakPS.lean#L18)、[L25](A303656lean/WeakPS.lean#L25)
+
+```lean
+def WeakBound (A x₀ : ℝ) : Prop :=
+  ∀ x ≥ x₀, ∀ y ≥ (2:ℝ), exp (√(log x * log (log x))) ≤ y → y ≤ x →
+    ((psPrimes x y).card : ℝ) ≤ A * (256 * x * log y / (log x)^2)
+
+def H_PS : Prop := ∃ A > 0, ∃ x₀ : ℝ, WeakBound A x₀
+```
