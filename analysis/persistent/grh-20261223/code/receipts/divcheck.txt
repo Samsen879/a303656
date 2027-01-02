@@ -1,0 +1,13 @@
+sample 128 79661 ref 133 admit 1737 cells 38 rows 316
+split 128 66 150 10 19 expanded 1076 coprime removals 278
+sample 256 77639 ref 130 admit 917 cells 32 rows 161
+split 256 44 94 0 9 expanded 678 coprime removals 244
+sample 512 75495 ref 126 admit 912 cells 33 rows 184
+split 512 50 85 1 10 expanded 692 coprime removals 82
+sample 1024 73964 ref 124 admit 928 cells 36 rows 179
+split 1024 38 127 0 58 expanded 1238 coprime removals 654
+sample 2048 72414 ref 121 admit 633 cells 31 rows 96
+split 2048 30 63 0 7 expanded 540 coprime removals 100
+sample 4095 70519 ref 118 admit 260 cells 20 rows 36
+split 4095 25 48 2 7 expanded 412 coprime removals 78
+total 253 567 4636 1436 PASS

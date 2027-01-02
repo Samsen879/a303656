@@ -1,0 +1,7 @@
+coefficients and exponents b=64..1024 PASS
+pole and symmetric Toeplitz 12 PASS
+scalar labels 659 primes 186 split entries 4108 words 22087 PASS
+synthetic 7 11 19 31 35 55 words 47 pairs 653 order-dependent True scaled truth 23560/2673 ratio floor x1e9 890635106431
+synthetic 43 91 271 words 113 pairs 3083 order-dependent True scaled truth 75200/130977 ratio floor x1e9 6266504263
+synthetic 23 47 67 79 words 36 pairs 126 order-dependent True scaled truth 3658513000/3212803737 ratio floor x1e9 33323395499
+PASS

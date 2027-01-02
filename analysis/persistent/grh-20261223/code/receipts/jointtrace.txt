@@ -1,0 +1,8 @@
+powers PASS
+group 45 7 17 6 A B 1 1 p 1617211 81470971 distinct T 3
+group 45 7 19 6 A B 1 1 p 14567491 75039931 distinct T 3
+group 45 11 17 6 A B 5 9 p 2137411 119644471 distinct T 5
+group 45 13 23 6 A B 1 1 p 62781031 188881291 distinct T 2
+('changed', 516) ('direct', 4584) ('directions', 366) ('positions', 24) ('powers', 13176) ('true_excluded', 48) ('unit', 1923) PASS
+k first_states low_states union_tests positive floor_gain 4 7108 18225 686 684 2 PASS
+k first_states low_states union_tests positive floor_gain 32 446048 18225 686 684 4810 PASS

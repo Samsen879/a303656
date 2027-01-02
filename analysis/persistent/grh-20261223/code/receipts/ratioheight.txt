@@ -1,0 +1,14 @@
+panels places hits repeated ratios differences systems common 112 78624 27936 304 6399 1088 554
+s t m 56 40 47 k q height 9 95 37800 bits 14 3 33 31
+s t m 64 48 53 k q height 11 107 47925 bits 20 7 33 39
+s t m 80 60 65 k q height 13 145 88145 bits 30 17 33 57
+s t m 128 96 106 k q height 21 217 198747 bits 62 42 34 108
+s t m 128 96 112 k q height 21 217 198747 bits 62 34 34 102
+log2 direct floor -1
+log2 direct floor -1
+log2 direct floor 60
+log2 direct floor 32
+log2 direct (165) floor 32
+s t m 256 172 211 k q height 38 365 570078 bits 133 128 34 255
+s t m 512 340 425 k q height 74 723 2244085 bits 296 293 34 547
+uniform endpoint tests 195

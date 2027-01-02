@@ -1,0 +1,8 @@
+C>=X^.2, j>= 2048 factor up x1e9 132344231
+C>=X^.2, j>= 4096 factor up x1e9 71191422
+C>=X^.2, j>= 65536 factor up x1e9 5684487
+C>=X^.2, j>= 4294967296 factor up x1e9 162
+constants and odd initial prime products to 65536 bits PASS
+exact residue masses 2480 PASS
+all ordered pairs in each small Q group 5102 PASS
+samples right of 2^39 548 mean price ratios up x1e9 298175905 298175905 196753050 196753050 180309590 180309590

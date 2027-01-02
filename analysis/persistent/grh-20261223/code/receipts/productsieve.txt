@@ -1,0 +1,15 @@
+k, floor of 1000*(1-upper)/eps 18 9270
+k, floor of 1000*(1-upper)/eps 19 9270
+k, floor of 1000*(1-upper)/eps 20 9270
+k, floor of 1000*(1-upper)/eps 24 9270
+k, floor of 1000*(1-upper)/eps 40 9270
+k, floor of 1000*(1-upper)/eps 80 9270
+k, floor of 1000*(1-upper)/eps 100 9270
+k, floor of 1000*(1-upper)/eps 128 9270
+constants PASS
+box tuples, prime tuples, characters, sieve tests, pairs 6080 1263 2253 21 1491 PASS
+j, square, kept, high-power loss, switched, unique 18 16 95 1 25 86 PASS
+j, square, kept, high-power loss, switched, unique 20 43 483 0 100 376 PASS
+j, square, kept, high-power loss, switched, unique 22 139 1450 9 664 1120 PASS
+j, square, kept, high-power loss, switched, unique 24 406 4978 40 1904 3936 PASS
+j, square, kept, high-power loss, switched, unique 26 463 12986 29 3995 10971 PASS

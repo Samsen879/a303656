@@ -1,0 +1,9 @@
+L upper1 upper2 x1e5 down 262 33194 29861
+L upper1 upper2 x1e5 down 512 33264 29931
+L upper1 upper2 x1e5 down 1024 33299 29966
+L upper1 upper2 x1e5 down 4096 33325 29991
+bounds 7931 PASS
+parts [('extra', 1), ('pair', 7), ('small', 4224), ('survives', 4231)]
+multiple C in tiny sample 0
+true [('B not divide D', 3), ('B>1', 211), ('C>1', 756), ('common s,t', 3), ('groups', 756), ('multiple C', 0), ('split', 1781)]
+sets [('checks', 2400), ('remain', 6271), ('removed', 3629)]

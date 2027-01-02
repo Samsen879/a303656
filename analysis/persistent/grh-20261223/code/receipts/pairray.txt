@@ -1,0 +1,29 @@
+m a rows split 3 5 12 4
+m a rows split 5 3 12 1
+m a rows split 7 3 12 0
+m a rows split 7 5 12 1
+m a rows split 9 5 12 3
+m a rows split 11 3 12 1
+m a rows split 11 5 12 0
+m a rows split 13 3 12 2
+m a rows split 13 5 12 1
+m a rows split 17 3 12 0
+m a rows split 17 5 12 0
+m a rows split 19 3 12 0
+m a rows split 19 5 12 0
+m a rows split 21 5 12 1
+m a rows split 23 3 12 0
+m a rows split 23 5 12 0
+m a rows split 25 3 12 1
+m a rows split 27 5 12 0
+m a rows split 31 3 10 0
+m a rows split 31 5 10 0
+m a rows split 35 3 12 0
+m a rows split 49 3 9 0
+m a rows split 49 5 9 0
+m a rows split 77 3 6 0
+m a rows split 77 5 6 1
+m a rows split 91 3 5 0
+m a rows split 91 5 5 0
+rows split pairs equal valuations 288 16 4850 364 221224
+PASS

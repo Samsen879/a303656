@@ -1,0 +1,21 @@
+local weights 810 constants PASS
+hits 1661054 coset cells 33596 projections 49
+q 31721 pairs 10 pair projections 116 cuts 488 four-label 976 proper nontrivial 468
+q 42221 pairs 10 pair projections 71 cuts 363 four-label 726 proper nontrivial 194
+all b 1568 188 25 1 0 0 0 0
+all theta0 225 422 415 345 208 109 54 4
+all theta1/4 195 299 363 338 269 175 138 5
+all theta1 130 143 214 263 275 313 391 53
+late b 52 9 1 0 0 0 0 0
+late theta0 9 24 8 11 6 3 0 1
+late theta1/4 7 16 14 8 8 5 3 1
+late theta1 7 5 13 10 8 5 7 7
+early b 1147 146 19 1 0 0 0 0
+early theta0 155 296 311 254 164 86 45 2
+early theta1/4 138 205 260 260 200 135 113 2
+early theta1 86 105 148 184 213 237 314 26
+cross b 369 33 5 0 0 0 0 0
+cross theta0 61 102 96 80 38 20 9 1
+cross theta1/4 50 78 89 70 61 35 22 2
+cross theta1 37 33 53 69 54 71 70 20
+PASS

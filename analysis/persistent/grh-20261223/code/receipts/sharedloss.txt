@@ -1,0 +1,12 @@
+L,b,ends x1e6 down 262 236 299572 332388 332623
+L,b,ends x1e6 down 512 484 299792 332873 332987
+L,b,ends x1e6 down 1024 994 299899 333109 333165
+L,b,ends x1e6 down 4096 4062 299975 333278 333292
+endpoints 7931
+Euler t 1 finite ratio upper ppm 996789
+Euler t 2 finite ratio upper ppm 987974
+Euler t 4 finite ratio upper ppm 867296
+Euler t 9 finite ratio upper ppm 451
+model ppm c x1 x2 other W z down 310000 102000 100000 [108000] 306000 310463
+model ppm c x1 x2 other W z down 332550 111000 55800 [82885, 82865] 333200 333259
+two extra grid 1086640 2163

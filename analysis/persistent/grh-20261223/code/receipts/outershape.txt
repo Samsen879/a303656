@@ -1,0 +1,6 @@
+H x1e8 9142000 19300000 19646000
+H x1e8 -9300000 -9200000 10425000
+H x1e8 10440000 740000 15495000
+arithmetic 262 PASS
+actual keys [(('joint', False), 7268), (('joint', True), 2535), ((0, False), 2354), ((0, True), 309), ((1, False), 83835), ((1, True), 1139)]
+index grid 2000 [('common and three', 12), ('eight', 8), ('removed if common small', 172)]

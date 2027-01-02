@@ -1,0 +1,10 @@
+constant checks OK; (3740) parameter cases 5000
+sigma 1/2 gamma (a=1,2,4,16) 19/48 19/48 3/8 11/32
+sigma 1/2 gamma_plus (a=1,2,4,16) 3/8 3/8 5/16 17/64
+sigma 1 gamma (a=1,2,4,16) 1/6 1/8 1/16 1/64
+sigma 1 gamma_plus (a=1,2,4,16) 1/6 1/8 1/16 1/64
+zero projections <2^12 651 classes 476 ordered pairs, d>1 283 different on d 62
+odd prime bases <2^19 43389 power bins 1404 psi branch 234
+inert <2^18 11526 h,g,D products 10975 10980 11407
+both orders contain Q 11371 Gamma>1 110 parity fibres 196
+b,i,a groups 192 a>=2 76 rows 11407 ordered pairs including diagonal 71829

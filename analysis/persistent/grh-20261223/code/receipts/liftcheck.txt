@@ -1,0 +1,9 @@
+integer witnesses 214210 rough intervals 720 PASS
+group choices 968 and three bad-prefix comparisons PASS
+example 256 7 36 x1e6 before, after 17485474 11265410 17076921 11159878
+example 256 9 44 x1e6 before, after 54154232 33286447 52130189 32636190
+example 256 11 56 x1e6 before, after 120584132 72408070 115457743 70453144
+example 256 12 0 x1e6 before, after 159988850 95945829 152682720 93316766
+example 300 8 34 x1e6 before, after 6225044 4106142 6100284 4062855
+example 350 9 34 x1e6 before, after 1798284 1270558 1772349 1259053
+whole strips 1506 random strict 978 PASS

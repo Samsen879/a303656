@@ -1,0 +1,4 @@
+endpoints 905 PASS
+factors [('monotonicity', 260282), ('overlap', 546), ('split', 33944)]
+lifts [('all elements', 117674), ('d,z overlap', 32), ('groups', 2990), ('inert C>1', 452), ('s,b overlap', 73), ('s,dz overlap', 541), ('s>1 b>1 z>1', 26), ('split', 3421), ('z,b overlap', 18)]
+deletion [('left', 51400), ('retained', 8), ('right', 16)]

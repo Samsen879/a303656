@@ -1,0 +1,7 @@
+prime sum, two sieve tails, rounding, high powers PASS
+L 512 exponents x1000 -181 805 -73 205 1115
+L 2048 exponents x1000 -50 945 58 336 1245
+L 65536 exponents x1000 -2 997 106 384 1293
+random residue masks 330 quadratic terms 19894 PASS
+subset truncations 19 PASS
+axis pairs 5205 example at D=2802785*3^1278: floor t 1418 lg H lower 1928

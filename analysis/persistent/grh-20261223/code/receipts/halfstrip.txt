@@ -1,0 +1,8 @@
+high zeros x2^72 ceil, limit 4712690 8388608
+poles type 0,1 ceil x2^48, combined limit 80461488 20256910 134217728
+unsubtracted powers x2^72 ceil, limit 49381 65536
+interval, powers tests 10605 2525
+inert primes, scaled zero rows 6155 19767
+truth 0 8393 12663 10256 mask 0 12558 12663 17149 removed 19767 7209 7104 2618
+pole ratios, power cases 74 4798
+PASS

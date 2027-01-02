@@ -1,0 +1,9 @@
+odd primes 82024 head x2^96 up 77776859530457035760555885198 ratio, head, tail scaled 1e12 up 116370984799 981681981032 11658580817
+A 2.01 E x1e8 up 258148765 xi x1e8 up 40642507 K upper 148 bits 8
+A 3.1 E x1e8 up 394440327 xi x1e8 up 74299715 K upper 3163 bits 12
+A 4.1 E x1e8 up 587739355 xi x1e8 up 87436634 K upper 102764 bits 17
+A 6.25 E x1e8 up 1525940052 xi x1e8 up 96857304 K upper 26826698154 bits 35
+A 8.01 E x1e8 up 4028360423 xi x1e8 up 96962743 K upper 2441824453327336669263 bits 72
+local J 120 PASS
+cuts [('complete', 81370), ('late model', 5), ('more than one dropped', 8752), ('overflow', 9145), ('partial power', 4643)]
+history [('L2 tests', 864), ('labels', 186), ('large', 6), ('positive correction', 11), ('small', 934), ('tables', 80)]

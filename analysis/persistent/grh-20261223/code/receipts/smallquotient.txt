@@ -1,0 +1,5 @@
+euler 82024 up x2^96 17303021569402473710908518470342 PASS
+row 2 bits 54 slope at 262 and 512 2896/5 1376
+row 1 bits 43 slope at 262 and 512 896/5 576
+beta x1e15 up 251052376611292 costs PASS
+integer checks [('D split', 6312), ('cover', 29470), ('n split', 10732), ('non-coprime', 1011), ('outside', 1417), ('overlap', 2475), ('zero non-coprime', 122)]
