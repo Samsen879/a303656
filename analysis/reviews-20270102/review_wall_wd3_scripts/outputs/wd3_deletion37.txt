@@ -1,0 +1,4 @@
+(37) bound, order-independence, maximality, monotonicity on 400 random instances: PASS  (max deleted/bound = 0.667)
+(37) attained: q=7, R=3, U=1: deleted 18 = bound 18: PASS
+(41) chain (sum W/d)^2 <= (sum 1/d)(1+1/R) P on 2000 random instances: PASS
+ALL PASS

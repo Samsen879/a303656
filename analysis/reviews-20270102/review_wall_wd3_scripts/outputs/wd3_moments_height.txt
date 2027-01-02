@@ -1,0 +1,12 @@
+t=  1: sum log p =      0.693   8log225 t^1.5 =     43.329   44 t^1.5 =       44.0   missing primes<=1e6: 0  PASS
+t=  2: sum log p =      0.693   8log225 t^1.5 =    122.552   44 t^1.5 =      124.5   missing primes<=1e6: 0  PASS
+t=  4: sum log p =      2.639   8log225 t^1.5 =    346.630   44 t^1.5 =      352.0   missing primes<=1e6: 0  PASS
+t=  9: sum log p =     13.380   8log225 t^1.5 =   1169.878   44 t^1.5 =     1188.0   missing primes<=1e6: 0  PASS
+t= 16: sum log p =     31.632   8log225 t^1.5 =   2773.043   44 t^1.5 =     2816.0   missing primes<=1e6: 0  PASS
+t= 25: sum log p =     46.568   8log225 t^1.5 =   5416.100   44 t^1.5 =     5500.0   missing primes<=1e6: 0  PASS
+t= 36: sum log p =     67.860   8log225 t^1.5 =   9359.021   44 t^1.5 =     9504.0   missing primes<=1e6: 0  PASS
+t= 49: sum log p =     90.910   8log225 t^1.5 =  14861.780   44 t^1.5 =    15092.0   missing primes<=1e6: 0  PASS
+t= 64: sum log p =    138.012   8log225 t^1.5 =  22184.347   44 t^1.5 =    22528.0   missing primes<=1e6: 0  PASS
+t= 81: sum log p =    179.547   8log225 t^1.5 =  31586.698   44 t^1.5 =    32076.0   missing primes<=1e6: 0  PASS
+t=100: sum log p =    237.241   8log225 t^1.5 =  43328.803   44 t^1.5 =    44000.0   missing primes<=1e6: 0  PASS
+ALL PASS

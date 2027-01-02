@@ -1,0 +1,13 @@
+M=3: tuples=48 zero-or-too-big norms=0 max|N|/4^phi=7.500e-01 PASS
+   inert p=1 mod 3 up to 2e4: 569 primes, (M3) fails for 0; every collision divides its norm: PASS (0 collisions)
+M=5: tuples=480 zero-or-too-big norms=0 max|N|/4^phi=3.125e-01 PASS
+   inert p=1 mod 5 up to 2e4: 282 primes, (M3) fails for 1; every collision divides its norm: PASS (10 collisions)
+M=7: tuples=2016 zero-or-too-big norms=0 max|N|/4^phi=1.094e-01 PASS
+   inert p=1 mod 7 up to 2e4: 189 primes, (M3) fails for 1; every collision divides its norm: PASS (14 collisions)
+M=9: tuples=5760 zero-or-too-big norms=0 max|N|/4^phi=4.219e-01 PASS
+   inert p=1 mod 9 up to 2e4: 188 primes, (M3) fails for 2; every collision divides its norm: PASS (72 collisions)
+M=11: tuples=13200 zero-or-too-big norms=0 max|N|/4^phi=1.074e-02 PASS
+   inert p=1 mod 11 up to 2e4: 116 primes, (M3) fails for 4; every collision divides its norm: PASS (176 collisions)
+M=15: tuples=47040 zero-or-too-big norms=0 max|N|/4^phi=3.164e-01 PASS
+   inert p=1 mod 15 up to 2e4: 138 primes, (M3) fails for 6; every collision divides its norm: PASS (510 collisions)
+ALL PASS

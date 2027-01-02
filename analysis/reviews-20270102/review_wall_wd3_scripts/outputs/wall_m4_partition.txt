@@ -1,0 +1,11 @@
+q=3 K=4 L=1: records=660  sum of lifts=8748  #dirs mod q^2K=8748  exactly-one-record=PASS
+   per-q counts: violations=0  max(count/bound) small-u=1.0000 large-u=0.8333  PASS
+q=5 K=4 L=1: records=20670  sum of lifts=468750  #dirs mod q^2K=468750  exactly-one-record=PASS
+   per-q counts: violations=0  max(count/bound) small-u=1.0000 large-u=0.5000  PASS
+q=3 K=6 L=2: records=49140  sum of lifts=708588  #dirs mod q^2K=708588  exactly-one-record=PASS
+   per-q counts: violations=0  max(count/bound) small-u=1.0000 large-u=0.8333  PASS
+q=7 K=4 L=1: records=211400  sum of lifts=6588344  #dirs mod q^2K=6588344  exactly-one-record=PASS
+   per-q counts: violations=0  max(count/bound) small-u=1.0000 large-u=0.5000  PASS
+q=3 K=4 L=2: records=660  sum of lifts=8748  #dirs mod q^2K=8748  exactly-one-record=PASS
+   per-q counts: violations=0  max(count/bound) small-u=1.0000 large-u=0.8333  PASS
+ALL PASS

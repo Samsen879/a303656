@@ -1,0 +1,40 @@
+[PASS] T exponent = 5/2 - 1/5 + 1/15 (v-coeff): 71/30 == 71/30
+[PASS] D_* = X^{1/2+8 delta}, delta=v/120: 1/15 == 1/15
+[PASS] L0/T exponent: -1/15 == -1/15
+[PASS] C^{3/2}/T exponent: -7/60 == -7/60
+[PASS] C^{3/2} const part = 1/2: 1/2 == 1/2
+[PASS] Y^{3/2}/(H T) exponent: -29/120 == -29/120
+[PASS] Y^{3/2}/H const part = 1/2: 1/2 == 1/2
+[PASS] unnormalised C^{3/2} v-coeff = 2.25: 9/4 == 9/4
+[PASS] unnormalised Y^{3/2}/H v-coeff = 2.125: 17/8 == 17/8
+[PASS] (4) total at X^v=2^120: 884747/134217728 == 884747/134217728
+[PASS] (4) total < .01: 0.006592
+[PASS] (1/2+2.3v)(1-3v)-(1/2+.75v) = v(.05-6.9v) > 0 on v in (0, .001]
+[PASS] ... identity: -131/980 == -131/980
+[PASS] T/Y exponent 97/60: 97/60 == 97/60
+[PASS] (S) margin 97/60 - 1.6 = 1/60: 1/60 == 1/60
+[PASS] C exponent - 2*(43/20)v > 0 on v in (0, .001]
+[PASS] Z^2 v-coeff: 71/45 == 71/45
+[PASS] Z^2 - C margin 7/90: 7/90 == 7/90
+[PASS] H1 = Y^{3/2}/T exponent 1/4 - 149/120 v: (Fraction(1, 4), Fraction(-149, 120)) == (Fraction(1, 4), Fraction(-149, 120))
+[PASS] H1 - H margin 29/120: 29/120 == 29/120
+[PASS] BT range (9): 97/60 - (1/2+71v/30) > 0 on v in (0, .001]
+[PASS] BT range §2: (1-v)(1/2+2.3v) - (1/2+3v/4) = v(1.05-2.3v) > 0 on v in (0, .001]
+[PASS] Y^2/L0 exponent: (Fraction(1, 2), Fraction(-4, 5)) == (Fraction(1, 2), Fraction(-4, 5))
+[PASS] log(L/d) >= (31/20)vV: L0 - Y v-coeff: 31/20 == 31/20
+[PASS] T k / D_* exponent 5/2: 5/2 == 5/2
+[PASS] (15) exponent: 373/90 == 373/90
+[PASS] (38) (q-1)R_q/U_q exponent: 97/60 == 97/60
+[PASS] U_q max exponent: 13/20 == 13/20
+[PASS] R_q lower exponent: 1/4 == 1/4
+[PASS] (39) mass-loss exponent: 5/2 == 5/2
+[PASS] (41) r/sqrt k exponent: 12/5 == 12/5
+[PASS] (41) squared: 24/5 == 24/5
+[PASS] (42) gain over (9): 47/60 == 47/60
+[PASS] (42) BT range (1-v)12/5 - (1/2+3v/4)  [per v] > 0 on v in (0, .001]
+[PASS] (43) ratio exponent const 3/4: 3/4 == 3/4
+[PASS] (43) ratio exponent v-coeff -13/5: -13/5 == -13/5
+[PASS] REPORT §5: Y^{3/2}/T v-coeff: -149/120 == -149/120
+[PASS] conditional ratio exponent: -97/60 == -97/60
+
+TOTAL 38/38 PASS
