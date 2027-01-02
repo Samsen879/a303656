@@ -1,0 +1,17 @@
+main combos deleted=245, main labels kept=119, complement labels=36
+orders h,g>1, lcm=D | (p-1)/2, characters (+,-): PASS
+common torus 1225 x 1225 = 1500625 points
+complement labels: every nonzero-target fibre of c=01 has <= 1 point (all z): PASS
+  (info) main labels, max nonzero fibre size over all z (toy primes too small for (M3)): 49
+  (info) complement labels whose fixed target happens to be 0 (a full line): 8
+each row holds <= one class mod g: PASS
+full cover of the common torus: PASS  (uncovered=0, min mult=1)
+zero-target fibres (main labels and complement labels with z=0) are full lines (hg/D points): PASS
+non-primitive inputs: 89425 all covered: PASS
+minimal subcover: 141 labels, each with an exclusive point: PASS
+  L3 ell=5: active users=128 (>= 5: True); axis h: top level J=2, labels at top=85 (>= 5: True); axis g: top level J=2, labels at top=85 (>= 5: True)
+  L3 ell=7: active users=132 (>= 7: True); axis h: top level J=2, labels at top=98 (>= 7: True); axis g: top level J=2, labels at top=98 (>= 7: True)
+L3 both counts on the minimal cover: PASS
+ALL PASS
+negative control: main table alone leaves 1006950 points uncovered (as expected)
+every point missed by the main table agrees mod q with a short vector at some q: PASS

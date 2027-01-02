@@ -1,0 +1,24 @@
+p=211 h=105 g=105 c=(0, 1): 96x96 base pairs, 4608 distinct functions
+   family [(105, 105)]: lcm-condition=True  histograms determine f=True  PASS
+   family [(1, 1)]: lcm-condition=False  histograms determine f=False  PASS
+   family [(15, 21), (35, 15)]: lcm-condition=True  histograms determine f=True  PASS
+   family [(15, 105)]: lcm-condition=False  histograms determine f=False  PASS
+   family [(3, 5), (5, 7), (7, 3)]: lcm-condition=True  histograms determine f=True  PASS
+   family [(3, 5), (5, 7)]: lcm-condition=False  histograms determine f=False  PASS
+   family [(21, 1), (5, 105)]: lcm-condition=True  histograms determine f=True  PASS
+   family [(35, 35), (3, 3)]: lcm-condition=True  histograms determine f=True  PASS
+   family [(105, 1)]: lcm-condition=False  histograms determine f=False  PASS
+p=211 h=105 g=105 c=(1, 0): 96x96 base pairs, 4608 distinct functions
+   family [(105, 105)]: lcm-condition=True  histograms determine f=True  PASS
+   family [(1, 1)]: lcm-condition=False  histograms determine f=False  PASS
+   family [(15, 21), (35, 15)]: lcm-condition=True  histograms determine f=True  PASS
+   family [(15, 105)]: lcm-condition=False  histograms determine f=False  PASS
+   family [(3, 5), (5, 7), (7, 3)]: lcm-condition=True  histograms determine f=True  PASS
+   family [(3, 5), (5, 7)]: lcm-condition=False  histograms determine f=False  PASS
+p=211 h=15 g=35 c=(1, 1): 16x48 base pairs, 768 distinct functions
+   family [(15, 35)]: lcm-condition=True  histograms determine f=True  PASS
+   family [(3, 7), (5, 5)]: lcm-condition=True  histograms determine f=True  PASS
+   family [(3, 35), (5, 7)]: lcm-condition=True  histograms determine f=True  PASS
+   family [(3, 35), (15, 5)]: lcm-condition=True  histograms determine f=True  PASS
+   family [(5, 35)]: lcm-condition=False  histograms determine f=False  PASS
+ALL PASS

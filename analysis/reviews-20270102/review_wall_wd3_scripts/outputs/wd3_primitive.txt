@@ -1,0 +1,8 @@
+odd 3<=d<=2001: B_d pairs l>d = 253, inert = 208, inert & l|A_d = 106  (author: 253 / 208 / 106)  MATCH
+unfactored B_d: none
+(a) squarefree d > P^+(d)^2 has no non-primitive inert factor: PASS
+    non-primitive inert factors found (d, l, h_l, g_l): [(21, 7, 3, 3), (147, 7, 3, 3), (253, 23, 11, 11), (737, 67, 11, 11), (903, 43, 21, 21), (1029, 7, 3, 3), (1081, 47, 23, 23)] ... total 7
+(b) inert l | A_d, l not | 2d  =>  ord 9 = d, ord 5 = 2d: PASS
+(d) d=21 example: [(21, 7, 3, 3)] PASS
+(c) inert l <= 2000000 with h=g=d<=2001, 5^d=-1: 106 primes, all divide A_d: PASS
+ALL PASS

@@ -1,0 +1,10 @@
+D=105 p=211 s-=1 s+=16: complete-block ascending low-state traces (all c, z) identical: PASS
+   order dependence: half-revealed q-block distinguishes: True;  first-axis q-digit read first distinguishes: True
+   joint |F1∩F2| differs for some fixed targets (z1,z2,minus,plus): (0, 0, 1, 7)
+D=231 p=463 s-=1 s+=43: complete-block ascending low-state traces (all c, z) identical: PASS
+   order dependence: half-revealed q-block distinguishes: True;  first-axis q-digit read first distinguishes: True
+   joint |F1∩F2| differs for some fixed targets (z1,z2,minus,plus): (0, 3, 0, 1)
+D=455 p=911 s-=1 s+=36: complete-block ascending low-state traces (all c, z) identical: PASS
+   order dependence: half-revealed q-block distinguishes: True;  first-axis q-digit read first distinguishes: True
+   joint |F1∩F2| differs for some fixed targets (z1,z2,minus,plus): (0, 1, 0, 1)
+ALL PASS

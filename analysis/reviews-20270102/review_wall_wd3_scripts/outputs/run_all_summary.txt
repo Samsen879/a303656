@@ -1,0 +1,13 @@
+wall_params               0s  TOTAL: 156/156 PASS
+wall_m4_partition        20s  ALL PASS
+wall_m3                  40s  ALL PASS
+wall_toy_cover            6s  every point missed by the main table agrees mod q with a short vector at some q: PASS
+wall_trace_b15            0s  ALL PASS
+wall_recovery            85s  ALL PASS
+wd3_exponents             0s  TOTAL 38/38 PASS
+wd3_witness_line          3s  ALL PASS
+wd3_primitive             1s  ALL PASS
+wd3_deletion37           21s  ALL PASS
+wd3_matching              1s  min #unmatched rows == L_k on 600 random graphs: PASS
+wd3_moments_height       13s  ALL PASS
+wd3_chebotarev            3s  ALL PASS

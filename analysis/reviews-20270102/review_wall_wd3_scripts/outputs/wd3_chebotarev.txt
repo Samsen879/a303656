@@ -1,0 +1,33 @@
+primes <= 5000000: 348513; inert (>5): 174318
+  translation m=3: mismatches 0
+  translation m=5: mismatches 0
+  translation m=7: mismatches 0
+  translation m=9: mismatches 0
+  translation m=15: mismatches 0
+  translation m=21: mismatches 0
+  translation m=25: mismatches 0
+  translation m=27: mismatches 0
+  translation m=45: mismatches 0
+
+   (m,s)    observed   predicted   z-score
+  ( 1,  1)     174318    174256.5    +0.21
+  ( 3,  1)       9681      9680.9    +0.00
+  ( 5,  1)       1716      1742.6    -0.64
+  ( 7,  1)        540       592.7    -2.17
+  ( 9,  1)        358       358.6    -0.03
+  (15,  1)        100        96.8    +0.32
+  (25,  1)         11        13.9    -0.79
+  ( 1,  7)      24815     24893.8    -0.52
+  ( 1, 11)      15917     15841.5    +0.61
+  ( 1, 77)       2261      2263.1    -0.04
+  ( 3,  7)       1348      1383.0    -0.94
+  ( 5,  7)        232       248.9    -1.07
+  ( 7, 11)         60        53.9    +0.83
+  ( 9,  7)         59        51.2    +1.09
+  ( 1, 91)       1897      1914.9    -0.41
+  ( 3, 77)        130       125.7    +0.38
+  (21,  1)         46        32.9    +2.28
+  ( 5, 11)        180       158.4    +1.72
+
+max |z| = 2.28 (a missing factor of 3 or 5 in the degree would give |z| >> 10)
+ALL PASS
